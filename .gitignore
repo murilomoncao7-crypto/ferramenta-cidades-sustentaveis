@@ -1,0 +1,20 @@
+# Dependencias e caches
+node_modules/
+.vercel/
+.cache/
+dist/
+build/
+
+# Variaveis locais
+.env
+.env.*
+
+# Logs e temporarios
+*.log
+*.tmp
+*.bak
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini

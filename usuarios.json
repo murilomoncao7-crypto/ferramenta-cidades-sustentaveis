@@ -1,0 +1,3626 @@
+[
+  {
+    "nome": "Bento Paulo Marcos Araújo",
+    "idade": 52,
+    "cpf": "231.017.319-33",
+    "rg": "34.948.562-8",
+    "data_nasc": "02/03/1974",
+    "sexo": "Masculino",
+    "signo": "Peixes",
+    "mae": "Cecília Carolina",
+    "pai": "Cauã Vitor Araújo",
+    "email": "bento-araujo97@centroin.com.br",
+    "senha": "KDA2cefxWq",
+    "cep": "85508-325",
+    "endereco": "Rua Eduardo Dágios",
+    "numero": 166,
+    "bairro": "Gralha Azul",
+    "cidade": "Pato Branco",
+    "estado": "PR",
+    "telefone_fixo": "(46) 2858-7663",
+    "celular": "(46) 99157-4123",
+    "altura": "1,93",
+    "peso": 51,
+    "tipo_sanguineo": "AB-",
+    "cor": "laranja",
+    "tipoUsuario": "Professor",
+    "interesses": [
+      "projetos escolares sustentáveis",
+      "feira de ciências",
+      "ODS 12",
+      "educação ambiental"
+    ],
+    "biografiaCurta": "Pato Branco - PR: incentiva atividades de educação ambiental e usa exemplos reais para aproximar tecnologia e ODS 12.",
+    "frequenciaParticipacao": "Participa diariamente",
+    "relacionamentos": [
+      {
+        "usuario": "Iago Carlos Eduardo Yago Barros",
+        "tipo": "responde dúvidas de",
+        "contexto": "orienta estudantes sobre segurança, método científico e relação com o ODS 12",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Anthony Caio Carlos Eduardo Lima",
+        "tipo": "organiza atividades educativas com",
+        "contexto": "transforma publicações do feed em oficinas, debates e práticas de sala de aula",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Oliver Ian Lopes",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Daniel João Geraldo Assis",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Nelson Leonardo Francisco dos Santos",
+    "idade": 65,
+    "cpf": "011.818.539-07",
+    "rg": "13.495.207-8",
+    "data_nasc": "08/04/1961",
+    "sexo": "Masculino",
+    "signo": "Áries",
+    "mae": "Valentina Sophia",
+    "pai": "Cauê Enzo dos Santos",
+    "email": "nelson-dossantos75@piscinasegura.com.br",
+    "senha": "XM2jpcSF71",
+    "cep": "86071-570",
+    "endereco": "Rua Carlos Pavan",
+    "numero": 756,
+    "bairro": "Jardim Império do Sol",
+    "cidade": "Londrina",
+    "estado": "PR",
+    "telefone_fixo": "(43) 3509-3657",
+    "celular": "(43) 99542-9516",
+    "altura": "1,75",
+    "peso": 72,
+    "tipo_sanguineo": "B-",
+    "cor": "roxo",
+    "tipoUsuario": "Professor",
+    "interesses": [
+      "projetos escolares sustentáveis",
+      "feira de ciências",
+      "ODS 12",
+      "educação ambiental"
+    ],
+    "biografiaCurta": "Londrina - PR: compartilha experiências de sala de aula sobre reciclagem, consumo consciente e projetos colaborativos.",
+    "frequenciaParticipacao": "Participa diariamente",
+    "relacionamentos": [
+      {
+        "usuario": "Martin Miguel Assunção",
+        "tipo": "responde dúvidas de",
+        "contexto": "orienta estudantes sobre segurança, método científico e relação com o ODS 12",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Otávio Ian da Costa",
+        "tipo": "organiza atividades educativas com",
+        "contexto": "transforma publicações do feed em oficinas, debates e práticas de sala de aula",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Daniel João Geraldo Assis",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Diogo Nathan da Luz",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Vinicius Caio da Rosa",
+    "idade": 40,
+    "cpf": "833.564.929-42",
+    "rg": "31.519.410-8",
+    "data_nasc": "07/06/1986",
+    "sexo": "Masculino",
+    "signo": "Gêmeos",
+    "mae": "Laís Antonella",
+    "pai": "Nathan Carlos Eduardo da Rosa",
+    "email": "vinicius-darosa72@budsoncorporation.com",
+    "senha": "wxJew9K6T5",
+    "cep": "87020-025",
+    "endereco": "Avenida Duque de Caxias",
+    "numero": 549,
+    "bairro": "Zona 07",
+    "cidade": "Maringá",
+    "estado": "PR",
+    "telefone_fixo": "(44) 3791-2563",
+    "celular": "(44) 99788-2727",
+    "altura": "1,64",
+    "peso": 85,
+    "tipo_sanguineo": "O-",
+    "cor": "roxo",
+    "tipoUsuario": "Artesão",
+    "interesses": [
+      "artesanato com recicláveis",
+      "latas decoradas",
+      "papelão reaproveitado",
+      "oficinas comunitárias"
+    ],
+    "biografiaCurta": "Maringá - PR: gosta de mostrar como pequenos detalhes transformam materiais descartados em peças funcionais.",
+    "frequenciaParticipacao": "Participa semanalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Anthony Caio Carlos Eduardo Lima",
+        "tipo": "troca técnicas de acabamento com",
+        "contexto": "ajuda a melhorar pintura, colagem, corte e durabilidade dos projetos recicláveis",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Anderson Calebe Raimundo Ramos",
+        "tipo": "comenta projetos criativos de",
+        "contexto": "sugere formas de transformar resíduos em objetos úteis e bem acabados",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Ryan Márcio Julio de Paula",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "José Kevin Roberto Moraes",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Iago Carlos Eduardo Yago Barros",
+    "idade": 56,
+    "cpf": "642.548.979-01",
+    "rg": "23.599.224-0",
+    "data_nasc": "27/05/1970",
+    "sexo": "Masculino",
+    "signo": "Gêmeos",
+    "mae": "Giovana Rosângela",
+    "pai": "Lorenzo Iago Barros",
+    "email": "iagocarlosbarros@tilapiareal.com.br",
+    "senha": "DYp0ei2I1J",
+    "cep": "85055-085",
+    "endereco": "Rua Ribeirão Claro",
+    "numero": 885,
+    "bairro": "Bonsucesso",
+    "cidade": "Guarapuava",
+    "estado": "PR",
+    "telefone_fixo": "(42) 2754-0457",
+    "celular": "(42) 99356-1347",
+    "altura": "1,60",
+    "peso": 70,
+    "tipo_sanguineo": "B+",
+    "cor": "amarelo",
+    "tipoUsuario": "Ambientalista",
+    "interesses": [
+      "coleta seletiva",
+      "compostagem",
+      "redução de resíduos",
+      "cidades sustentáveis"
+    ],
+    "biografiaCurta": "Guarapuava - PR: acompanha ações comunitárias de redução de resíduos e incentiva escolhas responsáveis no dia a dia.",
+    "frequenciaParticipacao": "Participa 4 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Mateus Oliver Campos",
+        "tipo": "acompanha campanhas de",
+        "contexto": "fortalece discussões sobre coleta seletiva, compostagem e redução de resíduos",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Anderson Calebe Raimundo Ramos",
+        "tipo": "responde dúvidas ambientais de",
+        "contexto": "explica impactos de descarte incorreto e incentiva consumo responsável",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Pedro Heitor Almada",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Juan Gustavo Gomes",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Martin Miguel Assunção",
+    "idade": 23,
+    "cpf": "117.953.689-42",
+    "rg": "38.215.388-1",
+    "data_nasc": "10/06/2003",
+    "sexo": "Masculino",
+    "signo": "Gêmeos",
+    "mae": "Tânia Giovanna",
+    "pai": "Danilo Leandro Francisco Assunção",
+    "email": "martinmiguelassuncao@vivo.com.br",
+    "senha": "RupD0JHD4r",
+    "cep": "87507-138",
+    "endereco": "Rua José Dias Bicaio",
+    "numero": 618,
+    "bairro": "Parque Industrial Vereador Sebastião de Mendonça Xavier Ribeiro",
+    "cidade": "Umuarama",
+    "estado": "PR",
+    "telefone_fixo": "(44) 3938-8589",
+    "celular": "(44) 99839-3431",
+    "altura": "1,61",
+    "peso": 97,
+    "tipo_sanguineo": "O-",
+    "cor": "verde",
+    "tipoUsuario": "Estudante",
+    "interesses": [
+      "reutilização criativa",
+      "trabalhos escolares",
+      "horta com PET",
+      "tecnologia sustentável"
+    ],
+    "biografiaCurta": "Umuarama - PR: usa a comunidade para trocar ideias de trabalhos, feira de ciências e reaproveitamento de materiais.",
+    "frequenciaParticipacao": "Participa 3 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Anthony Caio Carlos Eduardo Lima",
+        "tipo": "costuma comentar publicações de",
+        "contexto": "acompanha tutoriais que podem virar atividade escolar ou projeto de feira de ciências",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Otávio Ian da Costa",
+        "tipo": "participa de projetos maker com",
+        "contexto": "testa protótipos simples com PET, papelão e materiais reaproveitados",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Rodrigo Eduardo Levi Cardoso",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Heitor Kaique Bryan Jesus",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Anthony Caio Carlos Eduardo Lima",
+    "idade": 18,
+    "cpf": "211.377.119-57",
+    "rg": "31.169.450-0",
+    "data_nasc": "05/06/2008",
+    "sexo": "Masculino",
+    "signo": "Gêmeos",
+    "mae": "Alícia Luna",
+    "pai": "Guilherme Luan Thales Lima",
+    "email": "anthony_caio_lima@soelegancia.com.br",
+    "senha": "03oDkw8JO9",
+    "cep": "83090-050",
+    "endereco": "Alameda Artex",
+    "numero": 463,
+    "bairro": "São Marcos",
+    "cidade": "São José dos Pinhais",
+    "estado": "PR",
+    "telefone_fixo": "(41) 3921-0657",
+    "celular": "(41) 98851-5217",
+    "altura": "1,96",
+    "peso": 54,
+    "tipo_sanguineo": "O-",
+    "cor": "roxo",
+    "tipoUsuario": "Maker",
+    "interesses": [
+      "protótipos com sucata",
+      "foguete de garrafa PET",
+      "ferramentas simples",
+      "experimentos DIY"
+    ],
+    "biografiaCurta": "São José dos Pinhais - PR: acompanha projetos DIY que unem tecnologia, reaproveitamento e aprendizagem prática.",
+    "frequenciaParticipacao": "Participa quinzenalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Rodrigo Luan Novaes",
+        "tipo": "participa de projetos maker com",
+        "contexto": "monta protótipos, experimentos com PET e soluções DIY para a comunidade",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Henry Marcos Vinicius Ian Mendes",
+        "tipo": "publica testes práticos para",
+        "contexto": "mostra erros, ajustes e materiais que funcionaram em experiências sustentáveis",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Otávio Ian da Costa",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Luís Daniel Rodrigues",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Rodrigo Luan Novaes",
+    "idade": 80,
+    "cpf": "962.998.089-42",
+    "rg": "28.827.554-8",
+    "data_nasc": "06/05/1946",
+    "sexo": "Masculino",
+    "signo": "Touro",
+    "mae": "Marli Alícia",
+    "pai": "Osvaldo Oliver Novaes",
+    "email": "rodrigoluannovaes@gconsult.com.br",
+    "senha": "Iud15mUDLi",
+    "cep": "83115-004",
+    "endereco": "Rodovia BR-376",
+    "numero": 857,
+    "bairro": "Contenda",
+    "cidade": "São José dos Pinhais",
+    "estado": "PR",
+    "telefone_fixo": "(41) 2628-7854",
+    "celular": "(41) 98756-9662",
+    "altura": "1,98",
+    "peso": 74,
+    "tipo_sanguineo": "O-",
+    "cor": "laranja",
+    "tipoUsuario": "Professor",
+    "interesses": [
+      "projetos escolares sustentáveis",
+      "feira de ciências",
+      "ODS 12",
+      "educação ambiental"
+    ],
+    "biografiaCurta": "São José dos Pinhais - PR: incentiva atividades de educação ambiental e usa exemplos reais para aproximar tecnologia e ODS 12.",
+    "frequenciaParticipacao": "Participa diariamente",
+    "relacionamentos": [
+      {
+        "usuario": "Luís Daniel Rodrigues",
+        "tipo": "responde dúvidas de",
+        "contexto": "orienta estudantes sobre segurança, método científico e relação com o ODS 12",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Cláudio Pedro Manoel da Mota",
+        "tipo": "organiza atividades educativas com",
+        "contexto": "transforma publicações do feed em oficinas, debates e práticas de sala de aula",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Anthony Caio Carlos Eduardo Lima",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Oliver Ian Lopes",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Otávio Ian da Costa",
+    "idade": 53,
+    "cpf": "501.518.779-39",
+    "rg": "29.296.922-3",
+    "data_nasc": "13/03/1973",
+    "sexo": "Masculino",
+    "signo": "Peixes",
+    "mae": "Carla Letícia Mariah",
+    "pai": "Nicolas João da Costa",
+    "email": "otavio_ian_dacosta@robiel.com.br",
+    "senha": "JunjaONYE9",
+    "cep": "80740-235",
+    "endereco": "Rua Maria das Neves Storrer",
+    "numero": 657,
+    "bairro": "Campina do Siqueira",
+    "cidade": "Curitiba",
+    "estado": "PR",
+    "telefone_fixo": "(41) 3650-8811",
+    "celular": "(41) 98499-8947",
+    "altura": "1,95",
+    "peso": 53,
+    "tipo_sanguineo": "O-",
+    "cor": "preto",
+    "tipoUsuario": "Maker",
+    "interesses": [
+      "protótipos com sucata",
+      "foguete de garrafa PET",
+      "ferramentas simples",
+      "experimentos DIY"
+    ],
+    "biografiaCurta": "Curitiba - PR: participa com ideias de construção, adaptação de peças e experimentos sustentáveis.",
+    "frequenciaParticipacao": "Participa quinzenalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Henry Marcos Vinicius Ian Mendes",
+        "tipo": "participa de projetos maker com",
+        "contexto": "monta protótipos, experimentos com PET e soluções DIY para a comunidade",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Ryan Márcio Julio de Paula",
+        "tipo": "publica testes práticos para",
+        "contexto": "mostra erros, ajustes e materiais que funcionaram em experiências sustentáveis",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Jorge Breno Caldeira",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Mário Alexandre Aragão",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Anthony Julio Lucca Porto",
+    "idade": 48,
+    "cpf": "347.470.269-67",
+    "rg": "21.777.056-3",
+    "data_nasc": "22/04/1978",
+    "sexo": "Masculino",
+    "signo": "Touro",
+    "mae": "Isadora Alícia",
+    "pai": "Vicente Enzo Porto",
+    "email": "anthony_porto@cassianoricardo.com.br",
+    "senha": "y0060WpA2Y",
+    "cep": "85862-298",
+    "endereco": "Rua Gilberto Romeiro",
+    "numero": 473,
+    "bairro": "Jardim Santa Rita",
+    "cidade": "Foz do Iguaçu",
+    "estado": "PR",
+    "telefone_fixo": "(45) 2807-5224",
+    "celular": "(45) 99353-9848",
+    "altura": "1,84",
+    "peso": 101,
+    "tipo_sanguineo": "O+",
+    "cor": "vermelho",
+    "tipoUsuario": "Artesão",
+    "interesses": [
+      "artesanato com recicláveis",
+      "latas decoradas",
+      "papelão reaproveitado",
+      "oficinas comunitárias"
+    ],
+    "biografiaCurta": "Foz do Iguaçu - PR: gosta de mostrar como pequenos detalhes transformam materiais descartados em peças funcionais.",
+    "frequenciaParticipacao": "Participa semanalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Leonardo Nelson Souza",
+        "tipo": "troca técnicas de acabamento com",
+        "contexto": "ajuda a melhorar pintura, colagem, corte e durabilidade dos projetos recicláveis",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Giovanni Caleb Benjamin Ferreira",
+        "tipo": "comenta projetos criativos de",
+        "contexto": "sugere formas de transformar resíduos em objetos úteis e bem acabados",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Manuel Eduardo Sales",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Juan André Fogaça",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Mateus Oliver Campos",
+    "idade": 70,
+    "cpf": "817.472.509-10",
+    "rg": "17.057.773-9",
+    "data_nasc": "08/06/1956",
+    "sexo": "Masculino",
+    "signo": "Gêmeos",
+    "mae": "Analu Francisca Valentina",
+    "pai": "Roberto Caleb Davi Campos",
+    "email": "mateus_campos@oi15.com.br",
+    "senha": "1J0t76AEBL",
+    "cep": "86605-766",
+    "endereco": "Rua Equador",
+    "numero": 937,
+    "bairro": "Conjunto Habitacional San Fernando",
+    "cidade": "Rolândia",
+    "estado": "PR",
+    "telefone_fixo": "(43) 2869-8429",
+    "celular": "(43) 99422-1159",
+    "altura": "1,61",
+    "peso": 93,
+    "tipo_sanguineo": "O-",
+    "cor": "preto",
+    "tipoUsuario": "Moderador",
+    "interesses": [
+      "organização da comunidade",
+      "curadoria de conteúdo",
+      "segurança nas oficinas",
+      "boas práticas ambientais"
+    ],
+    "biografiaCurta": "Rolândia - PR: acompanha as discussões, organiza dúvidas recorrentes e ajuda a manter a comunidade acolhedora.",
+    "frequenciaParticipacao": "Participa diariamente",
+    "relacionamentos": [
+      {
+        "usuario": "Manuel Oliver Rezende",
+        "tipo": "modera discussões de",
+        "contexto": "mantém conversas organizadas, acolhedoras e focadas em aprendizagem",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Raimundo Leonardo Vieira",
+        "tipo": "conecta publicações de",
+        "contexto": "aproxima dúvidas parecidas e indica conteúdos úteis dentro da comunidade",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Rafael Leonardo Melo",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Sérgio Carlos Rocha",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Pedro Heitor Almada",
+    "idade": 31,
+    "cpf": "582.898.049-11",
+    "rg": "33.536.846-3",
+    "data_nasc": "14/02/1995",
+    "sexo": "Masculino",
+    "signo": "Aquário",
+    "mae": "Letícia Aurora",
+    "pai": "Bruno Lorenzo Almada",
+    "email": "pedro_almada@s2solucoes.com.br",
+    "senha": "iU6kdUFTXK",
+    "cep": "85040-424",
+    "endereco": "Rua Padre Adolfo Kolping",
+    "numero": 176,
+    "bairro": "Vila Carli",
+    "cidade": "Guarapuava",
+    "estado": "PR",
+    "telefone_fixo": "(42) 3621-5508",
+    "celular": "(42) 99652-4261",
+    "altura": "1,67",
+    "peso": 91,
+    "tipo_sanguineo": "O+",
+    "cor": "vermelho",
+    "tipoUsuario": "Reciclador",
+    "interesses": [
+      "triagem de materiais",
+      "pontos de entrega voluntária",
+      "descarte consciente",
+      "economia circular"
+    ],
+    "biografiaCurta": "Guarapuava - PR: observa o impacto real dos resíduos na cidade e valoriza conteúdos de descarte consciente.",
+    "frequenciaParticipacao": "Participa 2 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Manuel Oliver Rezende",
+        "tipo": "responde dúvidas de descarte de",
+        "contexto": "orienta sobre triagem, pontos de entrega e separação correta de resíduos",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Raimundo Leonardo Vieira",
+        "tipo": "valida orientações práticas de",
+        "contexto": "confere se as dicas do feed fazem sentido para a rotina real da reciclagem",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Luiz Vicente Cláudio da Rocha",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Guilherme Joaquim Nogueira",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Anderson Calebe Raimundo Ramos",
+    "idade": 42,
+    "cpf": "991.648.789-88",
+    "rg": "31.742.764-7",
+    "data_nasc": "02/01/1984",
+    "sexo": "Masculino",
+    "signo": "Capricórnio",
+    "mae": "Patrícia Lívia Luiza",
+    "pai": "Caio Carlos Ramos",
+    "email": "andersoncaleberamos@vemter.com.br",
+    "senha": "6HoibA6yhI",
+    "cep": "86041-060",
+    "endereco": "Travessa Funchal",
+    "numero": 815,
+    "bairro": "Parque Residencial João Piza",
+    "cidade": "Londrina",
+    "estado": "PR",
+    "telefone_fixo": "(43) 2807-6345",
+    "celular": "(43) 98953-1387",
+    "altura": "1,89",
+    "peso": 84,
+    "tipo_sanguineo": "B-",
+    "cor": "laranja",
+    "tipoUsuario": "Pai/Mãe",
+    "interesses": [
+      "atividades em família",
+      "brinquedos recicláveis",
+      "descarte doméstico",
+      "consumo consciente"
+    ],
+    "biografiaCurta": "Londrina - PR: acompanha ideias simples para transformar resíduos de casa em aprendizado.",
+    "frequenciaParticipacao": "Participa semanalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Heitor Kaique Bryan Jesus",
+        "tipo": "costuma comentar publicações de",
+        "contexto": "relata experiências de casa e pergunta como adaptar os projetos para crianças",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Bento Thomas Figueiredo",
+        "tipo": "troca experiências familiares com",
+        "contexto": "adapta ideias sustentáveis para tarefas domésticas e trabalhos escolares",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Samuel Roberto Ferreira",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Ryan Diego Pires",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Henry Marcos Vinicius Ian Mendes",
+    "idade": 21,
+    "cpf": "313.271.969-21",
+    "rg": "14.218.681-8",
+    "data_nasc": "14/01/2005",
+    "sexo": "Masculino",
+    "signo": "Capricórnio",
+    "mae": "Marlene Andrea",
+    "pai": "Fernando Paulo Mendes",
+    "email": "henry-mendes71@iquattro.com.br",
+    "senha": "StwlidzLIR",
+    "cep": "86073-540",
+    "endereco": "Rua Maria de Jesus Araújo",
+    "numero": 256,
+    "bairro": "Conjunto Habitacional Santiago II",
+    "cidade": "Londrina",
+    "estado": "PR",
+    "telefone_fixo": "(43) 3506-1494",
+    "celular": "(43) 98769-3861",
+    "altura": "1,88",
+    "peso": 70,
+    "tipo_sanguineo": "B-",
+    "cor": "verde",
+    "tipoUsuario": "Estudante",
+    "interesses": [
+      "reutilização criativa",
+      "trabalhos escolares",
+      "horta com PET",
+      "tecnologia sustentável"
+    ],
+    "biografiaCurta": "Londrina - PR: participa de desafios escolares sobre sustentabilidade e gosta de testar ideias práticas em grupo.",
+    "frequenciaParticipacao": "Participa 3 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Giovanni Caleb Benjamin Ferreira",
+        "tipo": "costuma comentar publicações de",
+        "contexto": "acompanha tutoriais que podem virar atividade escolar ou projeto de feira de ciências",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Daniel João Geraldo Assis",
+        "tipo": "participa de projetos maker com",
+        "contexto": "testa protótipos simples com PET, papelão e materiais reaproveitados",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Juan André Fogaça",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Martin Miguel Assunção",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Luís Daniel Rodrigues",
+    "idade": 44,
+    "cpf": "445.851.679-51",
+    "rg": "27.582.351-9",
+    "data_nasc": "03/05/1982",
+    "sexo": "Masculino",
+    "signo": "Touro",
+    "mae": "Joana Simone Sara",
+    "pai": "Luan Lorenzo Rodrigues",
+    "email": "luis.daniel.rodrigues@gap.com.br",
+    "senha": "YIgUBgHItx",
+    "cep": "86804-330",
+    "endereco": "Rua Sante Formigoni",
+    "numero": 506,
+    "bairro": "Vila Vera Cruz",
+    "cidade": "Apucarana",
+    "estado": "PR",
+    "telefone_fixo": "(43) 2831-1358",
+    "celular": "(43) 98725-8670",
+    "altura": "1,94",
+    "peso": 77,
+    "tipo_sanguineo": "O+",
+    "cor": "vermelho",
+    "tipoUsuario": "Maker",
+    "interesses": [
+      "protótipos com sucata",
+      "foguete de garrafa PET",
+      "ferramentas simples",
+      "experimentos DIY"
+    ],
+    "biografiaCurta": "Apucarana - PR: participa com ideias de construção, adaptação de peças e experimentos sustentáveis.",
+    "frequenciaParticipacao": "Participa quinzenalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Raimundo Leonardo Vieira",
+        "tipo": "participa de projetos maker com",
+        "contexto": "monta protótipos, experimentos com PET e soluções DIY para a comunidade",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Diogo Nathan da Luz",
+        "tipo": "publica testes práticos para",
+        "contexto": "mostra erros, ajustes e materiais que funcionaram em experiências sustentáveis",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Samuel Roberto Ferreira",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Giovanni Caleb Benjamin Ferreira",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "André Rodrigo Peixoto",
+    "idade": 78,
+    "cpf": "493.602.029-08",
+    "rg": "38.860.090-1",
+    "data_nasc": "10/05/1948",
+    "sexo": "Masculino",
+    "signo": "Touro",
+    "mae": "Elisa Marli Vera",
+    "pai": "Vinicius Cláudio Peixoto",
+    "email": "andre.rodrigo.peixoto@eyejoy.com.br",
+    "senha": "GCnR6L39Xt",
+    "cep": "87010-180",
+    "endereco": "Rua Pernambuco",
+    "numero": 586,
+    "bairro": "Vila Emília",
+    "cidade": "Maringá",
+    "estado": "PR",
+    "telefone_fixo": "(44) 2919-3234",
+    "celular": "(44) 98914-8625",
+    "altura": "1,94",
+    "peso": 80,
+    "tipo_sanguineo": "O+",
+    "cor": "preto",
+    "tipoUsuario": "Moderador",
+    "interesses": [
+      "organização da comunidade",
+      "curadoria de conteúdo",
+      "segurança nas oficinas",
+      "boas práticas ambientais"
+    ],
+    "biografiaCurta": "Maringá - PR: apoia a organização do feed para que estudantes, famílias e professores encontrem boas referências.",
+    "frequenciaParticipacao": "Participa diariamente",
+    "relacionamentos": [
+      {
+        "usuario": "Emanuel Theo Kevin Almeida",
+        "tipo": "modera discussões de",
+        "contexto": "mantém conversas organizadas, acolhedoras e focadas em aprendizagem",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Anthony Luís Bernardes",
+        "tipo": "conecta publicações de",
+        "contexto": "aproxima dúvidas parecidas e indica conteúdos úteis dentro da comunidade",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Ryan Márcio Julio de Paula",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Sérgio Carlos Rocha",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Cláudio Pedro Manoel da Mota",
+    "idade": 30,
+    "cpf": "018.661.189-78",
+    "rg": "42.415.906-5",
+    "data_nasc": "12/04/1996",
+    "sexo": "Masculino",
+    "signo": "Áries",
+    "mae": "Evelyn Benedita",
+    "pai": "Guilherme Juan da Mota",
+    "email": "claudio_pedro_damota@emitec.com.br",
+    "senha": "mEPGIcimze",
+    "cep": "84272-070",
+    "endereco": "Rua Angola",
+    "numero": 980,
+    "bairro": "Vila Esperança",
+    "cidade": "Telêmaco Borba",
+    "estado": "PR",
+    "telefone_fixo": "(42) 3648-5428",
+    "celular": "(42) 98228-7606",
+    "altura": "1,73",
+    "peso": 84,
+    "tipo_sanguineo": "O-",
+    "cor": "vermelho",
+    "tipoUsuario": "Ambientalista",
+    "interesses": [
+      "coleta seletiva",
+      "compostagem",
+      "redução de resíduos",
+      "cidades sustentáveis"
+    ],
+    "biografiaCurta": "Telêmaco Borba - PR: acompanha ações comunitárias de redução de resíduos e incentiva escolhas responsáveis no dia a dia.",
+    "frequenciaParticipacao": "Participa 4 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Manuel Eduardo Sales",
+        "tipo": "acompanha campanhas de",
+        "contexto": "fortalece discussões sobre coleta seletiva, compostagem e redução de resíduos",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Guilherme Joaquim Nogueira",
+        "tipo": "responde dúvidas ambientais de",
+        "contexto": "explica impactos de descarte incorreto e incentiva consumo responsável",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Jorge Breno Caldeira",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Gabriel Enrico Almada",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Emanuel Theo Kevin Almeida",
+        "tipo": "responde dúvidas de",
+        "contexto": "explica detalhes práticos do foguete PET, incluindo o uso de bomba de bicicleta comum nos testes",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Calebe Levi Bernardo Ribeiro",
+        "tipo": "troca referências pedagógicas com",
+        "contexto": "discute como transformar o foguete PET em atividade de ensino de física alinhada ao ODS 12",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Ryan Márcio Julio de Paula",
+    "idade": 60,
+    "cpf": "923.421.629-60",
+    "rg": "15.851.921-8",
+    "data_nasc": "01/06/1966",
+    "sexo": "Masculino",
+    "signo": "Gêmeos",
+    "mae": "Alice Marli",
+    "pai": "Victor André Cláudio de Paula",
+    "email": "ryan_depaula@andressamelo.com.br",
+    "senha": "L8WAAJATZT",
+    "cep": "87023-501",
+    "endereco": "Rua Pioneiro Pedro Gabriel dos Santos",
+    "numero": 818,
+    "bairro": "Parque Residencial Quebec",
+    "cidade": "Maringá",
+    "estado": "PR",
+    "telefone_fixo": "(44) 2696-3387",
+    "celular": "(44) 98401-9377",
+    "altura": "1,73",
+    "peso": 65,
+    "tipo_sanguineo": "AB+",
+    "cor": "roxo",
+    "tipoUsuario": "Professor",
+    "interesses": [
+      "projetos escolares sustentáveis",
+      "feira de ciências",
+      "ODS 12",
+      "educação ambiental"
+    ],
+    "biografiaCurta": "Maringá - PR: compartilha experiências de sala de aula sobre reciclagem, consumo consciente e projetos colaborativos.",
+    "frequenciaParticipacao": "Participa diariamente",
+    "relacionamentos": [
+      {
+        "usuario": "Benício Felipe Antonio Bernardes",
+        "tipo": "responde dúvidas de",
+        "contexto": "orienta estudantes sobre segurança, método científico e relação com o ODS 12",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Anthony Luís Bernardes",
+        "tipo": "organiza atividades educativas com",
+        "contexto": "transforma publicações do feed em oficinas, debates e práticas de sala de aula",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "André Rodrigo Peixoto",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Oliver Ian Lopes",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Leonardo Nelson Souza",
+    "idade": 39,
+    "cpf": "605.443.159-52",
+    "rg": "19.854.631-2",
+    "data_nasc": "01/01/1987",
+    "sexo": "Masculino",
+    "signo": "Capricórnio",
+    "mae": "Luna Fernanda",
+    "pai": "Julio Renan Souza",
+    "email": "leonardo_nelson_souza@projetti.com",
+    "senha": "KbWsozcUcD",
+    "cep": "83415-120",
+    "endereco": "Rua Pedro Poly",
+    "numero": 682,
+    "bairro": "Capivari",
+    "cidade": "Colombo",
+    "estado": "PR",
+    "telefone_fixo": "(41) 3902-0231",
+    "celular": "(41) 98399-4164",
+    "altura": "1,65",
+    "peso": 58,
+    "tipo_sanguineo": "A+",
+    "cor": "amarelo",
+    "tipoUsuario": "Pai/Mãe",
+    "interesses": [
+      "atividades em família",
+      "brinquedos recicláveis",
+      "descarte doméstico",
+      "consumo consciente"
+    ],
+    "biografiaCurta": "Colombo - PR: acompanha ideias simples para transformar resíduos de casa em aprendizado.",
+    "frequenciaParticipacao": "Participa semanalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Benício Carlos Pereira",
+        "tipo": "costuma comentar publicações de",
+        "contexto": "relata experiências de casa e pergunta como adaptar os projetos para crianças",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Jorge Breno Caldeira",
+        "tipo": "troca experiências familiares com",
+        "contexto": "adapta ideias sustentáveis para tarefas domésticas e trabalhos escolares",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Manuel Oliver Rezende",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Anderson Calebe Raimundo Ramos",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Manuel Oliver Rezende",
+    "idade": 20,
+    "cpf": "071.201.309-19",
+    "rg": "15.242.088-5",
+    "data_nasc": "27/01/2006",
+    "sexo": "Masculino",
+    "signo": "Aquário",
+    "mae": "Manuela Débora Marina",
+    "pai": "Carlos Calebe Rezende",
+    "email": "manuel-rezende80@azulcargo.com.br",
+    "senha": "x9Hxq74871",
+    "cep": "83401-560",
+    "endereco": "Rua Ozório Alberti",
+    "numero": 590,
+    "bairro": "Roça Grande",
+    "cidade": "Colombo",
+    "estado": "PR",
+    "telefone_fixo": "(41) 3773-8474",
+    "celular": "(41) 98534-6101",
+    "altura": "1,76",
+    "peso": 87,
+    "tipo_sanguineo": "B-",
+    "cor": "laranja",
+    "tipoUsuario": "Ambientalista",
+    "interesses": [
+      "coleta seletiva",
+      "compostagem",
+      "redução de resíduos",
+      "cidades sustentáveis"
+    ],
+    "biografiaCurta": "Colombo - PR: acompanha ações comunitárias de redução de resíduos e incentiva escolhas responsáveis no dia a dia.",
+    "frequenciaParticipacao": "Participa 4 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Jorge Breno Caldeira",
+        "tipo": "acompanha campanhas de",
+        "contexto": "fortalece discussões sobre coleta seletiva, compostagem e redução de resíduos",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Kaique Cláudio Otávio Duarte",
+        "tipo": "responde dúvidas ambientais de",
+        "contexto": "explica impactos de descarte incorreto e incentiva consumo responsável",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Osvaldo Vitor da Silva",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Danilo Benjamin Lucas Peixoto",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Giovanni Caleb Benjamin Ferreira",
+    "idade": 49,
+    "cpf": "764.310.059-45",
+    "rg": "36.271.675-4",
+    "data_nasc": "17/03/1977",
+    "sexo": "Masculino",
+    "signo": "Peixes",
+    "mae": "Rosa Sarah",
+    "pai": "Benjamin Rodrigo Ferreira",
+    "email": "giovanni-ferreira81@gmindustria.com.br",
+    "senha": "OASRy0hyH8",
+    "cep": "83602-057",
+    "endereco": "Rua D",
+    "numero": 840,
+    "bairro": "Jardim Tropical",
+    "cidade": "Campo Largo",
+    "estado": "PR",
+    "telefone_fixo": "(41) 2706-6828",
+    "celular": "(41) 99899-5861",
+    "altura": "1,96",
+    "peso": 97,
+    "tipo_sanguineo": "O-",
+    "cor": "azul",
+    "tipoUsuario": "Maker",
+    "interesses": [
+      "protótipos com sucata",
+      "foguete de garrafa PET",
+      "ferramentas simples",
+      "experimentos DIY"
+    ],
+    "biografiaCurta": "Campo Largo - PR: participa com ideias de construção, adaptação de peças e experimentos sustentáveis.",
+    "frequenciaParticipacao": "Participa quinzenalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Anthony Luís Bernardes",
+        "tipo": "participa de projetos maker com",
+        "contexto": "monta protótipos, experimentos com PET e soluções DIY para a comunidade",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Benício Carlos Pereira",
+        "tipo": "publica testes práticos para",
+        "contexto": "mostra erros, ajustes e materiais que funcionaram em experiências sustentáveis",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Calebe Levi Bernardo Ribeiro",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Otávio Ian da Costa",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Rafael Leonardo Melo",
+    "idade": 29,
+    "cpf": "840.755.359-08",
+    "rg": "22.889.317-3",
+    "data_nasc": "20/03/1997",
+    "sexo": "Masculino",
+    "signo": "Peixes",
+    "mae": "Malu Patrícia",
+    "pai": "Leonardo Samuel Melo",
+    "email": "rafael-melo72@mmarques.com",
+    "senha": "rGCmNIKdcH",
+    "cep": "86600-065",
+    "endereco": "Rua Manoel Carreira Bernardino",
+    "numero": 693,
+    "bairro": "Centro",
+    "cidade": "Rolândia",
+    "estado": "PR",
+    "telefone_fixo": "(43) 2575-7430",
+    "celular": "(43) 98212-3718",
+    "altura": "1,75",
+    "peso": 69,
+    "tipo_sanguineo": "AB-",
+    "cor": "vermelho",
+    "tipoUsuario": "Artesão",
+    "interesses": [
+      "artesanato com recicláveis",
+      "latas decoradas",
+      "papelão reaproveitado",
+      "oficinas comunitárias"
+    ],
+    "biografiaCurta": "Rolândia - PR: gosta de mostrar como pequenos detalhes transformam materiais descartados em peças funcionais.",
+    "frequenciaParticipacao": "Participa semanalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Anthony Luís Bernardes",
+        "tipo": "troca técnicas de acabamento com",
+        "contexto": "ajuda a melhorar pintura, colagem, corte e durabilidade dos projetos recicláveis",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Felipe Eduardo Cláudio Carvalho",
+        "tipo": "comenta projetos criativos de",
+        "contexto": "sugere formas de transformar resíduos em objetos úteis e bem acabados",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Mateus Oliver Campos",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Elias Davi Guilherme da Luz",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Daniel João Geraldo Assis",
+    "idade": 56,
+    "cpf": "047.816.579-07",
+    "rg": "22.696.319-6",
+    "data_nasc": "06/06/1970",
+    "sexo": "Masculino",
+    "signo": "Gêmeos",
+    "mae": "Carla Luciana",
+    "pai": "Roberto Fábio Martin Assis",
+    "email": "daniel-assis80@fibria.com.br",
+    "senha": "cmZnWdRMtQ",
+    "cep": "86065-480",
+    "endereco": "Rua Serra Formosa",
+    "numero": 957,
+    "bairro": "Bandeirantes",
+    "cidade": "Londrina",
+    "estado": "PR",
+    "telefone_fixo": "(43) 3773-5141",
+    "celular": "(43) 99351-8041",
+    "altura": "1,92",
+    "peso": 51,
+    "tipo_sanguineo": "A+",
+    "cor": "laranja",
+    "tipoUsuario": "Professor",
+    "interesses": [
+      "projetos escolares sustentáveis",
+      "feira de ciências",
+      "ODS 12",
+      "educação ambiental"
+    ],
+    "biografiaCurta": "Londrina - PR: incentiva atividades de educação ambiental e usa exemplos reais para aproximar tecnologia e ODS 12.",
+    "frequenciaParticipacao": "Participa diariamente",
+    "relacionamentos": [
+      {
+        "usuario": "José Elias Fernandes",
+        "tipo": "responde dúvidas de",
+        "contexto": "orienta estudantes sobre segurança, método científico e relação com o ODS 12",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Juan Gustavo Gomes",
+        "tipo": "organiza atividades educativas com",
+        "contexto": "transforma publicações do feed em oficinas, debates e práticas de sala de aula",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Rodrigo Yuri Viana",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Diogo Nathan da Luz",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Raimundo Leonardo Vieira",
+    "idade": 21,
+    "cpf": "875.198.519-58",
+    "rg": "13.356.625-0",
+    "data_nasc": "03/06/2005",
+    "sexo": "Masculino",
+    "signo": "Gêmeos",
+    "mae": "Betina Isis Nicole",
+    "pai": "Felipe Paulo Julio Vieira",
+    "email": "raimundo_leonardo_vieira@hotrmail.com",
+    "senha": "oCnMDbdd1P",
+    "cep": "84046-450",
+    "endereco": "Rua Arambé",
+    "numero": 418,
+    "bairro": "Colônia Dona Luíza",
+    "cidade": "Ponta Grossa",
+    "estado": "PR",
+    "telefone_fixo": "(42) 2984-1987",
+    "celular": "(42) 99658-5799",
+    "altura": "1,72",
+    "peso": 55,
+    "tipo_sanguineo": "AB-",
+    "cor": "azul",
+    "tipoUsuario": "Ambientalista",
+    "interesses": [
+      "coleta seletiva",
+      "compostagem",
+      "redução de resíduos",
+      "cidades sustentáveis"
+    ],
+    "biografiaCurta": "Ponta Grossa - PR: participa de conversas sobre coleta seletiva, compostagem e cuidado com espaços urbanos.",
+    "frequenciaParticipacao": "Participa 4 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "José Hugo Juan Moura",
+        "tipo": "acompanha campanhas de",
+        "contexto": "fortalece discussões sobre coleta seletiva, compostagem e redução de resíduos",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Ryan Diego Pires",
+        "tipo": "responde dúvidas ambientais de",
+        "contexto": "explica impactos de descarte incorreto e incentiva consumo responsável",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Anderson Davi Campos",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Emanuel Theo Kevin Almeida",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Rodrigo Eduardo Levi Cardoso",
+    "idade": 43,
+    "cpf": "656.607.389-23",
+    "rg": "31.243.061-9",
+    "data_nasc": "08/02/1983",
+    "sexo": "Masculino",
+    "signo": "Aquário",
+    "mae": "Ester Manuela Catarina",
+    "pai": "Bruno Sebastião Cauê Cardoso",
+    "email": "rodrigoeduardocardoso@p4ed.com",
+    "senha": "50JYTscXhf",
+    "cep": "87506-060",
+    "endereco": "Rua José Roberto Janeiro",
+    "numero": 811,
+    "bairro": "Jardim Petrópolis",
+    "cidade": "Umuarama",
+    "estado": "PR",
+    "telefone_fixo": "(44) 2674-3787",
+    "celular": "(44) 99168-3420",
+    "altura": "1,63",
+    "peso": 60,
+    "tipo_sanguineo": "B+",
+    "cor": "laranja",
+    "tipoUsuario": "Pai/Mãe",
+    "interesses": [
+      "atividades em família",
+      "brinquedos recicláveis",
+      "descarte doméstico",
+      "consumo consciente"
+    ],
+    "biografiaCurta": "Umuarama - PR: acompanha ideias simples para transformar resíduos de casa em aprendizado.",
+    "frequenciaParticipacao": "Participa semanalmente",
+    "relacionamentos": [
+      {
+        "usuario": "José Kevin Roberto Moraes",
+        "tipo": "costuma comentar publicações de",
+        "contexto": "relata experiências de casa e pergunta como adaptar os projetos para crianças",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Yago Danilo Melo",
+        "tipo": "troca experiências familiares com",
+        "contexto": "adapta ideias sustentáveis para tarefas domésticas e trabalhos escolares",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Martin Miguel Assunção",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Leonardo Nelson Souza",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Heitor Kaique Bryan Jesus",
+    "idade": 19,
+    "cpf": "858.258.539-01",
+    "rg": "20.077.954-0",
+    "data_nasc": "27/02/2007",
+    "sexo": "Masculino",
+    "signo": "Peixes",
+    "mae": "Aline Eliane Lívia",
+    "pai": "Nicolas Iago Leandro Jesus",
+    "email": "heitorkaiquejesus@saa.com.br",
+    "senha": "Q6lQZS1O8Y",
+    "cep": "82315-130",
+    "endereco": "Rua Ludovico Lucca",
+    "numero": 923,
+    "bairro": "São Braz",
+    "cidade": "Curitiba",
+    "estado": "PR",
+    "telefone_fixo": "(41) 3900-5879",
+    "celular": "(41) 99723-2596",
+    "altura": "1,69",
+    "peso": 94,
+    "tipo_sanguineo": "AB+",
+    "cor": "verde",
+    "tipoUsuario": "Estudante",
+    "interesses": [
+      "reutilização criativa",
+      "trabalhos escolares",
+      "horta com PET",
+      "tecnologia sustentável"
+    ],
+    "biografiaCurta": "Curitiba - PR: participa de desafios escolares sobre sustentabilidade e gosta de testar ideias práticas em grupo.",
+    "frequenciaParticipacao": "Participa 3 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Benício Carlos Pereira",
+        "tipo": "costuma comentar publicações de",
+        "contexto": "acompanha tutoriais que podem virar atividade escolar ou projeto de feira de ciências",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "José Elias Fernandes",
+        "tipo": "participa de projetos maker com",
+        "contexto": "testa protótipos simples com PET, papelão e materiais reaproveitados",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Lucca Sebastião Mendes",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Martin Miguel Assunção",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Mário Alexandre Aragão",
+    "idade": 40,
+    "cpf": "796.369.849-05",
+    "rg": "33.677.945-8",
+    "data_nasc": "01/03/1986",
+    "sexo": "Masculino",
+    "signo": "Peixes",
+    "mae": "Andrea Cristiane",
+    "pai": "André Samuel Thiago Aragão",
+    "email": "mario-aragao78@aquino.com.br",
+    "senha": "GdZJIS8Pw4",
+    "cep": "84070-390",
+    "endereco": "Rua Pedro Álvares Cabral",
+    "numero": 506,
+    "bairro": "Nova Rússia",
+    "cidade": "Ponta Grossa",
+    "estado": "PR",
+    "telefone_fixo": "(42) 3939-6569",
+    "celular": "(42) 98161-0277",
+    "altura": "1,90",
+    "peso": 62,
+    "tipo_sanguineo": "A-",
+    "cor": "verde",
+    "tipoUsuario": "Maker",
+    "interesses": [
+      "protótipos com sucata",
+      "foguete de garrafa PET",
+      "ferramentas simples",
+      "experimentos DIY"
+    ],
+    "biografiaCurta": "Ponta Grossa - PR: participa com ideias de construção, adaptação de peças e experimentos sustentáveis.",
+    "frequenciaParticipacao": "Participa quinzenalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Juan Gustavo Gomes",
+        "tipo": "participa de projetos maker com",
+        "contexto": "monta protótipos, experimentos com PET e soluções DIY para a comunidade",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Calebe Levi Bernardo Ribeiro",
+        "tipo": "publica testes práticos para",
+        "contexto": "mostra erros, ajustes e materiais que funcionaram em experiências sustentáveis",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Anthony Luís Bernardes",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Anthony Caio Carlos Eduardo Lima",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Diogo Nathan da Luz",
+    "idade": 57,
+    "cpf": "415.476.139-04",
+    "rg": "43.860.290-0",
+    "data_nasc": "04/06/1969",
+    "sexo": "Masculino",
+    "signo": "Gêmeos",
+    "mae": "Emilly Elaine",
+    "pai": "Marcelo Bento Theo da Luz",
+    "email": "diogo.nathan.daluz@tuds.com.br",
+    "senha": "YRfHr3B9pf",
+    "cep": "85603-875",
+    "endereco": "Rua Aurelio Antonio Negri",
+    "numero": 131,
+    "bairro": "Aeroporto",
+    "cidade": "Francisco Beltrão",
+    "estado": "PR",
+    "telefone_fixo": "(46) 2956-5525",
+    "celular": "(46) 98546-7516",
+    "altura": "1,82",
+    "peso": 107,
+    "tipo_sanguineo": "A+",
+    "cor": "azul",
+    "tipoUsuario": "Professor",
+    "interesses": [
+      "projetos escolares sustentáveis",
+      "feira de ciências",
+      "ODS 12",
+      "educação ambiental"
+    ],
+    "biografiaCurta": "Francisco Beltrão - PR: acompanha publicações que possam virar oficinas, debates e práticas educativas.",
+    "frequenciaParticipacao": "Participa diariamente",
+    "relacionamentos": [
+      {
+        "usuario": "Rodrigo Yuri Viana",
+        "tipo": "responde dúvidas de",
+        "contexto": "orienta estudantes sobre segurança, método científico e relação com o ODS 12",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Danilo Benjamin Lucas Peixoto",
+        "tipo": "organiza atividades educativas com",
+        "contexto": "transforma publicações do feed em oficinas, debates e práticas de sala de aula",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Ryan Arthur Freitas",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Oliver Ian Lopes",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Emanuel Theo Kevin Almeida",
+    "idade": 29,
+    "cpf": "687.473.359-12",
+    "rg": "39.309.918-0",
+    "data_nasc": "05/04/1997",
+    "sexo": "Masculino",
+    "signo": "Áries",
+    "mae": "Sara Melissa Sebastiana",
+    "pai": "Roberto Marcelo Leandro Almeida",
+    "email": "emanueltheoalmeida@alvesbarcelos.com.br",
+    "senha": "hE7juNNzr5",
+    "cep": "86706-812",
+    "endereco": "Rua Jacupiranga",
+    "numero": 361,
+    "bairro": "Jardim Planalto",
+    "cidade": "Arapongas",
+    "estado": "PR",
+    "telefone_fixo": "(43) 3896-3071",
+    "celular": "(43) 98689-3764",
+    "altura": "1,76",
+    "peso": 77,
+    "tipo_sanguineo": "A-",
+    "cor": "preto",
+    "tipoUsuario": "Ambientalista",
+    "interesses": [
+      "coleta seletiva",
+      "compostagem",
+      "redução de resíduos",
+      "cidades sustentáveis"
+    ],
+    "biografiaCurta": "Arapongas - PR: acompanha ações comunitárias de redução de resíduos e incentiva escolhas responsáveis no dia a dia.",
+    "frequenciaParticipacao": "Participa 4 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Ryan Arthur Freitas",
+        "tipo": "acompanha campanhas de",
+        "contexto": "fortalece discussões sobre coleta seletiva, compostagem e redução de resíduos",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Nelson Leonardo Francisco dos Santos",
+        "tipo": "responde dúvidas ambientais de",
+        "contexto": "explica impactos de descarte incorreto e incentiva consumo responsável",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Yago Danilo Melo",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Rodrigo Yuri Viana",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Cláudio Pedro Manoel da Mota",
+        "tipo": "costuma comentar publicações de",
+        "contexto": "acompanha experimentos com PET para feira de ciências e pergunta detalhes técnicos, como pressão e materiais usados",
+        "frequencia": "frequente"
+      }
+    ]
+  },
+  {
+    "nome": "Bento Thomas Figueiredo",
+    "idade": 25,
+    "cpf": "008.656.949-07",
+    "rg": "14.336.475-3",
+    "data_nasc": "20/01/2001",
+    "sexo": "Masculino",
+    "signo": "Capricórnio",
+    "mae": "Caroline Regina",
+    "pai": "Leonardo Samuel Renan Figueiredo",
+    "email": "bento-figueiredo70@cmfcequipamentos.com.br",
+    "senha": "1qxe8tCGBQ",
+    "cep": "83206-114",
+    "endereco": "Acesso José de Jesus",
+    "numero": 565,
+    "bairro": "Palmital",
+    "cidade": "Paranaguá",
+    "estado": "PR",
+    "telefone_fixo": "(41) 2597-8228",
+    "celular": "(41) 98246-2957",
+    "altura": "1,66",
+    "peso": 61,
+    "tipo_sanguineo": "A-",
+    "cor": "laranja",
+    "tipoUsuario": "Estudante",
+    "interesses": [
+      "reutilização criativa",
+      "trabalhos escolares",
+      "horta com PET",
+      "tecnologia sustentável"
+    ],
+    "biografiaCurta": "Paranaguá - PR: usa a comunidade para trocar ideias de trabalhos, feira de ciências e reaproveitamento de materiais.",
+    "frequenciaParticipacao": "Participa 3 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Juan André Fogaça",
+        "tipo": "costuma comentar publicações de",
+        "contexto": "acompanha tutoriais que podem virar atividade escolar ou projeto de feira de ciências",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Gabriel Enrico Almada",
+        "tipo": "participa de projetos maker com",
+        "contexto": "testa protótipos simples com PET, papelão e materiais reaproveitados",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Bento Paulo Marcos Araújo",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Henry Marcos Vinicius Ian Mendes",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Benício Felipe Antonio Bernardes",
+    "idade": 23,
+    "cpf": "660.578.079-52",
+    "rg": "24.974.927-0",
+    "data_nasc": "05/06/2003",
+    "sexo": "Masculino",
+    "signo": "Gêmeos",
+    "mae": "Isabelle Vera Rita",
+    "pai": "Miguel Nathan Bernardes",
+    "email": "benicio.felipe.bernardes@gamil.com",
+    "senha": "uIRHQXNTE1",
+    "cep": "84020-225",
+    "endereco": "Rua Cândida Mendes Braz",
+    "numero": 626,
+    "bairro": "Uvaranas",
+    "cidade": "Ponta Grossa",
+    "estado": "PR",
+    "telefone_fixo": "(42) 2595-5392",
+    "celular": "(42) 98640-4615",
+    "altura": "1,83",
+    "peso": 110,
+    "tipo_sanguineo": "AB+",
+    "cor": "verde",
+    "tipoUsuario": "Maker",
+    "interesses": [
+      "protótipos com sucata",
+      "foguete de garrafa PET",
+      "ferramentas simples",
+      "experimentos DIY"
+    ],
+    "biografiaCurta": "Ponta Grossa - PR: acompanha projetos DIY que unem tecnologia, reaproveitamento e aprendizagem prática.",
+    "frequenciaParticipacao": "Participa quinzenalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Rodrigo Yuri Viana",
+        "tipo": "participa de projetos maker com",
+        "contexto": "monta protótipos, experimentos com PET e soluções DIY para a comunidade",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "João Raul Antonio Galvão",
+        "tipo": "publica testes práticos para",
+        "contexto": "mostra erros, ajustes e materiais que funcionaram em experiências sustentáveis",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Anthony Luís Bernardes",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Mário Alexandre Aragão",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Osvaldo Vitor da Silva",
+    "idade": 56,
+    "cpf": "791.719.149-43",
+    "rg": "29.838.140-0",
+    "data_nasc": "12/03/1970",
+    "sexo": "Masculino",
+    "signo": "Peixes",
+    "mae": "Adriana Mariana Mariah",
+    "pai": "Heitor Thiago Sebastião da Silva",
+    "email": "osvaldo-dasilva70@sestito.com.br",
+    "senha": "J5cFengEqG",
+    "cep": "83406-520",
+    "endereco": "Rua Itajubá",
+    "numero": 137,
+    "bairro": "Monza",
+    "cidade": "Colombo",
+    "estado": "PR",
+    "telefone_fixo": "(41) 3906-0920",
+    "celular": "(41) 98614-2921",
+    "altura": "1,60",
+    "peso": 63,
+    "tipo_sanguineo": "AB+",
+    "cor": "laranja",
+    "tipoUsuario": "Pai/Mãe",
+    "interesses": [
+      "atividades em família",
+      "brinquedos recicláveis",
+      "descarte doméstico",
+      "consumo consciente"
+    ],
+    "biografiaCurta": "Colombo - PR: procura atividades sustentáveis para fazer com a família e levar para a rotina doméstica.",
+    "frequenciaParticipacao": "Participa semanalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Vinicius Caio da Rosa",
+        "tipo": "costuma comentar publicações de",
+        "contexto": "relata experiências de casa e pergunta como adaptar os projetos para crianças",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Rodrigo Luan Novaes",
+        "tipo": "troca experiências familiares com",
+        "contexto": "adapta ideias sustentáveis para tarefas domésticas e trabalhos escolares",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Manuel Oliver Rezende",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Lucca Sebastião Mendes",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Pedro Rafael Murilo Nunes",
+    "idade": 51,
+    "cpf": "191.074.289-95",
+    "rg": "41.383.808-0",
+    "data_nasc": "27/02/1975",
+    "sexo": "Masculino",
+    "signo": "Peixes",
+    "mae": "Ayla Isabelle Isabelly",
+    "pai": "Murilo Julio Marcos Vinicius Nunes",
+    "email": "pedrorafaelnunes@aircominternational.com",
+    "senha": "yjE8YiCDAm",
+    "cep": "85804-630",
+    "endereco": "Rua Maria Luiza Saraiva",
+    "numero": 893,
+    "bairro": "Santos Dumont",
+    "cidade": "Cascavel",
+    "estado": "PR",
+    "telefone_fixo": "(45) 3655-5785",
+    "celular": "(45) 99183-7023",
+    "altura": "1,87",
+    "peso": 109,
+    "tipo_sanguineo": "AB-",
+    "cor": "roxo",
+    "tipoUsuario": "Maker",
+    "interesses": [
+      "protótipos com sucata",
+      "foguete de garrafa PET",
+      "ferramentas simples",
+      "experimentos DIY"
+    ],
+    "biografiaCurta": "Cascavel - PR: participa com ideias de construção, adaptação de peças e experimentos sustentáveis.",
+    "frequenciaParticipacao": "Participa quinzenalmente",
+    "relacionamentos": [
+      {
+        "usuario": "João Raul Antonio Galvão",
+        "tipo": "participa de projetos maker com",
+        "contexto": "monta protótipos, experimentos com PET e soluções DIY para a comunidade",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Enrico Nathan Luan Assunção",
+        "tipo": "publica testes práticos para",
+        "contexto": "mostra erros, ajustes e materiais que funcionaram em experiências sustentáveis",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Sérgio Carlos Rocha",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "José Elias Fernandes",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Elias Davi Guilherme da Luz",
+    "idade": 28,
+    "cpf": "286.106.259-23",
+    "rg": "27.801.346-6",
+    "data_nasc": "13/05/1998",
+    "sexo": "Masculino",
+    "signo": "Touro",
+    "mae": "Isabel Juliana Josefa",
+    "pai": "Henry Victor da Luz",
+    "email": "eliasdavidaluz@hardquality.com.br",
+    "senha": "rB3fWjDHEE",
+    "cep": "86058-112",
+    "endereco": "Rua Parque Nacional do Superagüi",
+    "numero": 911,
+    "bairro": "Esperança",
+    "cidade": "Londrina",
+    "estado": "PR",
+    "telefone_fixo": "(43) 2803-8704",
+    "celular": "(43) 98436-4931",
+    "altura": "1,74",
+    "peso": 58,
+    "tipo_sanguineo": "B-",
+    "cor": "verde",
+    "tipoUsuario": "Artesão",
+    "interesses": [
+      "artesanato com recicláveis",
+      "latas decoradas",
+      "papelão reaproveitado",
+      "oficinas comunitárias"
+    ],
+    "biografiaCurta": "Londrina - PR: gosta de mostrar como pequenos detalhes transformam materiais descartados em peças funcionais.",
+    "frequenciaParticipacao": "Participa semanalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Anthony Caio Carlos Eduardo Lima",
+        "tipo": "troca técnicas de acabamento com",
+        "contexto": "ajuda a melhorar pintura, colagem, corte e durabilidade dos projetos recicláveis",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Anderson Calebe Raimundo Ramos",
+        "tipo": "comenta projetos criativos de",
+        "contexto": "sugere formas de transformar resíduos em objetos úteis e bem acabados",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "João Raul Antonio Galvão",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Vinicius Caio da Rosa",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Anthony Luís Bernardes",
+    "idade": 64,
+    "cpf": "492.220.629-90",
+    "rg": "15.868.680-9",
+    "data_nasc": "09/05/1962",
+    "sexo": "Masculino",
+    "signo": "Touro",
+    "mae": "Isabela Nicole Emilly",
+    "pai": "Iago João Renato Bernardes",
+    "email": "anthony.luis.bernardes@leiloesjudiciais.com.br",
+    "senha": "UwShkQMA2n",
+    "cep": "84035-640",
+    "endereco": "Rua Teodoro Sampaio",
+    "numero": 262,
+    "bairro": "Oficinas",
+    "cidade": "Ponta Grossa",
+    "estado": "PR",
+    "telefone_fixo": "(42) 3594-4653",
+    "celular": "(42) 98404-6030",
+    "altura": "1,87",
+    "peso": 60,
+    "tipo_sanguineo": "AB-",
+    "cor": "azul",
+    "tipoUsuario": "Ambientalista",
+    "interesses": [
+      "coleta seletiva",
+      "compostagem",
+      "redução de resíduos",
+      "cidades sustentáveis"
+    ],
+    "biografiaCurta": "Ponta Grossa - PR: acompanha ações comunitárias de redução de resíduos e incentiva escolhas responsáveis no dia a dia.",
+    "frequenciaParticipacao": "Participa 4 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Anderson Calebe Raimundo Ramos",
+        "tipo": "acompanha campanhas de",
+        "contexto": "fortalece discussões sobre coleta seletiva, compostagem e redução de resíduos",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Ryan Márcio Julio de Paula",
+        "tipo": "responde dúvidas ambientais de",
+        "contexto": "explica impactos de descarte incorreto e incentiva consumo responsável",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Benício Felipe Antonio Bernardes",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Raimundo Leonardo Vieira",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Samuel Roberto Ferreira",
+    "idade": 68,
+    "cpf": "520.249.149-26",
+    "rg": "16.126.553-4",
+    "data_nasc": "24/03/1958",
+    "sexo": "Masculino",
+    "signo": "Áries",
+    "mae": "Adriana Giovanna",
+    "pai": "Severino Levi Ferreira",
+    "email": "samuel_ferreira@tasaut.com.br",
+    "senha": "zkzzGUSEL8",
+    "cep": "86050-635",
+    "endereco": "Rua Albert Schweitzer",
+    "numero": 310,
+    "bairro": "Universitário",
+    "cidade": "Londrina",
+    "estado": "PR",
+    "telefone_fixo": "(43) 2716-8154",
+    "celular": "(43) 99285-9455",
+    "altura": "1,97",
+    "peso": 103,
+    "tipo_sanguineo": "A-",
+    "cor": "roxo",
+    "tipoUsuario": "Moderador",
+    "interesses": [
+      "organização da comunidade",
+      "curadoria de conteúdo",
+      "segurança nas oficinas",
+      "boas práticas ambientais"
+    ],
+    "biografiaCurta": "Londrina - PR: faz curadoria de publicações úteis e orienta interações com foco educativo.",
+    "frequenciaParticipacao": "Participa diariamente",
+    "relacionamentos": [
+      {
+        "usuario": "Iago Carlos Eduardo Yago Barros",
+        "tipo": "modera discussões de",
+        "contexto": "mantém conversas organizadas, acolhedoras e focadas em aprendizagem",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Rodrigo Luan Novaes",
+        "tipo": "conecta publicações de",
+        "contexto": "aproxima dúvidas parecidas e indica conteúdos úteis dentro da comunidade",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Daniel João Geraldo Assis",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Sérgio Carlos Rocha",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Lucca Sebastião Mendes",
+    "idade": 45,
+    "cpf": "135.962.949-16",
+    "rg": "15.515.835-1",
+    "data_nasc": "07/06/1981",
+    "sexo": "Masculino",
+    "signo": "Gêmeos",
+    "mae": "Flávia Beatriz Isabelly",
+    "pai": "Igor Isaac Mendes",
+    "email": "lucca_mendes@digen.com.br",
+    "senha": "WM6JX782NS",
+    "cep": "81490-034",
+    "endereco": "Rua Theodorus Maria Gerardus Bon",
+    "numero": 853,
+    "bairro": "Campo de Santana",
+    "cidade": "Curitiba",
+    "estado": "PR",
+    "telefone_fixo": "(41) 2526-4450",
+    "celular": "(41) 99349-0656",
+    "altura": "1,63",
+    "peso": 71,
+    "tipo_sanguineo": "B-",
+    "cor": "vermelho",
+    "tipoUsuario": "Pai/Mãe",
+    "interesses": [
+      "atividades em família",
+      "brinquedos recicláveis",
+      "descarte doméstico",
+      "consumo consciente"
+    ],
+    "biografiaCurta": "Curitiba - PR: acompanha ideias simples para transformar resíduos de casa em aprendizado.",
+    "frequenciaParticipacao": "Participa semanalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Henry Marcos Vinicius Ian Mendes",
+        "tipo": "costuma comentar publicações de",
+        "contexto": "relata experiências de casa e pergunta como adaptar os projetos para crianças",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Rafael Leonardo Melo",
+        "tipo": "troca experiências familiares com",
+        "contexto": "adapta ideias sustentáveis para tarefas domésticas e trabalhos escolares",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Otávio Ian da Costa",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Osvaldo Vitor da Silva",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Manuel Eduardo Sales",
+    "idade": 35,
+    "cpf": "892.457.299-74",
+    "rg": "48.854.813-5",
+    "data_nasc": "18/04/1991",
+    "sexo": "Masculino",
+    "signo": "Áries",
+    "mae": "Raquel Carolina",
+    "pai": "Paulo Raimundo Sales",
+    "email": "manuel_sales@ovale.com.br",
+    "senha": "dZNa32S2JA",
+    "cep": "85855-705",
+    "endereco": "Rua João Gonçalves Batista",
+    "numero": 208,
+    "bairro": "Vila Carima",
+    "cidade": "Foz do Iguaçu",
+    "estado": "PR",
+    "telefone_fixo": "(45) 2722-8388",
+    "celular": "(45) 98935-9822",
+    "altura": "1,96",
+    "peso": 100,
+    "tipo_sanguineo": "AB-",
+    "cor": "vermelho",
+    "tipoUsuario": "Professor",
+    "interesses": [
+      "projetos escolares sustentáveis",
+      "feira de ciências",
+      "ODS 12",
+      "educação ambiental"
+    ],
+    "biografiaCurta": "Foz do Iguaçu - PR: incentiva atividades de educação ambiental e usa exemplos reais para aproximar tecnologia e ODS 12.",
+    "frequenciaParticipacao": "Participa diariamente",
+    "relacionamentos": [
+      {
+        "usuario": "Luís Daniel Rodrigues",
+        "tipo": "responde dúvidas de",
+        "contexto": "orienta estudantes sobre segurança, método científico e relação com o ODS 12",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Cláudio Pedro Manoel da Mota",
+        "tipo": "organiza atividades educativas com",
+        "contexto": "transforma publicações do feed em oficinas, debates e práticas de sala de aula",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Benício Carlos Pereira",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Oliver Ian Lopes",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Luiz Vicente Cláudio da Rocha",
+    "idade": 64,
+    "cpf": "905.908.299-04",
+    "rg": "26.496.467-6",
+    "data_nasc": "08/02/1962",
+    "sexo": "Masculino",
+    "signo": "Aquário",
+    "mae": "Elaine Tatiane Laís",
+    "pai": "Manuel Filipe da Rocha",
+    "email": "luiz-darocha85@comercialmendes.net",
+    "senha": "7ZyB1FDyhz",
+    "cep": "85035-115",
+    "endereco": "Rua Francisco Kulka",
+    "numero": 765,
+    "bairro": "Dos Estados",
+    "cidade": "Guarapuava",
+    "estado": "PR",
+    "telefone_fixo": "(42) 2844-9759",
+    "celular": "(42) 99500-5199",
+    "altura": "1,79",
+    "peso": 66,
+    "tipo_sanguineo": "AB-",
+    "cor": "vermelho",
+    "tipoUsuario": "Reciclador",
+    "interesses": [
+      "triagem de materiais",
+      "pontos de entrega voluntária",
+      "descarte consciente",
+      "economia circular"
+    ],
+    "biografiaCurta": "Guarapuava - PR: observa o impacto real dos resíduos na cidade e valoriza conteúdos de descarte consciente.",
+    "frequenciaParticipacao": "Participa 2 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Iago Carlos Eduardo Yago Barros",
+        "tipo": "responde dúvidas de descarte de",
+        "contexto": "orienta sobre triagem, pontos de entrega e separação correta de resíduos",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Mateus Oliver Campos",
+        "tipo": "valida orientações práticas de",
+        "contexto": "confere se as dicas do feed fazem sentido para a rotina real da reciclagem",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Pedro Heitor Almada",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Anderson Davi Campos",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Benício Carlos Pereira",
+    "idade": 26,
+    "cpf": "297.317.439-28",
+    "rg": "34.790.941-3",
+    "data_nasc": "20/01/2000",
+    "sexo": "Masculino",
+    "signo": "Capricórnio",
+    "mae": "Sebastiana Sarah Débora",
+    "pai": "Joaquim Enzo Kauê Pereira",
+    "email": "benicio.carlos.pereira@betti.com.br",
+    "senha": "Rm2AZKiu14",
+    "cep": "85856-340",
+    "endereco": "Rua Arthur Texdorf",
+    "numero": 317,
+    "bairro": "Jardim São Paulo II",
+    "cidade": "Foz do Iguaçu",
+    "estado": "PR",
+    "telefone_fixo": "(45) 3603-8316",
+    "celular": "(45) 99295-9470",
+    "altura": "1,68",
+    "peso": 100,
+    "tipo_sanguineo": "AB-",
+    "cor": "roxo",
+    "tipoUsuario": "Artesão",
+    "interesses": [
+      "artesanato com recicláveis",
+      "latas decoradas",
+      "papelão reaproveitado",
+      "oficinas comunitárias"
+    ],
+    "biografiaCurta": "Foz do Iguaçu - PR: gosta de mostrar como pequenos detalhes transformam materiais descartados em peças funcionais.",
+    "frequenciaParticipacao": "Participa semanalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Leonardo Nelson Souza",
+        "tipo": "troca técnicas de acabamento com",
+        "contexto": "ajuda a melhorar pintura, colagem, corte e durabilidade dos projetos recicláveis",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Giovanni Caleb Benjamin Ferreira",
+        "tipo": "comenta projetos criativos de",
+        "contexto": "sugere formas de transformar resíduos em objetos úteis e bem acabados",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Anthony Julio Lucca Porto",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "João Raul Antonio Galvão",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Felipe Eduardo Cláudio Carvalho",
+    "idade": 38,
+    "cpf": "069.294.309-94",
+    "rg": "21.783.335-4",
+    "data_nasc": "24/05/1988",
+    "sexo": "Masculino",
+    "signo": "Gêmeos",
+    "mae": "Débora Aline Tatiane",
+    "pai": "Erick Cláudio Theo Carvalho",
+    "email": "felipe-carvalho99@aol.com",
+    "senha": "tknb6QsIcI",
+    "cep": "83501-490",
+    "endereco": "Rua São Mateus",
+    "numero": 810,
+    "bairro": "Jardim Monte Santo",
+    "cidade": "Almirante Tamandaré",
+    "estado": "PR",
+    "telefone_fixo": "(41) 3859-2269",
+    "celular": "(41) 99427-2686",
+    "altura": "1,61",
+    "peso": 70,
+    "tipo_sanguineo": "O-",
+    "cor": "vermelho",
+    "tipoUsuario": "Ambientalista",
+    "interesses": [
+      "coleta seletiva",
+      "compostagem",
+      "redução de resíduos",
+      "cidades sustentáveis"
+    ],
+    "biografiaCurta": "Almirante Tamandaré - PR: acompanha ações comunitárias de redução de resíduos e incentiva escolhas responsáveis no dia a dia.",
+    "frequenciaParticipacao": "Participa 4 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Diogo Nathan da Luz",
+        "tipo": "acompanha campanhas de",
+        "contexto": "fortalece discussões sobre coleta seletiva, compostagem e redução de resíduos",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Samuel Roberto Ferreira",
+        "tipo": "responde dúvidas ambientais de",
+        "contexto": "explica impactos de descarte incorreto e incentiva consumo responsável",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Emanuel Theo Kevin Almeida",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Enrico Nathan Luan Assunção",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Guilherme Joaquim Nogueira",
+    "idade": 31,
+    "cpf": "036.746.149-87",
+    "rg": "31.730.324-7",
+    "data_nasc": "13/03/1995",
+    "sexo": "Masculino",
+    "signo": "Peixes",
+    "mae": "Raquel Sarah Lívia",
+    "pai": "Marcos Vinicius Diogo Oliver Nogueira",
+    "email": "guilherme_joaquim_nogueira@abcautoservice.net",
+    "senha": "N9pyCGaHw9",
+    "cep": "83404-560",
+    "endereco": "Travessa Washington",
+    "numero": 290,
+    "bairro": "Campo Pequeno",
+    "cidade": "Colombo",
+    "estado": "PR",
+    "telefone_fixo": "(41) 2613-5266",
+    "celular": "(41) 98493-5385",
+    "altura": "1,83",
+    "peso": 77,
+    "tipo_sanguineo": "B-",
+    "cor": "azul",
+    "tipoUsuario": "Reciclador",
+    "interesses": [
+      "triagem de materiais",
+      "pontos de entrega voluntária",
+      "descarte consciente",
+      "economia circular"
+    ],
+    "biografiaCurta": "Colombo - PR: observa o impacto real dos resíduos na cidade e valoriza conteúdos de descarte consciente.",
+    "frequenciaParticipacao": "Participa 2 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Anderson Calebe Raimundo Ramos",
+        "tipo": "responde dúvidas de descarte de",
+        "contexto": "orienta sobre triagem, pontos de entrega e separação correta de resíduos",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Cláudio Pedro Manoel da Mota",
+        "tipo": "valida orientações práticas de",
+        "contexto": "confere se as dicas do feed fazem sentido para a rotina real da reciclagem",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Osvaldo Vitor da Silva",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Anderson Davi Campos",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "José Elias Fernandes",
+    "idade": 19,
+    "cpf": "474.969.329-49",
+    "rg": "45.507.551-7",
+    "data_nasc": "19/01/2007",
+    "sexo": "Masculino",
+    "signo": "Capricórnio",
+    "mae": "Sophia Bianca Benedita",
+    "pai": "Martin João Fernandes",
+    "email": "jose_fernandes@ogn.com.br",
+    "senha": "KJS4qoZMQs",
+    "cep": "83304-500",
+    "endereco": "Rua Francisco Alves Cordeiro Filho",
+    "numero": 591,
+    "bairro": "Marmeleiro",
+    "cidade": "Piraquara",
+    "estado": "PR",
+    "telefone_fixo": "(41) 2974-7459",
+    "celular": "(41) 98228-1852",
+    "altura": "1,77",
+    "peso": 109,
+    "tipo_sanguineo": "A+",
+    "cor": "preto",
+    "tipoUsuario": "Maker",
+    "interesses": [
+      "protótipos com sucata",
+      "foguete de garrafa PET",
+      "ferramentas simples",
+      "experimentos DIY"
+    ],
+    "biografiaCurta": "Piraquara - PR: acompanha projetos DIY que unem tecnologia, reaproveitamento e aprendizagem prática.",
+    "frequenciaParticipacao": "Participa quinzenalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Anthony Julio Lucca Porto",
+        "tipo": "participa de projetos maker com",
+        "contexto": "monta protótipos, experimentos com PET e soluções DIY para a comunidade",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Cláudio Pedro Manoel da Mota",
+        "tipo": "publica testes práticos para",
+        "contexto": "mostra erros, ajustes e materiais que funcionaram em experiências sustentáveis",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Oliver Ian Lopes",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Luís Daniel Rodrigues",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Jorge Breno Caldeira",
+    "idade": 33,
+    "cpf": "428.691.349-08",
+    "rg": "48.616.368-4",
+    "data_nasc": "20/01/1993",
+    "sexo": "Masculino",
+    "signo": "Capricórnio",
+    "mae": "Antonella Stella Bruna",
+    "pai": "Pedro Henrique Rafael Ian Caldeira",
+    "email": "jorge_breno_caldeira@tonyveiculos.com.br",
+    "senha": "nrxiqzhFmL",
+    "cep": "80740-310",
+    "endereco": "Rua Paulo Ziliotto",
+    "numero": 932,
+    "bairro": "Campina do Siqueira",
+    "cidade": "Curitiba",
+    "estado": "PR",
+    "telefone_fixo": "(41) 2900-5766",
+    "celular": "(41) 99484-8180",
+    "altura": "1,79",
+    "peso": 96,
+    "tipo_sanguineo": "A-",
+    "cor": "preto",
+    "tipoUsuario": "Professor",
+    "interesses": [
+      "projetos escolares sustentáveis",
+      "feira de ciências",
+      "ODS 12",
+      "educação ambiental"
+    ],
+    "biografiaCurta": "Curitiba - PR: incentiva atividades de educação ambiental e usa exemplos reais para aproximar tecnologia e ODS 12.",
+    "frequenciaParticipacao": "Participa diariamente",
+    "relacionamentos": [
+      {
+        "usuario": "Heitor Kaique Bryan Jesus",
+        "tipo": "responde dúvidas de",
+        "contexto": "orienta estudantes sobre segurança, método científico e relação com o ODS 12",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Emanuel Theo Kevin Almeida",
+        "tipo": "organiza atividades educativas com",
+        "contexto": "transforma publicações do feed em oficinas, debates e práticas de sala de aula",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Lucca Sebastião Mendes",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Diogo Nathan da Luz",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Juan André Fogaça",
+    "idade": 20,
+    "cpf": "122.610.099-68",
+    "rg": "46.349.027-7",
+    "data_nasc": "19/01/2006",
+    "sexo": "Masculino",
+    "signo": "Capricórnio",
+    "mae": "Kamilly Marlene",
+    "pai": "Cauã Caio Fogaça",
+    "email": "juan_andre_fogaca@icloud.com",
+    "senha": "10tzQXTCFU",
+    "cep": "86080-490",
+    "endereco": "Rua Josip Kloc",
+    "numero": 219,
+    "bairro": "Jardim Imagawa",
+    "cidade": "Londrina",
+    "estado": "PR",
+    "telefone_fixo": "(43) 3524-0576",
+    "celular": "(43) 99995-1738",
+    "altura": "1,69",
+    "peso": 90,
+    "tipo_sanguineo": "B-",
+    "cor": "laranja",
+    "tipoUsuario": "Artesão",
+    "interesses": [
+      "artesanato com recicláveis",
+      "latas decoradas",
+      "papelão reaproveitado",
+      "oficinas comunitárias"
+    ],
+    "biografiaCurta": "Londrina - PR: busca referências para oficinas manuais, lembranças sustentáveis e objetos úteis feitos com resíduos.",
+    "frequenciaParticipacao": "Participa semanalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Heitor Kaique Bryan Jesus",
+        "tipo": "troca técnicas de acabamento com",
+        "contexto": "ajuda a melhorar pintura, colagem, corte e durabilidade dos projetos recicláveis",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Emanuel Theo Kevin Almeida",
+        "tipo": "comenta projetos criativos de",
+        "contexto": "sugere formas de transformar resíduos em objetos úteis e bem acabados",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Elias Davi Guilherme da Luz",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Benício Carlos Pereira",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Sérgio Carlos Rocha",
+    "idade": 64,
+    "cpf": "622.337.569-75",
+    "rg": "10.880.462-8",
+    "data_nasc": "01/03/1962",
+    "sexo": "Masculino",
+    "signo": "Peixes",
+    "mae": "Alessandra Louise",
+    "pai": "Yago Diogo Antonio Rocha",
+    "email": "sergio.carlos.rocha@corpoclinica.com.br",
+    "senha": "rJqLtwfdSf",
+    "cep": "85819-610",
+    "endereco": "Rua Mascarenhas de Moraes",
+    "numero": 884,
+    "bairro": "Maria Luiza",
+    "cidade": "Cascavel",
+    "estado": "PR",
+    "telefone_fixo": "(45) 3982-2465",
+    "celular": "(45) 98601-9521",
+    "altura": "1,95",
+    "peso": 65,
+    "tipo_sanguineo": "B-",
+    "cor": "amarelo",
+    "tipoUsuario": "Moderador",
+    "interesses": [
+      "organização da comunidade",
+      "curadoria de conteúdo",
+      "segurança nas oficinas",
+      "boas práticas ambientais"
+    ],
+    "biografiaCurta": "Cascavel - PR: apoia a organização do feed para que estudantes, famílias e professores encontrem boas referências.",
+    "frequenciaParticipacao": "Participa diariamente",
+    "relacionamentos": [
+      {
+        "usuario": "Heitor Kaique Bryan Jesus",
+        "tipo": "modera discussões de",
+        "contexto": "mantém conversas organizadas, acolhedoras e focadas em aprendizagem",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Emanuel Theo Kevin Almeida",
+        "tipo": "conecta publicações de",
+        "contexto": "aproxima dúvidas parecidas e indica conteúdos úteis dentro da comunidade",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Gabriel Enrico Almada",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Samuel Roberto Ferreira",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Juan Gustavo Gomes",
+    "idade": 33,
+    "cpf": "316.181.019-86",
+    "rg": "33.720.340-4",
+    "data_nasc": "11/03/1993",
+    "sexo": "Masculino",
+    "signo": "Peixes",
+    "mae": "Alícia Luna",
+    "pai": "Ruan André Gomes",
+    "email": "juan-gomes79@fingrs.com.br",
+    "senha": "bobLcpkRE6",
+    "cep": "87208-058",
+    "endereco": "Rua Cassangua",
+    "numero": 583,
+    "bairro": "Zona 07",
+    "cidade": "Cianorte",
+    "estado": "PR",
+    "telefone_fixo": "(44) 3915-0400",
+    "celular": "(44) 99936-1160",
+    "altura": "1,96",
+    "peso": 76,
+    "tipo_sanguineo": "AB-",
+    "cor": "vermelho",
+    "tipoUsuario": "Ambientalista",
+    "interesses": [
+      "coleta seletiva",
+      "compostagem",
+      "redução de resíduos",
+      "cidades sustentáveis"
+    ],
+    "biografiaCurta": "Cianorte - PR: acompanha ações comunitárias de redução de resíduos e incentiva escolhas responsáveis no dia a dia.",
+    "frequenciaParticipacao": "Participa 4 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Guilherme Joaquim Nogueira",
+        "tipo": "acompanha campanhas de",
+        "contexto": "fortalece discussões sobre coleta seletiva, compostagem e redução de resíduos",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Sérgio Carlos Rocha",
+        "tipo": "responde dúvidas ambientais de",
+        "contexto": "explica impactos de descarte incorreto e incentiva consumo responsável",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Danilo Benjamin Lucas Peixoto",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Emanuel Theo Kevin Almeida",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Gabriel Enrico Almada",
+    "idade": 22,
+    "cpf": "115.715.119-11",
+    "rg": "15.361.855-3",
+    "data_nasc": "21/02/2004",
+    "sexo": "Masculino",
+    "signo": "Peixes",
+    "mae": "Rayssa Tatiane",
+    "pai": "Emanuel Gabriel Benjamin Almada",
+    "email": "gabriel.enrico.almada@soutorigotti.com.br",
+    "senha": "Oi45gf13H8",
+    "cep": "85818-430",
+    "endereco": "Rua Roma",
+    "numero": 248,
+    "bairro": "Cascavel Velho",
+    "cidade": "Cascavel",
+    "estado": "PR",
+    "telefone_fixo": "(45) 3605-5867",
+    "celular": "(45) 99585-4152",
+    "altura": "1,91",
+    "peso": 61,
+    "tipo_sanguineo": "AB-",
+    "cor": "verde",
+    "tipoUsuario": "Ambientalista",
+    "interesses": [
+      "coleta seletiva",
+      "compostagem",
+      "redução de resíduos",
+      "cidades sustentáveis"
+    ],
+    "biografiaCurta": "Cascavel - PR: participa de conversas sobre coleta seletiva, compostagem e cuidado com espaços urbanos.",
+    "frequenciaParticipacao": "Participa 4 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Jorge Breno Caldeira",
+        "tipo": "acompanha campanhas de",
+        "contexto": "fortalece discussões sobre coleta seletiva, compostagem e redução de resíduos",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Kaique Cláudio Otávio Duarte",
+        "tipo": "responde dúvidas ambientais de",
+        "contexto": "explica impactos de descarte incorreto e incentiva consumo responsável",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Sérgio Carlos Rocha",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Anthony Luís Bernardes",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Kaique Cláudio Otávio Duarte",
+    "idade": 75,
+    "cpf": "340.986.449-08",
+    "rg": "24.681.138-9",
+    "data_nasc": "08/01/1951",
+    "sexo": "Masculino",
+    "signo": "Capricórnio",
+    "mae": "Silvana Analu Clarice",
+    "pai": "Caleb Theo Filipe Duarte",
+    "email": "kaique_claudio_duarte@argosmineracao.com.br",
+    "senha": "Tm2SJFl5ka",
+    "cep": "80320-150",
+    "endereco": "Travessa Otávio Ribas Guimarães",
+    "numero": 494,
+    "bairro": "Portão",
+    "cidade": "Curitiba",
+    "estado": "PR",
+    "telefone_fixo": "(41) 3632-2346",
+    "celular": "(41) 98427-4871",
+    "altura": "1,72",
+    "peso": 68,
+    "tipo_sanguineo": "O-",
+    "cor": "vermelho",
+    "tipoUsuario": "Reciclador",
+    "interesses": [
+      "triagem de materiais",
+      "pontos de entrega voluntária",
+      "descarte consciente",
+      "economia circular"
+    ],
+    "biografiaCurta": "Curitiba - PR: ajuda a comunidade a entender o caminho dos materiais depois da coleta.",
+    "frequenciaParticipacao": "Participa 2 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Raimundo Leonardo Vieira",
+        "tipo": "responde dúvidas de descarte de",
+        "contexto": "orienta sobre triagem, pontos de entrega e separação correta de resíduos",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Diogo Nathan da Luz",
+        "tipo": "valida orientações práticas de",
+        "contexto": "confere se as dicas do feed fazem sentido para a rotina real da reciclagem",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Otávio Ian da Costa",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Guilherme Joaquim Nogueira",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Calebe Levi Bernardo Ribeiro",
+    "idade": 51,
+    "cpf": "906.883.439-88",
+    "rg": "14.577.044-8",
+    "data_nasc": "12/05/1975",
+    "sexo": "Masculino",
+    "signo": "Touro",
+    "mae": "Andrea Yasmin Allana",
+    "pai": "Arthur Levi Heitor Ribeiro",
+    "email": "calebe.levi.ribeiro@cenavip.com.br",
+    "senha": "PZzAjz3RcY",
+    "cep": "83609-382",
+    "endereco": "Rua Evaristo Joaquim Fressato",
+    "numero": 724,
+    "bairro": "Vila David Antônio",
+    "cidade": "Campo Largo",
+    "estado": "PR",
+    "telefone_fixo": "(41) 3821-6580",
+    "celular": "(41) 99832-3373",
+    "altura": "1,92",
+    "peso": 85,
+    "tipo_sanguineo": "AB+",
+    "cor": "preto",
+    "tipoUsuario": "Professor",
+    "interesses": [
+      "projetos escolares sustentáveis",
+      "feira de ciências",
+      "ODS 12",
+      "educação ambiental"
+    ],
+    "biografiaCurta": "Campo Largo - PR: incentiva atividades de educação ambiental e usa exemplos reais para aproximar tecnologia e ODS 12.",
+    "frequenciaParticipacao": "Participa diariamente",
+    "relacionamentos": [
+      {
+        "usuario": "Anthony Luís Bernardes",
+        "tipo": "responde dúvidas de",
+        "contexto": "orienta estudantes sobre segurança, método científico e relação com o ODS 12",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Felipe Eduardo Cláudio Carvalho",
+        "tipo": "organiza atividades educativas com",
+        "contexto": "transforma publicações do feed em oficinas, debates e práticas de sala de aula",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Giovanni Caleb Benjamin Ferreira",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Nelson Leonardo Francisco dos Santos",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Cláudio Pedro Manoel da Mota",
+        "tipo": "acompanha publicações educativas de",
+        "contexto": "valoriza experimentos sustentáveis que ajudam no ensino de física e reaproveitamento de materiais",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "José Hugo Juan Moura",
+    "idade": 56,
+    "cpf": "138.922.869-06",
+    "rg": "45.792.332-5",
+    "data_nasc": "05/04/1970",
+    "sexo": "Masculino",
+    "signo": "Áries",
+    "mae": "Bruna Olivia",
+    "pai": "Isaac Benedito Arthur Moura",
+    "email": "jose_moura@orteca.com.br",
+    "senha": "SSODizjze3",
+    "cep": "81020-340",
+    "endereco": "Rua Joaquim Antônio da Cruz",
+    "numero": 341,
+    "bairro": "Novo Mundo",
+    "cidade": "Curitiba",
+    "estado": "PR",
+    "telefone_fixo": "(41) 3752-5435",
+    "celular": "(41) 98187-1290",
+    "altura": "1,97",
+    "peso": 55,
+    "tipo_sanguineo": "A+",
+    "cor": "laranja",
+    "tipoUsuario": "Moderador",
+    "interesses": [
+      "organização da comunidade",
+      "curadoria de conteúdo",
+      "segurança nas oficinas",
+      "boas práticas ambientais"
+    ],
+    "biografiaCurta": "Curitiba - PR: faz curadoria de publicações úteis e orienta interações com foco educativo.",
+    "frequenciaParticipacao": "Participa diariamente",
+    "relacionamentos": [
+      {
+        "usuario": "Manuel Eduardo Sales",
+        "tipo": "modera discussões de",
+        "contexto": "mantém conversas organizadas, acolhedoras e focadas em aprendizagem",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Felipe Eduardo Cláudio Carvalho",
+        "tipo": "conecta publicações de",
+        "contexto": "aproxima dúvidas parecidas e indica conteúdos úteis dentro da comunidade",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Lucca Sebastião Mendes",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Samuel Roberto Ferreira",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "José Kevin Roberto Moraes",
+    "idade": 26,
+    "cpf": "226.106.689-96",
+    "rg": "23.449.532-7",
+    "data_nasc": "19/03/2000",
+    "sexo": "Masculino",
+    "signo": "Peixes",
+    "mae": "Stefany Maria",
+    "pai": "Leonardo Isaac Moraes",
+    "email": "jose.kevin.moraes@gruposandino.com.br",
+    "senha": "ENOnUcO0o0",
+    "cep": "83321-210",
+    "endereco": "Rua Casimiro de Abreu",
+    "numero": 696,
+    "bairro": "Vargem Grande",
+    "cidade": "Pinhais",
+    "estado": "PR",
+    "telefone_fixo": "(41) 2891-8208",
+    "celular": "(41) 99127-0327",
+    "altura": "1,82",
+    "peso": 71,
+    "tipo_sanguineo": "AB-",
+    "cor": "verde",
+    "tipoUsuario": "Artesão",
+    "interesses": [
+      "artesanato com recicláveis",
+      "latas decoradas",
+      "papelão reaproveitado",
+      "oficinas comunitárias"
+    ],
+    "biografiaCurta": "Pinhais - PR: gosta de mostrar como pequenos detalhes transformam materiais descartados em peças funcionais.",
+    "frequenciaParticipacao": "Participa semanalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Anthony Luís Bernardes",
+        "tipo": "troca técnicas de acabamento com",
+        "contexto": "ajuda a melhorar pintura, colagem, corte e durabilidade dos projetos recicláveis",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Felipe Eduardo Cláudio Carvalho",
+        "tipo": "comenta projetos criativos de",
+        "contexto": "sugere formas de transformar resíduos em objetos úteis e bem acabados",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Ryan Diego Pires",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Benício Carlos Pereira",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Rodrigo Yuri Viana",
+    "idade": 37,
+    "cpf": "997.708.639-71",
+    "rg": "23.012.756-3",
+    "data_nasc": "11/03/1989",
+    "sexo": "Masculino",
+    "signo": "Peixes",
+    "mae": "Carla Caroline Luciana",
+    "pai": "Bruno César Viana",
+    "email": "rodrigo-viana88@absoluta.med.br",
+    "senha": "43ZUp6gheJ",
+    "cep": "86081-587",
+    "endereco": "Rua Hermínio Burani",
+    "numero": 160,
+    "bairro": "Jardim Padovani",
+    "cidade": "Londrina",
+    "estado": "PR",
+    "telefone_fixo": "(43) 2776-4288",
+    "celular": "(43) 99676-5310",
+    "altura": "2,00",
+    "peso": 74,
+    "tipo_sanguineo": "O+",
+    "cor": "preto",
+    "tipoUsuario": "Ambientalista",
+    "interesses": [
+      "coleta seletiva",
+      "compostagem",
+      "redução de resíduos",
+      "cidades sustentáveis"
+    ],
+    "biografiaCurta": "Londrina - PR: acompanha ações comunitárias de redução de resíduos e incentiva escolhas responsáveis no dia a dia.",
+    "frequenciaParticipacao": "Participa 4 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Anderson Davi Campos",
+        "tipo": "acompanha campanhas de",
+        "contexto": "fortalece discussões sobre coleta seletiva, compostagem e redução de resíduos",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Yago Danilo Melo",
+        "tipo": "responde dúvidas ambientais de",
+        "contexto": "explica impactos de descarte incorreto e incentiva consumo responsável",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Elias Davi Guilherme da Luz",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Danilo Benjamin Lucas Peixoto",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Anderson Davi Campos",
+    "idade": 76,
+    "cpf": "755.491.629-70",
+    "rg": "47.661.750-9",
+    "data_nasc": "08/01/1950",
+    "sexo": "Masculino",
+    "signo": "Capricórnio",
+    "mae": "Isis Melissa",
+    "pai": "Francisco Tomás Gabriel Campos",
+    "email": "anderson_davi_campos@tecsysbrasil.com.br",
+    "senha": "NYlG4nksNC",
+    "cep": "84060-892",
+    "endereco": "Rua Lauro Mathias",
+    "numero": 613,
+    "bairro": "Contorno",
+    "cidade": "Ponta Grossa",
+    "estado": "PR",
+    "telefone_fixo": "(42) 3991-4300",
+    "celular": "(42) 99645-2655",
+    "altura": "1,95",
+    "peso": 78,
+    "tipo_sanguineo": "AB-",
+    "cor": "roxo",
+    "tipoUsuario": "Reciclador",
+    "interesses": [
+      "triagem de materiais",
+      "pontos de entrega voluntária",
+      "descarte consciente",
+      "economia circular"
+    ],
+    "biografiaCurta": "Ponta Grossa - PR: observa o impacto real dos resíduos na cidade e valoriza conteúdos de descarte consciente.",
+    "frequenciaParticipacao": "Participa 2 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Anthony Luís Bernardes",
+        "tipo": "responde dúvidas de descarte de",
+        "contexto": "orienta sobre triagem, pontos de entrega e separação correta de resíduos",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Lucca Sebastião Mendes",
+        "tipo": "valida orientações práticas de",
+        "contexto": "confere se as dicas do feed fazem sentido para a rotina real da reciclagem",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Mário Alexandre Aragão",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Kaique Cláudio Otávio Duarte",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Ryan Diego Pires",
+    "idade": 34,
+    "cpf": "727.021.949-40",
+    "rg": "38.093.671-9",
+    "data_nasc": "04/03/1992",
+    "sexo": "Masculino",
+    "signo": "Peixes",
+    "mae": "Fabiana Brenda Priscila",
+    "pai": "Thales Heitor Eduardo Pires",
+    "email": "ryan-pires81@inepar.com.br",
+    "senha": "6EJjWawr4J",
+    "cep": "83323-123",
+    "endereco": "Rua Wanda dos Santos Mallmann",
+    "numero": 302,
+    "bairro": "Estância Pinhais",
+    "cidade": "Pinhais",
+    "estado": "PR",
+    "telefone_fixo": "(41) 2658-7058",
+    "celular": "(41) 99165-2772",
+    "altura": "1,68",
+    "peso": 109,
+    "tipo_sanguineo": "AB+",
+    "cor": "vermelho",
+    "tipoUsuario": "Pai/Mãe",
+    "interesses": [
+      "atividades em família",
+      "brinquedos recicláveis",
+      "descarte doméstico",
+      "consumo consciente"
+    ],
+    "biografiaCurta": "Pinhais - PR: acompanha ideias simples para transformar resíduos de casa em aprendizado.",
+    "frequenciaParticipacao": "Participa semanalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Yago Danilo Melo",
+        "tipo": "costuma comentar publicações de",
+        "contexto": "relata experiências de casa e pergunta como adaptar os projetos para crianças",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Oliver Ian Lopes",
+        "tipo": "troca experiências familiares com",
+        "contexto": "adapta ideias sustentáveis para tarefas domésticas e trabalhos escolares",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "José Kevin Roberto Moraes",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Leonardo Nelson Souza",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Yago Danilo Melo",
+    "idade": 27,
+    "cpf": "705.658.229-00",
+    "rg": "36.010.130-6",
+    "data_nasc": "22/05/1999",
+    "sexo": "Masculino",
+    "signo": "Gêmeos",
+    "mae": "Brenda Emilly Cristiane",
+    "pai": "Kaique André Melo",
+    "email": "yagodanilomelo@2registrocivil.com.br",
+    "senha": "lHA6Tz7cNG",
+    "cep": "86706-775",
+    "endereco": "Rua Gavião-do-mangue",
+    "numero": 779,
+    "bairro": "Jardim Alto da Boa Vista",
+    "cidade": "Arapongas",
+    "estado": "PR",
+    "telefone_fixo": "(43) 2962-8559",
+    "celular": "(43) 98496-9013",
+    "altura": "1,82",
+    "peso": 95,
+    "tipo_sanguineo": "B+",
+    "cor": "vermelho",
+    "tipoUsuario": "Professor",
+    "interesses": [
+      "projetos escolares sustentáveis",
+      "feira de ciências",
+      "ODS 12",
+      "educação ambiental"
+    ],
+    "biografiaCurta": "Arapongas - PR: incentiva atividades de educação ambiental e usa exemplos reais para aproximar tecnologia e ODS 12.",
+    "frequenciaParticipacao": "Participa diariamente",
+    "relacionamentos": [
+      {
+        "usuario": "Gabriel Enrico Almada",
+        "tipo": "responde dúvidas de",
+        "contexto": "orienta estudantes sobre segurança, método científico e relação com o ODS 12",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Rodrigo Yuri Viana",
+        "tipo": "organiza atividades educativas com",
+        "contexto": "transforma publicações do feed em oficinas, debates e práticas de sala de aula",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Emanuel Theo Kevin Almeida",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Jorge Breno Caldeira",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "João Raul Antonio Galvão",
+    "idade": 24,
+    "cpf": "822.595.999-07",
+    "rg": "32.573.123-8",
+    "data_nasc": "12/01/2002",
+    "sexo": "Masculino",
+    "signo": "Capricórnio",
+    "mae": "Isabelle Regina Francisca",
+    "pai": "Cláudio Diogo Galvão",
+    "email": "joao-galvao75@avantii.com.br",
+    "senha": "Aex4L7GhfR",
+    "cep": "86042-430",
+    "endereco": "Rua Silvério Campana",
+    "numero": 633,
+    "bairro": "Conjunto Habitacional Saltinho",
+    "cidade": "Londrina",
+    "estado": "PR",
+    "telefone_fixo": "(43) 2544-5567",
+    "celular": "(43) 98110-2671",
+    "altura": "1,88",
+    "peso": 110,
+    "tipo_sanguineo": "O+",
+    "cor": "laranja",
+    "tipoUsuario": "Artesão",
+    "interesses": [
+      "artesanato com recicláveis",
+      "latas decoradas",
+      "papelão reaproveitado",
+      "oficinas comunitárias"
+    ],
+    "biografiaCurta": "Londrina - PR: busca referências para oficinas manuais, lembranças sustentáveis e objetos úteis feitos com resíduos.",
+    "frequenciaParticipacao": "Participa semanalmente",
+    "relacionamentos": [
+      {
+        "usuario": "Gabriel Enrico Almada",
+        "tipo": "troca técnicas de acabamento com",
+        "contexto": "ajuda a melhorar pintura, colagem, corte e durabilidade dos projetos recicláveis",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Ryan Diego Pires",
+        "tipo": "comenta projetos criativos de",
+        "contexto": "sugere formas de transformar resíduos em objetos úteis e bem acabados",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Nelson Leonardo Francisco dos Santos",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Rafael Leonardo Melo",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Oliver Ian Lopes",
+    "idade": 59,
+    "cpf": "218.569.859-11",
+    "rg": "16.521.706-6",
+    "data_nasc": "23/04/1967",
+    "sexo": "Masculino",
+    "signo": "Touro",
+    "mae": "Rita Rosângela",
+    "pai": "Guilherme Cauê Lopes",
+    "email": "oliver_ian_lopes@gigaonline.com.br",
+    "senha": "GJRsS5PXti",
+    "cep": "83308-210",
+    "endereco": "Avenida Avelino Vieira",
+    "numero": 196,
+    "bairro": "Chácara Águas Claras",
+    "cidade": "Piraquara",
+    "estado": "PR",
+    "telefone_fixo": "(41) 3957-0164",
+    "celular": "(41) 98662-4408",
+    "altura": "1,83",
+    "peso": 56,
+    "tipo_sanguineo": "A-",
+    "cor": "azul",
+    "tipoUsuario": "Professor",
+    "interesses": [
+      "projetos escolares sustentáveis",
+      "feira de ciências",
+      "ODS 12",
+      "educação ambiental"
+    ],
+    "biografiaCurta": "Piraquara - PR: acompanha publicações que possam virar oficinas, debates e práticas educativas.",
+    "frequenciaParticipacao": "Participa diariamente",
+    "relacionamentos": [
+      {
+        "usuario": "Rodrigo Yuri Viana",
+        "tipo": "responde dúvidas de",
+        "contexto": "orienta estudantes sobre segurança, método científico e relação com o ODS 12",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Danilo Benjamin Lucas Peixoto",
+        "tipo": "organiza atividades educativas com",
+        "contexto": "transforma publicações do feed em oficinas, debates e práticas de sala de aula",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "José Elias Fernandes",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Yago Danilo Melo",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Enrico Nathan Luan Assunção",
+    "idade": 46,
+    "cpf": "329.497.419-16",
+    "rg": "36.777.096-9",
+    "data_nasc": "06/06/1980",
+    "sexo": "Masculino",
+    "signo": "Gêmeos",
+    "mae": "Fernanda Sebastiana Amanda",
+    "pai": "Juan Fernando Assunção",
+    "email": "enrico-assuncao82@esplanadaviagens.com.br",
+    "senha": "uFzooS5iDT",
+    "cep": "85862-367",
+    "endereco": "Rua Tijucas",
+    "numero": 139,
+    "bairro": "Jardim Cedro",
+    "cidade": "Foz do Iguaçu",
+    "estado": "PR",
+    "telefone_fixo": "(45) 2932-3037",
+    "celular": "(45) 99191-4861",
+    "altura": "1,72",
+    "peso": 77,
+    "tipo_sanguineo": "AB+",
+    "cor": "azul",
+    "tipoUsuario": "Ambientalista",
+    "interesses": [
+      "coleta seletiva",
+      "compostagem",
+      "redução de resíduos",
+      "cidades sustentáveis"
+    ],
+    "biografiaCurta": "Foz do Iguaçu - PR: acompanha ações comunitárias de redução de resíduos e incentiva escolhas responsáveis no dia a dia.",
+    "frequenciaParticipacao": "Participa 4 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Nelson Leonardo Francisco dos Santos",
+        "tipo": "acompanha campanhas de",
+        "contexto": "fortalece discussões sobre coleta seletiva, compostagem e redução de resíduos",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Mateus Oliver Campos",
+        "tipo": "responde dúvidas ambientais de",
+        "contexto": "explica impactos de descarte incorreto e incentiva consumo responsável",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Manuel Eduardo Sales",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Anthony Luís Bernardes",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Danilo Benjamin Lucas Peixoto",
+    "idade": 64,
+    "cpf": "520.256.739-14",
+    "rg": "37.818.967-0",
+    "data_nasc": "16/02/1962",
+    "sexo": "Masculino",
+    "signo": "Aquário",
+    "mae": "Cláudia Betina Malu",
+    "pai": "Luiz Mateus Peixoto",
+    "email": "danilo_peixoto@whgames.com.br",
+    "senha": "hjbyuU52aF",
+    "cep": "86150-970",
+    "endereco": "Avenida José Alves de Lima 345",
+    "numero": 539,
+    "bairro": "Centro",
+    "cidade": "Alvorada do Sul",
+    "estado": "PR",
+    "telefone_fixo": "(43) 3703-5806",
+    "celular": "(43) 99294-7591",
+    "altura": "1,96",
+    "peso": 57,
+    "tipo_sanguineo": "O+",
+    "cor": "vermelho",
+    "tipoUsuario": "Ambientalista",
+    "interesses": [
+      "coleta seletiva",
+      "compostagem",
+      "redução de resíduos",
+      "cidades sustentáveis"
+    ],
+    "biografiaCurta": "Alvorada do Sul - PR: participa de conversas sobre coleta seletiva, compostagem e cuidado com espaços urbanos.",
+    "frequenciaParticipacao": "Participa 4 vezes por semana",
+    "relacionamentos": [
+      {
+        "usuario": "Rodrigo Luan Novaes",
+        "tipo": "acompanha campanhas de",
+        "contexto": "fortalece discussões sobre coleta seletiva, compostagem e redução de resíduos",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Pedro Heitor Almada",
+        "tipo": "responde dúvidas ambientais de",
+        "contexto": "explica impactos de descarte incorreto e incentiva consumo responsável",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Cláudio Pedro Manoel da Mota",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Felipe Eduardo Cláudio Carvalho",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  },
+  {
+    "nome": "Ryan Arthur Freitas",
+    "idade": 76,
+    "cpf": "593.790.209-29",
+    "rg": "46.298.794-2",
+    "data_nasc": "25/05/1950",
+    "sexo": "Masculino",
+    "signo": "Gêmeos",
+    "mae": "Laís Amanda",
+    "pai": "Pedro Geraldo Freitas",
+    "email": "ryan_freitas@alphagraphics.com.br",
+    "senha": "mEws39Fmkk",
+    "cep": "82130-690",
+    "endereco": "Rua Engenheiro Luiz Natal Bonin",
+    "numero": 701,
+    "bairro": "Taboão",
+    "cidade": "Curitiba",
+    "estado": "PR",
+    "telefone_fixo": "(41) 3991-6962",
+    "celular": "(41) 99408-0367",
+    "altura": "1,70",
+    "peso": 66,
+    "tipo_sanguineo": "A-",
+    "cor": "azul",
+    "tipoUsuario": "Moderador",
+    "interesses": [
+      "organização da comunidade",
+      "curadoria de conteúdo",
+      "segurança nas oficinas",
+      "boas práticas ambientais"
+    ],
+    "biografiaCurta": "Curitiba - PR: apoia a organização do feed para que estudantes, famílias e professores encontrem boas referências.",
+    "frequenciaParticipacao": "Participa diariamente",
+    "relacionamentos": [
+      {
+        "usuario": "Anderson Davi Campos",
+        "tipo": "modera discussões de",
+        "contexto": "mantém conversas organizadas, acolhedoras e focadas em aprendizagem",
+        "frequencia": "frequente"
+      },
+      {
+        "usuario": "Oliver Ian Lopes",
+        "tipo": "conecta publicações de",
+        "contexto": "aproxima dúvidas parecidas e indica conteúdos úteis dentro da comunidade",
+        "frequencia": "recorrente"
+      },
+      {
+        "usuario": "Otávio Ian da Costa",
+        "tipo": "acompanha ações locais de",
+        "contexto": "mantém contato por participar de ações próximas na mesma cidade ou região",
+        "frequencia": "ocasional"
+      },
+      {
+        "usuario": "Samuel Roberto Ferreira",
+        "tipo": "troca referências com",
+        "contexto": "interage porque compartilham interesses em sustentabilidade, reciclagem e projetos educativos",
+        "frequencia": "recorrente"
+      }
+    ]
+  }
+]

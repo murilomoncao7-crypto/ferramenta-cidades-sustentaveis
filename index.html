@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Ferramenta Tecnológica para Cidades Sustentáveis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Menu principal">
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#feed">Feed</a></li>
+        <li><a href="#publicar">Publicar</a></li>
+        <li><a href="#sobre">Sobre o projeto</a></li>
+        <li><a href="#login" id="nav-login-link" class="login-link">Conta</a></li>
+      </ul>
+
+      <div class="auth-status" aria-live="polite" hidden>
+        <span id="header-user-name" class="header-user-name" hidden></span>
+        <button id="logout-button" class="logout-button" type="button" hidden>Sair</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="app-shell">
+    <section id="feed" class="app-screen feed-screen active-screen" aria-labelledby="feed-title">
+      <div class="hero-section" aria-label="Apresentação do projeto">
+        <div class="hero-content">
+          <p class="eyebrow">Rede social educativa</p>
+          <h1>Desenvolvimento de uma ferramenta tecnológica para cidades sustentáveis</h1>
+          <p>
+            Um guia educativo para estudantes de tecnologia aprenderem, compartilharem
+            e refletirem sobre reciclagem, reutilização e descarte correto de materiais.
+          </p>
+          <div class="hero-actions" aria-label="Atalhos da página">
+            <a href="#feed" class="primary-button">Ver feed</a>
+            <a href="#sobre" class="secondary-button">Sobre o projeto</a>
+          </div>
+        </div>
+
+        <aside class="impact-panel" aria-label="Resumo do impacto educativo">
+          <span class="panel-icon">♻</span>
+          <h2>Aprender para transformar</h2>
+          <p>
+            Pequenas escolhas sobre consumo, reaproveitamento e descarte ajudam a
+            construir cidades mais responsáveis, limpas e sustentáveis.
+          </p>
+        </aside>
+      </div>
+
+      <div class="feed-section" aria-labelledby="feed-title">
+        <div class="section-heading">
+          <p class="eyebrow">Feed educativo</p>
+          <h2 id="feed-title">Publicações em destaque</h2>
+          <p>
+            Nesta área, a aplicação exibe postagens iniciais simuladas com dicas,
+            categorias e informações educativas sobre sustentabilidade.
+          </p>
+        </div>
+
+        <div class="feed-controls" aria-label="Filtros do feed">
+          <div class="form-field">
+            <label for="feed-search">Buscar no feed</label>
+            <input id="feed-search" type="search" placeholder="Pesquisar publicações...">
+          </div>
+
+          <div class="form-field">
+            <label for="feed-category-filter">Filtrar por categoria</label>
+            <select id="feed-category-filter">
+              <option value="">Todas as categorias</option>
+            </select>
+          </div>
+
+          <button id="clear-filters-button" class="secondary-button control-button" type="button">
+            Limpar filtros
+          </button>
+        </div>
+
+        <div id="feed-message" class="form-message" role="status" aria-live="polite"></div>
+
+        <div id="feed-postagens" class="feed-grid" aria-label="Lista de postagens educativas"></div>
+        <nav id="feed-pagination" class="feed-pagination" aria-label="Paginação do feed"></nav>
+      </div>
+    </section>
+
+    <section id="publicar" class="app-screen publish-section" aria-labelledby="publish-title">
+      <div class="section-heading">
+        <p class="eyebrow">Participação estudantil</p>
+        <h2 id="publish-title">Publicar novo conteúdo</h2>
+        <p>
+          Estudantes logados podem cadastrar novas postagens educativas para o feed.
+          Visitantes continuam livres para visualizar o conteúdo e navegar pela página.
+        </p>
+      </div>
+
+      <div class="publish-card">
+        <div id="publish-message" class="form-message" role="status" aria-live="polite"></div>
+
+        <form id="publish-form" class="app-form">
+          <div class="form-field">
+            <label for="post-title">Título</label>
+            <input id="post-title" name="titulo" type="text" placeholder="Ex.: Como reaproveitar embalagens" required>
+          </div>
+
+          <div class="form-field">
+            <label for="post-description">Descrição</label>
+            <textarea id="post-description" name="descricao" rows="4" placeholder="Explique a ideia sustentável da postagem" required></textarea>
+          </div>
+
+          <div class="form-field">
+            <label for="post-category">Categoria</label>
+            <select id="post-category" name="categoria" required>
+              <option value="">Selecione uma categoria</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="post-media-type">Tipo de mídia</label>
+            <select id="post-media-type" name="tipoMidia" required>
+              <option value="video">Vídeo do YouTube</option>
+              <option value="imagem">Imagens do projeto</option>
+            </select>
+          </div>
+
+          <div class="form-field media-field media-video-field" data-media-field="video">
+            <label for="post-video">Link do vídeo do YouTube</label>
+            <input id="post-video" name="videoUrl" type="url" placeholder="Ex.: https://www.youtube.com/watch?v=ID_DO_VIDEO">
+          </div>
+
+          <div class="form-field media-field media-image-field" data-media-field="imagem" hidden>
+            <label for="post-image-main">Foto principal do projeto</label>
+            <input id="post-image-main" name="imagemPrincipal" type="url" placeholder="Cole a URL da foto principal">
+          </div>
+
+          <div class="form-field media-field media-image-field" data-media-field="imagem" hidden>
+            <label for="post-image-materials">Foto dos materiais utilizados</label>
+            <input id="post-image-materials" name="imagemMateriais" type="url" placeholder="Cole a URL da foto dos materiais">
+          </div>
+
+          <div class="form-field media-field media-image-field" data-media-field="imagem" hidden>
+            <label for="post-image-result">Foto do resultado ou processo</label>
+            <input id="post-image-result" name="imagemResultado" type="url" placeholder="Cole a URL do resultado ou montagem">
+          </div>
+
+          <div class="form-field form-field-full">
+            <label for="post-tip">Dica sustentável</label>
+            <textarea id="post-tip" name="dicaSustentavel" rows="3" placeholder="Inclua uma orientação prática para a comunidade" required></textarea>
+          </div>
+
+          <button class="primary-button form-button" type="submit">Publicar</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="sobre" class="app-screen about-section" aria-labelledby="about-title">
+      <div class="about-document">
+        <header class="about-document-header">
+          <p class="eyebrow">Projeto acadêmico</p>
+          <h2 id="about-title">Sobre o Projeto</h2>
+          <p>
+            Esta aplicação foi desenvolvida como uma rede social educativa voltada
+            para sustentabilidade, reciclagem e reutilização de materiais. O sistema
+            permite visualizar publicações, pesquisar conteúdos e interagir com temas
+            relacionados ao descarte correto e ao consumo responsável.
+          </p>
+        </header>
+
+        <article class="about-section-block">
+          <h3>Introdução</h3>
+          <p>
+            O descarte incorreto de materiais recicláveis ainda é um problema comum,
+            mesmo em cidades como Maringá.
+          </p>
+          <p>
+            Parte da população tem dificuldade para identificar quais materiais podem
+            ser reciclados, como reutilizar objetos e onde descartar itens que exigem
+            cuidado específico. A falta de informação contribui para o descarte
+            inadequado e para o aumento de resíduos.
+          </p>
+          <p>
+            Por isso, a conscientização ambiental é importante no cotidiano das
+            escolas, famílias e comunidades.
+          </p>
+        </article>
+
+        <article class="about-section-block">
+          <h3>Objetivo</h3>
+          <p>
+            O objetivo do projeto é criar uma aplicação web que ajude os usuários a
+            compartilhar e consultar informações sobre reciclagem, reutilização de
+            materiais e práticas sustentáveis.
+          </p>
+          <p>
+            A plataforma foi criada para reunir publicações educativas em um formato
+            familiar ao usuário, semelhante a uma rede social. Dessa forma, estudantes,
+            professores e membros da comunidade podem acessar dicas, comentar
+            experiências e publicar conteúdos relacionados ao tema.
+          </p>
+        </article>
+
+        <article class="about-section-block">
+          <h3>Metodologia</h3>
+          <p>
+            O desenvolvimento foi realizado utilizando tecnologias web básicas e
+            conceitos estudados na área de tecnologia.
+          </p>
+          <ul class="about-list">
+            <li>HTML para a estrutura das páginas.</li>
+            <li>CSS para organização visual e responsividade.</li>
+            <li>JavaScript para regras de interação, login simulado e persistência local.</li>
+            <li>Programação Orientada a Objetos para representar usuários, postagens e comentários.</li>
+            <li>Estrutura de Dados para organizar o funcionamento do feed.</li>
+            <li>Pilha (Stack) para exibir as publicações pela lógica LIFO.</li>
+          </ul>
+          <p>
+            Na lógica LIFO, a última publicação inserida é a primeira exibida no feed.
+            Assim, os conteúdos mais recentes aparecem antes dos mais antigos.
+          </p>
+        </article>
+
+        <article class="about-section-block">
+          <h3>Resultados Esperados</h3>
+          <p>
+            Espera-se que a aplicação contribua para a conscientização ambiental e
+            facilite o compartilhamento de conhecimento entre os usuários.
+          </p>
+          <p>
+            O projeto também busca incentivar a reciclagem, o reaproveitamento de
+            materiais e a reflexão sobre hábitos de consumo e descarte.
+          </p>
+        </article>
+
+        <article class="about-section-block">
+          <h3>Considerações Finais</h3>
+          <p>
+            A utilização de um formato semelhante a uma rede social foi escolhida para
+            facilitar o aprendizado e a troca de experiências entre os usuários.
+          </p>
+          <p>
+            O projeto apresenta uma proposta educativa simples, com foco em
+            sustentabilidade e participação da comunidade.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="login" class="app-screen login-preview" aria-labelledby="login-title">
+      <div class="auth-shell">
+        <div class="auth-panel">
+          <div class="auth-header">
+            <p class="eyebrow">Conta</p>
+            <h2 id="login-title">Acesse sua conta</h2>
+            <p>Entre para participar da comunidade.</p>
+          </div>
+
+          <div class="auth-tabs" role="tablist" aria-label="Alternar entre login e cadastro">
+            <button id="auth-login-tab" class="auth-tab active" type="button" role="tab" aria-selected="true" aria-controls="login-form" data-auth-view="login">
+              Entrar
+            </button>
+            <button id="auth-register-tab" class="auth-tab" type="button" role="tab" aria-selected="false" aria-controls="register-form" data-auth-view="register">
+              Criar conta
+            </button>
+          </div>
+
+          <form id="login-form" class="auth-form active-auth-form" aria-labelledby="auth-login-tab" novalidate>
+            <div class="form-field">
+              <label for="login-email">E-mail</label>
+              <input id="login-email" name="email" type="email" autocomplete="email" placeholder="seuemail@exemplo.com" aria-describedby="login-email-error" required>
+              <span id="login-email-error" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="login-password">Senha</label>
+              <div class="password-field">
+                <input id="login-password" name="senha" type="password" autocomplete="current-password" placeholder="Sua senha" aria-describedby="login-password-error" required>
+                <button class="password-toggle" type="button" aria-label="Mostrar senha" aria-controls="login-password" data-password-toggle="login-password">Mostrar</button>
+              </div>
+              <span id="login-password-error" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <button class="primary-button form-button auth-submit" type="submit">Entrar</button>
+
+            <p class="auth-switch">
+              Ainda não possui uma conta?
+              <button type="button" data-auth-view="register">Criar conta</button>
+            </p>
+          </form>
+
+          <form id="register-form" class="auth-form" aria-labelledby="auth-register-tab" hidden novalidate>
+            <div class="form-field">
+              <label for="register-name">Nome completo</label>
+              <input id="register-name" name="nome" type="text" autocomplete="name" placeholder="Seu nome completo" aria-describedby="register-name-error" required>
+              <span id="register-name-error" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="register-email">E-mail</label>
+              <input id="register-email" name="email" type="email" autocomplete="email" placeholder="seuemail@exemplo.com" aria-describedby="register-email-error" required>
+              <span id="register-email-error" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="register-password">Senha</label>
+              <div class="password-field">
+                <input id="register-password" name="senha" type="password" autocomplete="new-password" placeholder="Mínimo de 6 caracteres" minlength="6" aria-describedby="register-password-error" required>
+                <button class="password-toggle" type="button" aria-label="Mostrar senha" aria-controls="register-password" data-password-toggle="register-password">Mostrar</button>
+              </div>
+              <span id="register-password-error" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="register-password-confirm">Confirmar senha</label>
+              <div class="password-field">
+                <input id="register-password-confirm" name="confirmarSenha" type="password" autocomplete="new-password" placeholder="Repita a senha" aria-describedby="register-password-confirm-error" required>
+                <button class="password-toggle" type="button" aria-label="Mostrar senha" aria-controls="register-password-confirm" data-password-toggle="register-password-confirm">Mostrar</button>
+              </div>
+              <span id="register-password-confirm-error" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <button class="primary-button form-button auth-submit" type="submit">Criar conta</button>
+
+            <p class="auth-switch">
+              Já possui uma conta?
+              <button type="button" data-auth-view="login">Entrar</button>
+            </p>
+          </form>
+
+          <div id="auth-message" class="form-message auth-form-message" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="simulation-actions" id="simulation-actions" hidden aria-hidden="true">
+        <div>
+          <strong>Dados simulados</strong>
+          <p>Limpa usuários, login ativo, curtidas, comentários e postagens salvas no navegador.</p>
+        </div>
+        <button id="clear-data-button" class="danger-button" type="button">Limpar dados simulados</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="feed-comunidade-realista.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

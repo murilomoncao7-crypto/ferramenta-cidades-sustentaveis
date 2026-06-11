@@ -1,0 +1,4515 @@
+{
+  "metadata": {
+    "projeto": "Ferramenta Tecnológica para Cidades Sustentáveis",
+    "etapa": "ETAPA 1 - Pesquisa e curadoria de referências",
+    "objetivo": "Catalogar referências reais de sustentabilidade, reciclagem, reutilização criativa e projetos DIY para alimentar o feed em etapa posterior.",
+    "observacao": "Este arquivo não contém postagens prontas. É um banco de ideias para curadoria e planejamento de conteúdo.",
+    "dataCuradoria": "2026-06-10",
+    "totalIdeias": 100
+  },
+  "fontesConsultadas": [
+    {
+      "id": "YPE_PET",
+      "nome": "Ypê Explica - 20 ideias criativas de reciclagem com garrafa PET",
+      "url": "https://www.ype.ind.br/ype-explica/reciclagem-com-garrafa-pet",
+      "temas": [
+        "garrafa PET",
+        "utilidades domésticas",
+        "jardim",
+        "brinquedos",
+        "decoração"
+      ]
+    },
+    {
+      "id": "YPE_CASA_SUSTENTAVEL",
+      "nome": "Ypê Explica - Casa sustentável",
+      "url": "https://www.ype.ind.br/ype-explica/casa-sustentavel",
+      "temas": [
+        "coleta seletiva",
+        "composteira",
+        "economia de água",
+        "economia de energia"
+      ]
+    },
+    {
+      "id": "MANUAL_MUNDO_LIVRO",
+      "nome": "Manual do Mundo - Livro com experimento de foguete de garrafa PET",
+      "url": "https://www.manualdomundo.com.br/site/wp-content/uploads/Manual-do-Mundo-livro.pdf",
+      "temas": [
+        "foguete de garrafa PET",
+        "experimento científico",
+        "segurança"
+      ]
+    },
+    {
+      "id": "MANUAL_SHORT_PET",
+      "nome": "Manual do Mundo - Ideia com garrafa PET em vídeo curto",
+      "url": "https://www.youtube.com/shorts/6NuaOinPka8",
+      "temas": [
+        "garrafa PET",
+        "reutilização rápida",
+        "DIY"
+      ]
+    },
+    {
+      "id": "LABDEMON_FOGUETE",
+      "nome": "LABDEMON UFPA - Foguete por pressão",
+      "url": "https://labdemon.ufpa.br/mecanica-dos-solidos/foguete-por-pressao-i",
+      "temas": [
+        "foguete de garrafa PET",
+        "feira de ciências",
+        "física"
+      ]
+    },
+    {
+      "id": "VIVA_PUFF_PET",
+      "nome": "Viva Decora - Puff de garrafa PET",
+      "url": "https://casaeconstrucao.vivadecora.com.br/puff-de-garrafa-pet/",
+      "temas": [
+        "garrafa PET",
+        "mobiliário",
+        "decoração sustentável"
+      ]
+    },
+    {
+      "id": "VIVA_CAIXA_LEITE",
+      "nome": "Viva Decora - Artesanato com caixa de leite",
+      "url": "https://casaeconstrucao.vivadecora.com.br/artesanato-com-caixa-de-leite/",
+      "temas": [
+        "caixa de leite",
+        "porta-trecos",
+        "reciclagem criativa"
+      ]
+    },
+    {
+      "id": "VIVA_PNEUS",
+      "nome": "Viva Decora - Artesanato com pneus",
+      "url": "https://casaeconstrucao.vivadecora.com.br/artesanato-com-pneus/",
+      "temas": [
+        "pneus",
+        "jardim",
+        "móveis",
+        "brinquedos"
+      ]
+    },
+    {
+      "id": "VIVA_CAIXA_SAPATO",
+      "nome": "Viva Decora - Artesanato com caixa de sapato",
+      "url": "https://casaeconstrucao.vivadecora.com.br/artesanato-com-caixa-de-sapato/",
+      "temas": [
+        "caixa de sapato",
+        "cofrinho",
+        "organização"
+      ]
+    },
+    {
+      "id": "VIVA_SABAO",
+      "nome": "Viva Decora - Sabão caseiro",
+      "url": "https://casaeconstrucao.vivadecora.com.br/sabao-caseiro/",
+      "temas": [
+        "óleo usado",
+        "sabão caseiro",
+        "reaproveitamento"
+      ]
+    },
+    {
+      "id": "TUACASA_REUTILIZAR",
+      "nome": "Tua Casa - 55 ideias de como reutilizar objetos na decoração",
+      "url": "https://www.tuacasa.com.br/como-reutilizar-objetos-na-decoracao/",
+      "temas": [
+        "reutilização",
+        "decoração",
+        "organização"
+      ]
+    },
+    {
+      "id": "TUACASA_ROLOS",
+      "nome": "Tua Casa - 100 ideias de artesanato com rolo de papel higiênico",
+      "url": "https://www.tuacasa.com.br/artesanato-com-rolo-de-papel-higienico/",
+      "temas": [
+        "rolo de papel",
+        "brinquedos",
+        "decoração",
+        "arte escolar"
+      ]
+    },
+    {
+      "id": "TUACASA_VASOS",
+      "nome": "Tua Casa - Vasos para plantas",
+      "url": "https://www.tuacasa.com.br/vasos-para-plantas/",
+      "temas": [
+        "vasos reciclados",
+        "garrafa PET",
+        "plantas"
+      ]
+    },
+    {
+      "id": "TUACASA_LATAS",
+      "nome": "Tua Casa - Latas decoradas",
+      "url": "https://www.tuacasa.com.br/latas-decoradas/",
+      "temas": [
+        "latas",
+        "decoração",
+        "porta-lápis",
+        "vasos"
+      ]
+    },
+    {
+      "id": "PAPEL_SUSTENTABILIDADE",
+      "nome": "Papel Semente - Guia sobre sustentabilidade",
+      "url": "https://papelsemente.com.br/blog/sustentabilidade/",
+      "temas": [
+        "papel plantável",
+        "resíduos",
+        "negócio regenerativo"
+      ]
+    },
+    {
+      "id": "PAPEL_IDEIAS",
+      "nome": "Papel Semente - Ideias sustentáveis",
+      "url": "https://papelsemente.com.br/blog/ideias-sustentaveis/",
+      "temas": [
+        "papel semente",
+        "horta comunitária",
+        "práticas sustentáveis"
+      ]
+    },
+    {
+      "id": "PAPEL_LEMBRANCINHAS",
+      "nome": "Papel Semente - Lembrancinhas ecológicas",
+      "url": "https://papelsemente.com.br/blog/lembrancinha-ecologica-para-o-dia-do-meio-ambiente/",
+      "temas": [
+        "cartão plantável",
+        "porta-copo",
+        "brindes ecológicos"
+      ]
+    },
+    {
+      "id": "PAPEL_FLYERS",
+      "nome": "Papel Semente - Flyers de papel reciclado",
+      "url": "https://papelsemente.com.br/blog/flyers-de-papel-reciclado/",
+      "temas": [
+        "papel reciclado",
+        "sementes",
+        "comunicação sustentável"
+      ]
+    },
+    {
+      "id": "PORTAL_SUSTENTABILIDADE",
+      "nome": "Portal do Professor - Projeto Sustentabilidade: Moda ou Necessidade",
+      "url": "https://portaldoprofessor.mec.gov.br/storage/materiais/0000017063.pdf",
+      "temas": [
+        "educação ambiental",
+        "embalagens",
+        "brinquedos",
+        "separação de resíduos"
+      ]
+    },
+    {
+      "id": "PORTAL_PILHAS",
+      "nome": "Portal do Professor - Projeto Ditão em Ação: descarte de pilhas e baterias",
+      "url": "https://portaldoprofessor.mec.gov.br/storage/materiais/0000017083.pdf",
+      "temas": [
+        "pilhas",
+        "baterias",
+        "descarte consciente"
+      ]
+    },
+    {
+      "id": "PORTAL_HORTA",
+      "nome": "Portal do Professor - Educando com a horta escolar",
+      "url": "https://portaldoprofessor.mec.gov.br/storage/materiais/0000016885.pdf",
+      "temas": [
+        "horta escolar",
+        "garrafas PET",
+        "compostagem",
+        "merenda escolar"
+      ]
+    },
+    {
+      "id": "PORTAL_PROINFANTIL",
+      "nome": "Portal do Professor - PROINFANTIL com materiais de sucata",
+      "url": "https://portaldoprofessor.mec.gov.br/storage/materiais/0000012797.pdf",
+      "temas": [
+        "sucata",
+        "retalhos",
+        "embalagens",
+        "oficinas infantis"
+      ]
+    },
+    {
+      "id": "SEBRAE_EDUCACAO",
+      "nome": "Sebrae - Educação e sustentabilidade",
+      "url": "https://cer.sebrae.com.br/cdn/storage/Attachments/zt3wtY9LAtLEvuzWi/original/Educa%C3%A7%C3%A3o%20e%20sustentabilidade.pdf",
+      "temas": [
+        "reciclagem na escola",
+        "objetos com material reciclado",
+        "educação empreendedora"
+      ]
+    },
+    {
+      "id": "SEBRAE_RECICLA_VERDINHO",
+      "nome": "Sebrae/MS - Recicla Verdinho",
+      "url": "https://cidadeempreendedora.ms.sebrae.com.br/para-incentivar-a-educacao-ambiental-e-fomentar-a-agricultura-familiar-recicla-verdinho-e-lancado-em-bela-vista/",
+      "temas": [
+        "educação ambiental",
+        "moeda social",
+        "recicláveis",
+        "agricultura familiar"
+      ]
+    }
+  ],
+  "ideias": [
+    {
+      "id": "IDEIA-001",
+      "nome": "Foguete de garrafa PET movido a água",
+      "categoria": "Ciência e PET",
+      "materiais": [
+        "garrafa PET de 2 litros",
+        "rolha",
+        "água",
+        "bomba de ar",
+        "agulha de bola",
+        "papelão para aletas",
+        "fita adesiva"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Ensino Médio",
+        "Feira de Ciências"
+      ],
+      "possiveisFotosProcesso": [
+        "materiais organizados em bancada",
+        "montagem das aletas na garrafa",
+        "teste em área aberta com supervisão"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Qual pressão é segura para o lançamento?",
+        "Pode usar garrafa de 600 ml?",
+        "Como evitar que as aletas soltem?"
+      ],
+      "fontes": [
+        "MANUAL_MUNDO_LIVRO",
+        "LABDEMON_FOGUETE"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "foguete PET finalizado em ?rea aberta",
+        "turma apresentando o lan?amento com seguran?a",
+        "resultado do experimento registrado na feira"
+      ],
+      "possiveisComentariosNaturais": [
+        "Qual press?o voc?s utilizaram?",
+        "A garrafa de 600 ml funciona ou fica inst?vel?",
+        "Fizemos um teste parecido e as aletas soltaram; como voc?s fixaram?"
+      ]
+    },
+    {
+      "id": "IDEIA-002",
+      "nome": "Foguete de PET com vinagre e bicarbonato",
+      "categoria": "Ciência e PET",
+      "materiais": [
+        "garrafa PET pequena",
+        "vinagre",
+        "bicarbonato de sódio",
+        "papel toalha",
+        "rolha",
+        "papelão",
+        "fita adesiva"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Feira de Ciências"
+      ],
+      "possiveisFotosProcesso": [
+        "separação dos reagentes",
+        "preparo do envelope de bicarbonato",
+        "lançamento em espaço aberto"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Qual proporção de vinagre e bicarbonato usar?",
+        "A garrafa precisa estar seca?",
+        "Como fazer o lançamento com segurança?"
+      ],
+      "fontes": [
+        "MANUAL_MUNDO_LIVRO",
+        "LABDEMON_FOGUETE"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "foguete PET finalizado em ?rea aberta",
+        "turma apresentando o lan?amento com seguran?a",
+        "resultado do experimento registrado na feira"
+      ],
+      "possiveisComentariosNaturais": [
+        "Qual press?o voc?s utilizaram?",
+        "A garrafa de 600 ml funciona ou fica inst?vel?",
+        "Fizemos um teste parecido e as aletas soltaram; como voc?s fixaram?"
+      ]
+    },
+    {
+      "id": "IDEIA-003",
+      "nome": "Vaso autoirrigável com garrafa PET",
+      "categoria": "Jardinagem com PET",
+      "materiais": [
+        "garrafa PET transparente",
+        "barbante de algodão",
+        "terra",
+        "muda pequena",
+        "tesoura",
+        "prego aquecido com supervisão"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Famílias",
+        "Clubes de sustentabilidade"
+      ],
+      "possiveisFotosProcesso": [
+        "garrafa cortada ao meio",
+        "barbante passando pela tampa",
+        "muda plantada com reservatório de água"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Pode usar PET verde?",
+        "Quanto tempo a água dura?",
+        "Qual tipo de barbante funciona melhor?"
+      ],
+      "fontes": [
+        "YPE_PET",
+        "TUACASA_VASOS"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "mudas crescendo no recipiente reaproveitado",
+        "projeto instalado em parede ou bancada da escola",
+        "resultado final com plantas identificadas"
+      ],
+      "possiveisComentariosNaturais": [
+        "Quanto tempo demorou para a muda pegar?",
+        "Precisa deixar furos embaixo mesmo ficando em local coberto?",
+        "Aqui em casa usamos barbante e funcionou bem."
+      ]
+    },
+    {
+      "id": "IDEIA-004",
+      "nome": "Horta vertical com garrafas PET",
+      "categoria": "Jardinagem com PET",
+      "materiais": [
+        "garrafas PET",
+        "terra",
+        "mudas de temperos",
+        "barbante ou arame",
+        "tesoura",
+        "furador",
+        "suporte de parede"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Escolas",
+        "Comunidade",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "garrafas cortadas e furadas",
+        "fixação das garrafas na parede",
+        "horta com mudas crescendo"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "O vaso precisa ter furos?",
+        "Qual muda cresce melhor?",
+        "Como evitar excesso de água?"
+      ],
+      "fontes": [
+        "YPE_PET",
+        "PORTAL_HORTA",
+        "TUACASA_VASOS"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "mudas crescendo no recipiente reaproveitado",
+        "projeto instalado em parede ou bancada da escola",
+        "resultado final com plantas identificadas"
+      ],
+      "possiveisComentariosNaturais": [
+        "Quanto tempo demorou para a muda pegar?",
+        "Precisa deixar furos embaixo mesmo ficando em local coberto?",
+        "Aqui em casa usamos barbante e funcionou bem."
+      ]
+    },
+    {
+      "id": "IDEIA-005",
+      "nome": "Jardim suspenso com PET",
+      "categoria": "Jardinagem com PET",
+      "materiais": [
+        "garrafas PET",
+        "corda",
+        "substrato",
+        "plantas ornamentais",
+        "tesoura",
+        "tinta opcional"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Comunidade",
+        "Ensino Fundamental II",
+        "Moradores de apartamento"
+      ],
+      "possiveisFotosProcesso": [
+        "garrafas separadas por tamanho",
+        "amarração dos vasos",
+        "jardim suspenso instalado"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "A corda aguenta o peso?",
+        "Pode ficar na chuva?",
+        "Precisa pintar a garrafa?"
+      ],
+      "fontes": [
+        "YPE_PET",
+        "TUACASA_VASOS"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "mudas crescendo no recipiente reaproveitado",
+        "projeto instalado em parede ou bancada da escola",
+        "resultado final com plantas identificadas"
+      ],
+      "possiveisComentariosNaturais": [
+        "Quanto tempo demorou para a muda pegar?",
+        "Precisa deixar furos embaixo mesmo ficando em local coberto?",
+        "Aqui em casa usamos barbante e funcionou bem."
+      ]
+    },
+    {
+      "id": "IDEIA-006",
+      "nome": "Regador feito com garrafa PET",
+      "categoria": "Jardinagem com PET",
+      "materiais": [
+        "garrafa PET com tampa",
+        "prego ou furador",
+        "água",
+        "fita para decorar"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Educação Infantil",
+        "Ensino Fundamental I",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "tampa sendo marcada",
+        "furos pequenos na tampa",
+        "criança regando plantas"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Quantos furos fazer?",
+        "Serve para mudas pequenas?",
+        "A tampa precisa ser reforçada?"
+      ],
+      "fontes": [
+        "YPE_PET"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "mudas crescendo no recipiente reaproveitado",
+        "projeto instalado em parede ou bancada da escola",
+        "resultado final com plantas identificadas"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-007",
+      "nome": "Pazinha de jardim feita com PET",
+      "categoria": "Jardinagem com PET",
+      "materiais": [
+        "garrafa PET com alça ou frasco plástico",
+        "tesoura resistente",
+        "lixa",
+        "marcador"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Famílias",
+        "Horta escolar",
+        "Ensino Fundamental I"
+      ],
+      "possiveisFotosProcesso": [
+        "marcação do corte no plástico",
+        "recorte da pazinha",
+        "uso na terra da horta"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Qual embalagem é mais firme?",
+        "Precisa lixar a borda?",
+        "Crianças podem cortar sozinhas?"
+      ],
+      "fontes": [
+        "YPE_PET"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "mudas crescendo no recipiente reaproveitado",
+        "projeto instalado em parede ou bancada da escola",
+        "resultado final com plantas identificadas"
+      ],
+      "possiveisComentariosNaturais": [
+        "Quanto tempo demorou para a muda pegar?",
+        "Precisa deixar furos embaixo mesmo ficando em local coberto?",
+        "Aqui em casa usamos barbante e funcionou bem."
+      ]
+    },
+    {
+      "id": "IDEIA-008",
+      "nome": "Vassoura de garrafa PET",
+      "categoria": "Utilidade doméstica com PET",
+      "materiais": [
+        "garrafas PET",
+        "cabo reaproveitado",
+        "tesoura",
+        "arame",
+        "prego",
+        "martelo"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Ensino Médio",
+        "Oficinas comunitárias",
+        "Adultos"
+      ],
+      "possiveisFotosProcesso": [
+        "garrafas cortadas em tiras",
+        "junção das tiras no suporte",
+        "vassoura finalizada"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Quantas garrafas são necessárias?",
+        "Como fixar no cabo?",
+        "A vassoura funciona em área externa?"
+      ],
+      "fontes": [
+        "YPE_PET"
+      ],
+      "faixaEtaria": "jovens e adultos",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-009",
+      "nome": "Porta-objetos de garrafa PET",
+      "categoria": "Organização com PET",
+      "materiais": [
+        "garrafa PET",
+        "tesoura",
+        "fita adesiva colorida",
+        "tecido ou papel decorativo",
+        "cola"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Ensino Fundamental I",
+        "Famílias",
+        "Oficina escolar"
+      ],
+      "possiveisFotosProcesso": [
+        "garrafa cortada na altura desejada",
+        "acabamento da borda",
+        "porta-objetos com lápis ou materiais"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como deixar a borda segura?",
+        "Dá para lavar depois?",
+        "Qual cola fixa melhor?"
+      ],
+      "fontes": [
+        "YPE_PET",
+        "TUACASA_REUTILIZAR"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "objeto finalizado em uso na sala ou em casa",
+        "detalhe do acabamento com material reaproveitado",
+        "resultado apresentado em oficina comunit?ria"
+      ],
+      "possiveisComentariosNaturais": [
+        "Essa tinta resiste se ficar perto da janela?",
+        "Como voc?s protegeram as bordas para n?o cortar?",
+        "Vou tentar fazer com minha turma usando sobras de papel."
+      ]
+    },
+    {
+      "id": "IDEIA-010",
+      "nome": "Saboneteira com garrafa PET",
+      "categoria": "Utilidade doméstica com PET",
+      "materiais": [
+        "garrafa PET",
+        "tesoura",
+        "furador",
+        "lixa",
+        "adesivos para decorar"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Famílias",
+        "Ensino Fundamental I"
+      ],
+      "possiveisFotosProcesso": [
+        "base da garrafa recortada",
+        "furos para escorrer água",
+        "saboneteira pronta na pia"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como evitar água acumulada?",
+        "Qual parte da garrafa usar?",
+        "O plástico pode ficar escorregadio?"
+      ],
+      "fontes": [
+        "YPE_PET"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-011",
+      "nome": "Puxa-saco de garrafa PET",
+      "categoria": "Organização com PET",
+      "materiais": [
+        "garrafa PET grande",
+        "tesoura",
+        "tinta ou tecido",
+        "barbante",
+        "cola quente"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Famílias",
+        "Ensino Fundamental II"
+      ],
+      "possiveisFotosProcesso": [
+        "corte da parte inferior",
+        "decoração externa",
+        "sacolas armazenadas no puxa-saco"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Qual tamanho de garrafa é melhor?",
+        "Como prender na parede?",
+        "Quantas sacolas cabem?"
+      ],
+      "fontes": [
+        "YPE_PET"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-012",
+      "nome": "Puff de garrafas PET",
+      "categoria": "Mobiliário reciclado",
+      "materiais": [
+        "garrafas PET do mesmo tamanho",
+        "fita adesiva larga",
+        "papelão",
+        "espuma ou tecido",
+        "cola quente",
+        "capa de acabamento"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Ensino Médio",
+        "Oficinas de comunidade",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "garrafas agrupadas e presas",
+        "base de papelão aplicada",
+        "puff revestido com tecido"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Quantas garrafas usar?",
+        "Ele suporta adulto?",
+        "Como fazer a capa removível?"
+      ],
+      "fontes": [
+        "VIVA_PUFF_PET",
+        "YPE_PET"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-013",
+      "nome": "Peso de porta com garrafa PET",
+      "categoria": "Utilidade doméstica com PET",
+      "materiais": [
+        "garrafa PET pequena",
+        "areia ou pedrinhas",
+        "tecido",
+        "cola quente",
+        "barbante"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Famílias",
+        "Ensino Fundamental I"
+      ],
+      "possiveisFotosProcesso": [
+        "garrafa preenchida com areia",
+        "revestimento com tecido",
+        "peso de porta em uso"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Pode usar arroz velho?",
+        "Como evitar vazamento?",
+        "Qual peso ideal?"
+      ],
+      "fontes": [
+        "YPE_PET"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "objeto finalizado em uso na sala ou em casa",
+        "detalhe do acabamento com material reaproveitado",
+        "resultado apresentado em oficina comunit?ria"
+      ],
+      "possiveisComentariosNaturais": [
+        "Essa tinta resiste se ficar perto da janela?",
+        "Como voc?s protegeram as bordas para n?o cortar?",
+        "Vou tentar fazer com minha turma usando sobras de papel."
+      ]
+    },
+    {
+      "id": "IDEIA-014",
+      "nome": "Comedouro para pássaros com PET",
+      "categoria": "Jardinagem com PET",
+      "materiais": [
+        "garrafa PET",
+        "palitos ou gravetos",
+        "sementes para aves",
+        "barbante",
+        "tesoura"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Famílias",
+        "Ensino Fundamental I",
+        "Projetos de observação da natureza"
+      ],
+      "possiveisFotosProcesso": [
+        "aberturas laterais na garrafa",
+        "instalação dos poleiros",
+        "comedouro pendurado em árvore"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Qual alimento é adequado?",
+        "Como evitar água da chuva?",
+        "Onde pendurar com segurança?"
+      ],
+      "fontes": [
+        "YPE_PET"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-015",
+      "nome": "Bilboquê de garrafa PET",
+      "categoria": "Brinquedos recicláveis",
+      "materiais": [
+        "garrafa PET",
+        "barbante",
+        "tampinha",
+        "tesoura",
+        "fita adesiva",
+        "tinta"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Educação Infantil",
+        "Ensino Fundamental I",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "corte da boca da garrafa",
+        "amarração da tampinha",
+        "criança testando o bilboquê"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Qual comprimento do barbante?",
+        "Como proteger a borda cortada?",
+        "Dá para usar barbante de lã?"
+      ],
+      "fontes": [
+        "YPE_PET",
+        "PORTAL_PROINFANTIL"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-016",
+      "nome": "Jogo de boliche com garrafas PET",
+      "categoria": "Brinquedos recicláveis",
+      "materiais": [
+        "garrafas PET",
+        "areia ou água colorida",
+        "bola reaproveitada",
+        "tinta",
+        "números em papel"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Educação Infantil",
+        "Ensino Fundamental I"
+      ],
+      "possiveisFotosProcesso": [
+        "garrafas limpas e numeradas",
+        "preenchimento para estabilidade",
+        "crianças jogando boliche"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Coloca água ou areia?",
+        "Quantas garrafas usar?",
+        "Como trabalhar matemática no jogo?"
+      ],
+      "fontes": [
+        "YPE_PET",
+        "PORTAL_PROINFANTIL"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "brinquedo finalizado em uso por estudantes",
+        "pe?as organizadas para atividade coletiva",
+        "resultado exposto em mesa da escola"
+      ],
+      "possiveisComentariosNaturais": [
+        "D? para adaptar para crian?as menores?",
+        "Meu filho levou um parecido para a escola semana passada.",
+        "Qual cola segurou melhor nas tampinhas?"
+      ]
+    },
+    {
+      "id": "IDEIA-017",
+      "nome": "Boneco-robô de garrafa PET",
+      "categoria": "Brinquedos recicláveis",
+      "materiais": [
+        "garrafas PET pequenas",
+        "tampinhas",
+        "papelão",
+        "barbante",
+        "cola quente",
+        "tinta"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental I",
+        "Ensino Fundamental II"
+      ],
+      "possiveisFotosProcesso": [
+        "peças separadas por parte do corpo",
+        "montagem das articulações",
+        "robô finalizado"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como fazer braços móveis?",
+        "Qual cola segura as tampinhas?",
+        "Pode usar lacres como detalhes?"
+      ],
+      "fontes": [
+        "YPE_PET",
+        "PORTAL_SUSTENTABILIDADE"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-018",
+      "nome": "Carrinho com garrafa PET e tampinhas",
+      "categoria": "Brinquedos recicláveis",
+      "materiais": [
+        "garrafa PET",
+        "tampinhas",
+        "palitos de churrasco",
+        "canudos",
+        "cola quente",
+        "papelão"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental I",
+        "Ensino Fundamental II"
+      ],
+      "possiveisFotosProcesso": [
+        "eixos feitos com palitos e canudos",
+        "tampinhas fixadas como rodas",
+        "carrinho pronto para teste"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como fazer as rodas girarem?",
+        "Canudo funciona como eixo?",
+        "Qual garrafa é melhor?"
+      ],
+      "fontes": [
+        "YPE_PET",
+        "PORTAL_SUSTENTABILIDADE"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-019",
+      "nome": "Avião de garrafa PET",
+      "categoria": "Brinquedos recicláveis",
+      "materiais": [
+        "garrafa PET",
+        "papelão",
+        "tampinhas",
+        "cola quente",
+        "tesoura",
+        "tinta"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental I",
+        "Oficina escolar"
+      ],
+      "possiveisFotosProcesso": [
+        "desenho das asas no papelão",
+        "colagem das asas na garrafa",
+        "avião pintado"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como equilibrar o avião?",
+        "Pode usar EVA reaproveitado?",
+        "Qual tinta pega no plástico?"
+      ],
+      "fontes": [
+        "YPE_PET"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-020",
+      "nome": "Luminária de garrafa PET",
+      "categoria": "Decoração com PET",
+      "materiais": [
+        "garrafa PET",
+        "tesoura",
+        "lâmpada LED fria",
+        "fio com soquete montado por adulto",
+        "tinta",
+        "furador"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Ensino Médio",
+        "Adultos",
+        "Oficinas maker"
+      ],
+      "possiveisFotosProcesso": [
+        "garrafa cortada em formato de cúpula",
+        "testes de transparência e pintura",
+        "luminária acesa com LED"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Pode usar lâmpada quente?",
+        "Como evitar superaquecimento?",
+        "Quem deve montar a parte elétrica?"
+      ],
+      "fontes": [
+        "YPE_PET",
+        "TUACASA_REUTILIZAR"
+      ],
+      "faixaEtaria": "jovens e adultos",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-021",
+      "nome": "Cortina decorativa com PET",
+      "categoria": "Decoração com PET",
+      "materiais": [
+        "fundos de garrafas PET",
+        "linha de nylon",
+        "tesoura",
+        "furador",
+        "suporte de madeira"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Comunidade",
+        "Decoração escolar"
+      ],
+      "possiveisFotosProcesso": [
+        "fundos de garrafa recortados",
+        "peças furadas e separadas",
+        "cortina pendurada"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Quantas garrafas são necessárias?",
+        "Como nivelar as fileiras?",
+        "Fica resistente ao vento?"
+      ],
+      "fontes": [
+        "YPE_PET"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-022",
+      "nome": "Sino dos ventos com PET",
+      "categoria": "Decoração com PET",
+      "materiais": [
+        "garrafa PET",
+        "tampinhas",
+        "barbante",
+        "contas reaproveitadas",
+        "tesoura",
+        "furador"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Ensino Fundamental I",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "peças recortadas da garrafa",
+        "tampinhas penduradas",
+        "sino dos ventos no quintal"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como produzir som melhor?",
+        "Pode ficar no sol?",
+        "Como prender sem cair?"
+      ],
+      "fontes": [
+        "YPE_PET"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-023",
+      "nome": "Suporte para velas com PET",
+      "categoria": "Decoração com PET",
+      "materiais": [
+        "fundo de garrafa PET",
+        "vela LED",
+        "tesoura",
+        "tinta",
+        "fita decorativa"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "fundo de garrafa separado",
+        "pintura e acabamento",
+        "suporte com vela LED"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Pode usar vela de fogo?",
+        "Qual tinta não descasca?",
+        "Como fazer borda segura?"
+      ],
+      "fontes": [
+        "YPE_PET"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-024",
+      "nome": "Árvore de Natal com garrafas PET",
+      "categoria": "Decoração sazonal com PET",
+      "materiais": [
+        "garrafas PET verdes",
+        "tesoura",
+        "arame ou suporte",
+        "tinta opcional",
+        "enfeites reaproveitados"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Escolas",
+        "Comunidade",
+        "Ensino Fundamental II"
+      ],
+      "possiveisFotosProcesso": [
+        "garrafas cortadas em tiras",
+        "camadas organizadas no suporte",
+        "árvore decorada"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Quantas garrafas usar?",
+        "Como montar a estrutura central?",
+        "Dá para desmontar depois?"
+      ],
+      "fontes": [
+        "YPE_PET"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-025",
+      "nome": "Potes organizadores com garrafa PET",
+      "categoria": "Organização com PET",
+      "materiais": [
+        "garrafas PET",
+        "zíper ou tampa reaproveitada",
+        "tesoura",
+        "cola quente",
+        "fita"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Famílias",
+        "Ensino Fundamental II"
+      ],
+      "possiveisFotosProcesso": [
+        "garrafas cortadas na mesma altura",
+        "aplicação do zíper",
+        "potes com grãos ou materiais escolares"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Pode guardar alimento?",
+        "Como higienizar a garrafa?",
+        "Zíper precisa ser novo?"
+      ],
+      "fontes": [
+        "TUACASA_REUTILIZAR",
+        "YPE_PET"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "objeto finalizado em uso na sala ou em casa",
+        "detalhe do acabamento com material reaproveitado",
+        "resultado apresentado em oficina comunit?ria"
+      ],
+      "possiveisComentariosNaturais": [
+        "Essa tinta resiste se ficar perto da janela?",
+        "Como voc?s protegeram as bordas para n?o cortar?",
+        "Vou tentar fazer com minha turma usando sobras de papel."
+      ]
+    },
+    {
+      "id": "IDEIA-026",
+      "nome": "Lixeira seletiva de papelão",
+      "categoria": "Coleta seletiva",
+      "materiais": [
+        "caixas de papelão",
+        "papel colorido",
+        "tinta",
+        "etiquetas",
+        "fita adesiva",
+        "sacos reutilizados"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Escolas",
+        "Ensino Fundamental I",
+        "Comunidade"
+      ],
+      "possiveisFotosProcesso": [
+        "caixas antes da pintura",
+        "aplicação das cores da coleta",
+        "lixeiras em uso na sala"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Quais cores usar?",
+        "Papelão aguenta lixo molhado?",
+        "Como explicar rejeitos?"
+      ],
+      "fontes": [
+        "PORTAL_SUSTENTABILIDADE",
+        "SEBRAE_EDUCACAO"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-027",
+      "nome": "Organizador de mesa com caixas reutilizadas",
+      "categoria": "Organização com papelão",
+      "materiais": [
+        "caixas pequenas",
+        "papelão",
+        "cola",
+        "tesoura",
+        "papel decorativo",
+        "régua"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Estudantes",
+        "Famílias",
+        "Ensino Fundamental II"
+      ],
+      "possiveisFotosProcesso": [
+        "caixas separadas por tamanho",
+        "colagem dos compartimentos",
+        "organizador com materiais escolares"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Qual caixa fica mais firme?",
+        "Como evitar que tombe?",
+        "Pode encapar com revista?"
+      ],
+      "fontes": [
+        "TUACASA_REUTILIZAR",
+        "VIVA_CAIXA_SAPATO"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "objeto finalizado em uso na sala ou em casa",
+        "detalhe do acabamento com material reaproveitado",
+        "resultado apresentado em oficina comunit?ria"
+      ],
+      "possiveisComentariosNaturais": [
+        "Essa tinta resiste se ficar perto da janela?",
+        "Como voc?s protegeram as bordas para n?o cortar?",
+        "Vou tentar fazer com minha turma usando sobras de papel."
+      ]
+    },
+    {
+      "id": "IDEIA-028",
+      "nome": "Porta-lápis com rolo de papel",
+      "categoria": "Artesanato com papel",
+      "materiais": [
+        "rolos de papel higiênico",
+        "base de papelão",
+        "cola",
+        "tinta",
+        "papel decorativo"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Educação Infantil",
+        "Ensino Fundamental I"
+      ],
+      "possiveisFotosProcesso": [
+        "rolos pintados",
+        "rolos colados na base",
+        "porta-lápis em uso"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Quantos rolos usar?",
+        "Como deixar a base pesada?",
+        "Que tinta seca mais rápido?"
+      ],
+      "fontes": [
+        "TUACASA_ROLOS",
+        "PORTAL_PROINFANTIL"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "objeto finalizado em uso na sala ou em casa",
+        "detalhe do acabamento com material reaproveitado",
+        "resultado apresentado em oficina comunit?ria"
+      ],
+      "possiveisComentariosNaturais": [
+        "Essa tinta resiste se ficar perto da janela?",
+        "Como voc?s protegeram as bordas para n?o cortar?",
+        "Vou tentar fazer com minha turma usando sobras de papel."
+      ]
+    },
+    {
+      "id": "IDEIA-029",
+      "nome": "Animais com rolos de papel",
+      "categoria": "Brinquedos e arte escolar",
+      "materiais": [
+        "rolos de papel",
+        "papel colorido",
+        "olhos móveis opcionais",
+        "cola",
+        "canetinhas",
+        "tesoura"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Educação Infantil",
+        "Ensino Fundamental I"
+      ],
+      "possiveisFotosProcesso": [
+        "rolos pintados",
+        "recorte de orelhas e patas",
+        "animais finalizados"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como adaptar para diferentes animais?",
+        "Pode usar cola branca?",
+        "Como trabalhar biomas na atividade?"
+      ],
+      "fontes": [
+        "TUACASA_ROLOS",
+        "PORTAL_PROINFANTIL"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-030",
+      "nome": "Binóculo com rolos de papel",
+      "categoria": "Brinquedos e observação",
+      "materiais": [
+        "dois rolos de papel",
+        "barbante",
+        "cola",
+        "tinta",
+        "papel colorido"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Educação Infantil",
+        "Ensino Fundamental I"
+      ],
+      "possiveisFotosProcesso": [
+        "dois rolos lado a lado",
+        "pintura e colagem",
+        "crianças usando em passeio ecológico"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como prender o barbante?",
+        "Pode usar para caça ao tesouro?",
+        "Como evitar que rasgue?"
+      ],
+      "fontes": [
+        "TUACASA_ROLOS"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-031",
+      "nome": "Castelo com rolos e caixas",
+      "categoria": "Brinquedos e maquetes",
+      "materiais": [
+        "rolos de papel",
+        "caixa de papelão",
+        "tinta",
+        "tesoura",
+        "cola",
+        "papel colorido"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental I",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "torres feitas com rolos",
+        "estrutura de caixa montada",
+        "castelo pintado"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como fazer torres firmes?",
+        "Dá para usar caixa de cereal?",
+        "Como transportar para a escola?"
+      ],
+      "fontes": [
+        "TUACASA_ROLOS",
+        "VIVA_CAIXA_SAPATO"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-032",
+      "nome": "Móbile com rolos de papel",
+      "categoria": "Decoração com papel",
+      "materiais": [
+        "rolos de papel",
+        "linha",
+        "galho seco",
+        "tinta",
+        "tesoura",
+        "cola"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Decoração escolar"
+      ],
+      "possiveisFotosProcesso": [
+        "rolos recortados em formas",
+        "peças penduradas em linhas",
+        "móbile instalado"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como equilibrar o peso?",
+        "Pode ficar perto de janela?",
+        "Que formas usar?"
+      ],
+      "fontes": [
+        "TUACASA_ROLOS"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-033",
+      "nome": "Moldura de espelho com rolos de papel",
+      "categoria": "Decoração com papel",
+      "materiais": [
+        "rolos de papel",
+        "espelho pequeno",
+        "cola quente",
+        "tinta",
+        "base de papelão"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Oficinas de decoração"
+      ],
+      "possiveisFotosProcesso": [
+        "rolos cortados em tiras",
+        "padrão montado ao redor do espelho",
+        "moldura finalizada"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como fixar o espelho?",
+        "A peça pode ir ao banheiro?",
+        "Qual tinta dá acabamento melhor?"
+      ],
+      "fontes": [
+        "TUACASA_ROLOS"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-034",
+      "nome": "Luminária com rolos de papel",
+      "categoria": "Decoração com papel",
+      "materiais": [
+        "rolos de papel",
+        "cola",
+        "tinta",
+        "luz LED fria",
+        "base de papelão"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Ensino Médio",
+        "Oficina maker"
+      ],
+      "possiveisFotosProcesso": [
+        "rolos cortados e colados",
+        "teste com luz LED",
+        "luminária acesa"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Pode usar lâmpada comum?",
+        "Como evitar aquecimento?",
+        "Quem deve cuidar da parte elétrica?"
+      ],
+      "fontes": [
+        "TUACASA_ROLOS"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-035",
+      "nome": "Vasinhos decorativos com rolos de papel",
+      "categoria": "Decoração com papel",
+      "materiais": [
+        "rolos de papel",
+        "papel colorido",
+        "cola",
+        "flores de papel",
+        "base de papelão"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Educação Infantil",
+        "Ensino Fundamental I"
+      ],
+      "possiveisFotosProcesso": [
+        "rolos decorados",
+        "flores de papel montadas",
+        "arranjo pronto"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Pode plantar de verdade?",
+        "Como fazer flor resistente?",
+        "Qual cola usar com crianças?"
+      ],
+      "fontes": [
+        "TUACASA_ROLOS"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-036",
+      "nome": "Cofrinho com caixa de sapato",
+      "categoria": "Reutilização de caixas",
+      "materiais": [
+        "caixa de sapato",
+        "papel decorativo",
+        "tesoura",
+        "cola",
+        "tampa com abertura"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Ensino Fundamental I",
+        "Educação financeira escolar"
+      ],
+      "possiveisFotosProcesso": [
+        "abertura feita na tampa",
+        "caixa encapada",
+        "cofrinho com moedas simuladas"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como impedir que abra fácil?",
+        "Dá para trabalhar matemática?",
+        "Pode usar caixa menor?"
+      ],
+      "fontes": [
+        "VIVA_CAIXA_SAPATO"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-037",
+      "nome": "Teatro de sombras com caixa de sapato",
+      "categoria": "Reutilização de caixas",
+      "materiais": [
+        "caixa de sapato",
+        "papel vegetal",
+        "palitos",
+        "papel preto",
+        "lanterna",
+        "tesoura"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental I",
+        "Ensino Fundamental II"
+      ],
+      "possiveisFotosProcesso": [
+        "janela recortada na caixa",
+        "personagens em palitos",
+        "apresentação com lanterna"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Qual papel deixa a sombra melhor?",
+        "Pode usar celular como luz?",
+        "Como prender os personagens?"
+      ],
+      "fontes": [
+        "VIVA_CAIXA_SAPATO",
+        "PORTAL_PROINFANTIL"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-038",
+      "nome": "Maquete de cidade sustentável com papelão",
+      "categoria": "Projeto escolar",
+      "materiais": [
+        "papelão",
+        "caixas pequenas",
+        "tampinhas",
+        "papel colorido",
+        "palitos",
+        "cola"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Feira de Ciências",
+        "Estudantes de tecnologia"
+      ],
+      "possiveisFotosProcesso": [
+        "desenho do mapa da cidade",
+        "montagem de prédios e áreas verdes",
+        "maquete com lixeiras e ciclovias"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como representar coleta seletiva?",
+        "Como incluir energia solar?",
+        "Qual escala usar?"
+      ],
+      "fontes": [
+        "SEBRAE_EDUCACAO",
+        "PORTAL_SUSTENTABILIDADE"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-039",
+      "nome": "Jogo da memória da reciclagem com papelão",
+      "categoria": "Jogos educativos",
+      "materiais": [
+        "papelão",
+        "revistas velhas",
+        "cola",
+        "tesoura",
+        "canetinhas"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Educação Infantil",
+        "Ensino Fundamental I"
+      ],
+      "possiveisFotosProcesso": [
+        "cartas cortadas no mesmo tamanho",
+        "colagem dos símbolos",
+        "crianças jogando em grupo"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Quantas cartas fazer?",
+        "Como trabalhar tipos de lixo?",
+        "Pode plastificar com reaproveitamento?"
+      ],
+      "fontes": [
+        "PORTAL_SUSTENTABILIDADE",
+        "SEBRAE_EDUCACAO"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "brinquedo finalizado em uso por estudantes",
+        "pe?as organizadas para atividade coletiva",
+        "resultado exposto em mesa da escola"
+      ],
+      "possiveisComentariosNaturais": [
+        "D? para adaptar para crian?as menores?",
+        "Meu filho levou um parecido para a escola semana passada.",
+        "Qual cola segurou melhor nas tampinhas?"
+      ]
+    },
+    {
+      "id": "IDEIA-040",
+      "nome": "Dominó de coleta seletiva",
+      "categoria": "Jogos educativos",
+      "materiais": [
+        "papelão",
+        "papel colorido",
+        "canetinhas",
+        "cola",
+        "régua"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Ensino Fundamental I",
+        "Ensino Fundamental II"
+      ],
+      "possiveisFotosProcesso": [
+        "peças de dominó cortadas",
+        "ícones de resíduos desenhados",
+        "jogo aplicado em sala"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Quais resíduos usar no jogo?",
+        "Como validar respostas?",
+        "Dá para jogar em equipes?"
+      ],
+      "fontes": [
+        "PORTAL_SUSTENTABILIDADE",
+        "SEBRAE_EDUCACAO"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-041",
+      "nome": "Porta-trecos com caixa de leite",
+      "categoria": "Reutilização de embalagens longa vida",
+      "materiais": [
+        "caixas de leite limpas",
+        "tesoura",
+        "cola",
+        "tecido ou papel",
+        "fita"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Ensino Fundamental I",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "caixa lavada e aberta",
+        "encapamento da embalagem",
+        "porta-trecos finalizado"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como limpar a caixa corretamente?",
+        "Cheiro de leite sai?",
+        "Como reforçar a borda?"
+      ],
+      "fontes": [
+        "VIVA_CAIXA_LEITE"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "objeto finalizado em uso na sala ou em casa",
+        "detalhe do acabamento com material reaproveitado",
+        "resultado apresentado em oficina comunit?ria"
+      ],
+      "possiveisComentariosNaturais": [
+        "Essa tinta resiste se ficar perto da janela?",
+        "Como voc?s protegeram as bordas para n?o cortar?",
+        "Vou tentar fazer com minha turma usando sobras de papel."
+      ]
+    },
+    {
+      "id": "IDEIA-042",
+      "nome": "Carteira com caixa de leite",
+      "categoria": "Reutilização de embalagens longa vida",
+      "materiais": [
+        "caixa de leite",
+        "tesoura",
+        "régua",
+        "cola",
+        "velcro",
+        "papel decorativo"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Oficina maker"
+      ],
+      "possiveisFotosProcesso": [
+        "molde marcado na caixa aberta",
+        "dobras da carteira",
+        "carteira com fecho"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como fazer a dobra certa?",
+        "Velcro segura bem?",
+        "Dá para costurar?"
+      ],
+      "fontes": [
+        "VIVA_CAIXA_LEITE"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-043",
+      "nome": "Casinha de boneca com caixas de leite",
+      "categoria": "Brinquedos recicláveis",
+      "materiais": [
+        "caixas de leite",
+        "cola quente",
+        "papel decorativo",
+        "tampinhas",
+        "retalhos"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental I",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "caixas empilhadas como cômodos",
+        "decoração interna",
+        "casinha pronta"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Quantas caixas usar?",
+        "Como deixar a estrutura firme?",
+        "Pode usar retalhos de tecido?"
+      ],
+      "fontes": [
+        "VIVA_CAIXA_LEITE",
+        "PORTAL_PROINFANTIL"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-044",
+      "nome": "Estojo organizador com caixa de leite",
+      "categoria": "Organização escolar",
+      "materiais": [
+        "caixa de leite",
+        "zíper reaproveitado",
+        "cola quente",
+        "tecido",
+        "tesoura"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Estudantes"
+      ],
+      "possiveisFotosProcesso": [
+        "caixa cortada no formato do estojo",
+        "fixação do zíper",
+        "estojo com lápis"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Qual cola fixa o zíper?",
+        "Pode molhar?",
+        "Como proteger os cantos?"
+      ],
+      "fontes": [
+        "VIVA_CAIXA_LEITE"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "objeto finalizado em uso na sala ou em casa",
+        "detalhe do acabamento com material reaproveitado",
+        "resultado apresentado em oficina comunit?ria"
+      ],
+      "possiveisComentariosNaturais": [
+        "Essa tinta resiste se ficar perto da janela?",
+        "Como voc?s protegeram as bordas para n?o cortar?",
+        "Vou tentar fazer com minha turma usando sobras de papel."
+      ]
+    },
+    {
+      "id": "IDEIA-045",
+      "nome": "Mini estufa com embalagem transparente",
+      "categoria": "Jardinagem escolar",
+      "materiais": [
+        "garrafa PET ou pote transparente",
+        "terra",
+        "sementes",
+        "borrifador",
+        "etiqueta"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Educação Infantil",
+        "Ensino Fundamental I",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "sementes plantadas no recipiente",
+        "tampa transparente fechada",
+        "brotos aparecendo"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Precisa abrir para ventilar?",
+        "Quanto tempo até germinar?",
+        "Pode deixar no sol direto?"
+      ],
+      "fontes": [
+        "TUACASA_VASOS",
+        "PORTAL_HORTA"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-046",
+      "nome": "Papel reciclado artesanal",
+      "categoria": "Papel e reaproveitamento",
+      "materiais": [
+        "papel usado picado",
+        "água",
+        "liquidificador",
+        "peneira ou moldura",
+        "tecido",
+        "bacia"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Ensino Médio"
+      ],
+      "possiveisFotosProcesso": [
+        "papéis picados de molho",
+        "polpa sendo espalhada na tela",
+        "folhas secando"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Pode usar papel colorido?",
+        "Precisa de liquidificador exclusivo?",
+        "Quanto tempo demora para secar?"
+      ],
+      "fontes": [
+        "PAPEL_SUSTENTABILIDADE",
+        "PAPEL_FLYERS"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-047",
+      "nome": "Cartão com papel reciclado",
+      "categoria": "Papel e reaproveitamento",
+      "materiais": [
+        "papel reciclado artesanal",
+        "canetinhas",
+        "sementes opcionais",
+        "barbante",
+        "carimbo"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Ensino Fundamental I",
+        "Eventos escolares"
+      ],
+      "possiveisFotosProcesso": [
+        "folha reciclada cortada",
+        "mensagem escrita no cartão",
+        "cartões prontos para entrega"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Dá para plantar se tiver sementes?",
+        "Qual caneta usar?",
+        "Como evitar que rasgue?"
+      ],
+      "fontes": [
+        "PAPEL_SUSTENTABILIDADE",
+        "PAPEL_LEMBRANCINHAS"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-048",
+      "nome": "Caderno de rascunho com folhas usadas",
+      "categoria": "Consumo consciente",
+      "materiais": [
+        "folhas impressas de um lado",
+        "grampos ou espiral reaproveitado",
+        "papelão para capa",
+        "furador",
+        "barbante"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Estudantes",
+        "Escolas",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "folhas separadas pelo verso limpo",
+        "capa de papelão montada",
+        "caderno de rascunho pronto"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como organizar folhas de tamanhos diferentes?",
+        "Pode usar espiral antigo?",
+        "Como trabalhar redução de papel?"
+      ],
+      "fontes": [
+        "PORTAL_SUSTENTABILIDADE",
+        "SEBRAE_EDUCACAO"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-049",
+      "nome": "Ecobag feita com camiseta usada",
+      "categoria": "Reutilização têxtil",
+      "materiais": [
+        "camiseta usada",
+        "tesoura",
+        "régua",
+        "linha e agulha opcional"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Famílias",
+        "Ensino Fundamental II",
+        "Comunidade"
+      ],
+      "possiveisFotosProcesso": [
+        "camiseta marcada para corte",
+        "franjas ou costura da base",
+        "ecobag carregando objetos"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Precisa costurar?",
+        "A alça aguenta peso?",
+        "Qual tecido funciona melhor?"
+      ],
+      "fontes": [
+        "TUACASA_REUTILIZAR",
+        "PORTAL_PROINFANTIL"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-050",
+      "nome": "Fantoche com meia velha",
+      "categoria": "Brinquedos com sucata",
+      "materiais": [
+        "meia velha",
+        "botões",
+        "retalhos",
+        "linha",
+        "cola",
+        "lã"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Educação Infantil",
+        "Ensino Fundamental I"
+      ],
+      "possiveisFotosProcesso": [
+        "materiais de costura separados",
+        "rosto do fantoche montado",
+        "apresentação de teatro"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como prender botões com segurança?",
+        "Pode usar cola no lugar de costura?",
+        "Como higienizar a meia antes?"
+      ],
+      "fontes": [
+        "PORTAL_PROINFANTIL"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-051",
+      "nome": "Porta-lápis com lata reutilizada",
+      "categoria": "Metal e organização",
+      "materiais": [
+        "lata limpa",
+        "tinta",
+        "papel decorativo",
+        "cola",
+        "fita para borda"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Ensino Fundamental I",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "lata limpa sem rótulo",
+        "decoração externa",
+        "porta-lápis com materiais escolares"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como proteger a borda da lata?",
+        "Qual tinta usar?",
+        "A lata enferruja?"
+      ],
+      "fontes": [
+        "TUACASA_LATAS",
+        "TUACASA_REUTILIZAR"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "objeto finalizado em uso na sala ou em casa",
+        "detalhe do acabamento com material reaproveitado",
+        "resultado apresentado em oficina comunit?ria"
+      ],
+      "possiveisComentariosNaturais": [
+        "Essa tinta resiste se ficar perto da janela?",
+        "Como voc?s protegeram as bordas para n?o cortar?",
+        "Vou tentar fazer com minha turma usando sobras de papel."
+      ]
+    },
+    {
+      "id": "IDEIA-052",
+      "nome": "Vaso de planta com lata decorada",
+      "categoria": "Metal e jardinagem",
+      "materiais": [
+        "lata limpa",
+        "terra",
+        "muda",
+        "prego para furos",
+        "tinta",
+        "pedrinhas"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Famílias",
+        "Ensino Fundamental I"
+      ],
+      "possiveisFotosProcesso": [
+        "furos de drenagem no fundo",
+        "pintura da lata",
+        "muda plantada"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Precisa furar o fundo?",
+        "Como evitar ferrugem?",
+        "Qual planta pequena usar?"
+      ],
+      "fontes": [
+        "TUACASA_LATAS"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "mudas crescendo no recipiente reaproveitado",
+        "projeto instalado em parede ou bancada da escola",
+        "resultado final com plantas identificadas"
+      ],
+      "possiveisComentariosNaturais": [
+        "Quanto tempo demorou para a muda pegar?",
+        "Precisa deixar furos embaixo mesmo ficando em local coberto?",
+        "Aqui em casa usamos barbante e funcionou bem."
+      ]
+    },
+    {
+      "id": "IDEIA-053",
+      "nome": "Luminária perfurada com lata",
+      "categoria": "Metal e decoração",
+      "materiais": [
+        "lata limpa",
+        "prego",
+        "martelo",
+        "vela LED",
+        "tinta",
+        "água congelada para apoio"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Ensino Médio",
+        "Adultos"
+      ],
+      "possiveisFotosProcesso": [
+        "desenho marcado na lata",
+        "perfurações feitas com supervisão",
+        "luminária acesa com LED"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Pode usar vela comum?",
+        "Como furar sem amassar?",
+        "Qual desenho aparece melhor?"
+      ],
+      "fontes": [
+        "TUACASA_LATAS"
+      ],
+      "faixaEtaria": "jovens e adultos",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Essa tinta resiste se ficar perto da janela?",
+        "Como voc?s protegeram as bordas para n?o cortar?",
+        "Vou tentar fazer com minha turma usando sobras de papel."
+      ]
+    },
+    {
+      "id": "IDEIA-054",
+      "nome": "Cofrinho com lata",
+      "categoria": "Metal e educação financeira",
+      "materiais": [
+        "lata com tampa plástica",
+        "papel decorativo",
+        "tesoura",
+        "cola",
+        "etiqueta"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Ensino Fundamental I",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "abertura feita na tampa",
+        "lata encapada",
+        "cofrinho identificado"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como fazer abertura segura?",
+        "Pode usar lata de achocolatado?",
+        "Como trabalhar metas de economia?"
+      ],
+      "fontes": [
+        "TUACASA_LATAS",
+        "VIVA_CAIXA_SAPATO"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Essa tinta resiste se ficar perto da janela?",
+        "Como voc?s protegeram as bordas para n?o cortar?",
+        "Vou tentar fazer com minha turma usando sobras de papel."
+      ]
+    },
+    {
+      "id": "IDEIA-055",
+      "nome": "Porta-talheres com latas",
+      "categoria": "Metal e organização",
+      "materiais": [
+        "latas limpas",
+        "base de madeira reaproveitada",
+        "parafusos com adulto",
+        "tinta",
+        "etiquetas"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Famílias",
+        "Oficinas comunitárias"
+      ],
+      "possiveisFotosProcesso": [
+        "latas pintadas",
+        "fixação na base",
+        "porta-talheres montado"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como prender as latas?",
+        "Pode lavar depois?",
+        "Como evitar ferrugem?"
+      ],
+      "fontes": [
+        "TUACASA_LATAS",
+        "TUACASA_REUTILIZAR"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "objeto finalizado em uso na sala ou em casa",
+        "detalhe do acabamento com material reaproveitado",
+        "resultado apresentado em oficina comunit?ria"
+      ],
+      "possiveisComentariosNaturais": [
+        "Essa tinta resiste se ficar perto da janela?",
+        "Como voc?s protegeram as bordas para n?o cortar?",
+        "Vou tentar fazer com minha turma usando sobras de papel."
+      ]
+    },
+    {
+      "id": "IDEIA-056",
+      "nome": "Mini horta em latas",
+      "categoria": "Metal e jardinagem",
+      "materiais": [
+        "latas",
+        "terra",
+        "sementes de temperos",
+        "prego para drenagem",
+        "etiquetas"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Famílias",
+        "Ensino Fundamental I",
+        "Horta escolar"
+      ],
+      "possiveisFotosProcesso": [
+        "latas furadas no fundo",
+        "sementes plantadas",
+        "temperos crescendo"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Qual tempero cresce mais rápido?",
+        "A lata esquenta muito?",
+        "Precisa de pratinho embaixo?"
+      ],
+      "fontes": [
+        "TUACASA_LATAS",
+        "PORTAL_HORTA"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "mudas crescendo no recipiente reaproveitado",
+        "projeto instalado em parede ou bancada da escola",
+        "resultado final com plantas identificadas"
+      ],
+      "possiveisComentariosNaturais": [
+        "Quanto tempo demorou para a muda pegar?",
+        "Precisa deixar furos embaixo mesmo ficando em local coberto?",
+        "Aqui em casa usamos barbante e funcionou bem."
+      ]
+    },
+    {
+      "id": "IDEIA-057",
+      "nome": "Porta-velas com pote de vidro",
+      "categoria": "Vidro e decoração",
+      "materiais": [
+        "pote de vidro limpo",
+        "barbante",
+        "renda ou retalho",
+        "cola",
+        "vela LED"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Famílias",
+        "Ensino Fundamental II"
+      ],
+      "possiveisFotosProcesso": [
+        "pote sem rótulo",
+        "decoração com retalhos",
+        "porta-velas com LED"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Pode usar vela comum?",
+        "Como retirar cola do rótulo?",
+        "Como limpar o vidro?"
+      ],
+      "fontes": [
+        "TUACASA_REUTILIZAR"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "objeto finalizado em uso na sala ou em casa",
+        "detalhe do acabamento com material reaproveitado",
+        "resultado apresentado em oficina comunit?ria"
+      ],
+      "possiveisComentariosNaturais": [
+        "Essa tinta resiste se ficar perto da janela?",
+        "Como voc?s protegeram as bordas para n?o cortar?",
+        "Vou tentar fazer com minha turma usando sobras de papel."
+      ]
+    },
+    {
+      "id": "IDEIA-058",
+      "nome": "Terrário em pote de vidro",
+      "categoria": "Vidro e jardinagem",
+      "materiais": [
+        "pote de vidro",
+        "pedrinhas",
+        "carvão vegetal",
+        "terra",
+        "musgo ou suculenta",
+        "colher"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "camadas de drenagem no vidro",
+        "plantio com colher",
+        "terrário finalizado"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Precisa tampar?",
+        "Qual planta usar?",
+        "Com que frequência molhar?"
+      ],
+      "fontes": [
+        "TUACASA_REUTILIZAR",
+        "TUACASA_VASOS"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-059",
+      "nome": "Potes de vidro para temperos",
+      "categoria": "Vidro e organização",
+      "materiais": [
+        "potes de vidro",
+        "etiquetas",
+        "tinta para tampa",
+        "funil",
+        "temperos secos"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Famílias",
+        "Ensino Fundamental II"
+      ],
+      "possiveisFotosProcesso": [
+        "potes higienizados",
+        "tampas pintadas",
+        "temperos etiquetados"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como esterilizar o pote?",
+        "Pode guardar alimento?",
+        "Como retirar cheiro antigo?"
+      ],
+      "fontes": [
+        "TUACASA_REUTILIZAR"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-060",
+      "nome": "Mosaico decorativo com vidro reaproveitado",
+      "categoria": "Vidro e arte",
+      "materiais": [
+        "cacos de vidro lixados por adulto",
+        "base de madeira",
+        "cola específica",
+        "rejunte",
+        "luvas",
+        "óculos de proteção"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Ensino Médio",
+        "Adultos",
+        "Oficinas supervisionadas"
+      ],
+      "possiveisFotosProcesso": [
+        "peças separadas por cor",
+        "desenho do mosaico na base",
+        "mosaico rejuntado"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como trabalhar com segurança?",
+        "Crianças podem participar?",
+        "Qual cola usar?"
+      ],
+      "fontes": [
+        "TUACASA_REUTILIZAR"
+      ],
+      "faixaEtaria": "jovens e adultos",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-061",
+      "nome": "Sino dos ventos com tampinhas e latas",
+      "categoria": "Metal e som",
+      "materiais": [
+        "tampinhas metálicas",
+        "latas pequenas",
+        "barbante",
+        "galho seco",
+        "furador",
+        "tinta"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "tampinhas furadas",
+        "peças penduradas no galho",
+        "sino instalado no quintal"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como furar tampinhas com segurança?",
+        "Qual material faz mais som?",
+        "Pode ficar na chuva?"
+      ],
+      "fontes": [
+        "TUACASA_LATAS",
+        "YPE_PET"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Essa tinta resiste se ficar perto da janela?",
+        "Como voc?s protegeram as bordas para n?o cortar?",
+        "Vou tentar fazer com minha turma usando sobras de papel."
+      ]
+    },
+    {
+      "id": "IDEIA-062",
+      "nome": "Jogo de dama com tampinhas",
+      "categoria": "Jogos educativos",
+      "materiais": [
+        "tampinhas de duas cores",
+        "papelão",
+        "canetinha",
+        "régua",
+        "tinta"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Ensino Fundamental I",
+        "Ensino Fundamental II"
+      ],
+      "possiveisFotosProcesso": [
+        "tabuleiro desenhado no papelão",
+        "tampinhas separadas por cor",
+        "partida em andamento"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Quantas tampinhas precisa?",
+        "Como fazer o tabuleiro resistente?",
+        "Dá para adaptar para matemática?"
+      ],
+      "fontes": [
+        "PORTAL_PROINFANTIL",
+        "PORTAL_SUSTENTABILIDADE"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "brinquedo finalizado em uso por estudantes",
+        "pe?as organizadas para atividade coletiva",
+        "resultado exposto em mesa da escola"
+      ],
+      "possiveisComentariosNaturais": [
+        "D? para adaptar para crian?as menores?",
+        "Meu filho levou um parecido para a escola semana passada.",
+        "Qual cola segurou melhor nas tampinhas?"
+      ]
+    },
+    {
+      "id": "IDEIA-063",
+      "nome": "Ímãs de geladeira com tampinhas",
+      "categoria": "Decoração com tampinhas",
+      "materiais": [
+        "tampinhas",
+        "ímãs reaproveitados",
+        "cola quente",
+        "recortes de revista",
+        "verniz opcional"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Famílias",
+        "Ensino Fundamental I"
+      ],
+      "possiveisFotosProcesso": [
+        "tampinhas limpas",
+        "colagem de imagens internas",
+        "ímãs na geladeira"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Qual cola prende o ímã?",
+        "Pode usar tampinha plástica?",
+        "Como evitar ferrugem?"
+      ],
+      "fontes": [
+        "TUACASA_REUTILIZAR"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-064",
+      "nome": "Quadro de tampinhas coloridas",
+      "categoria": "Arte com recicláveis",
+      "materiais": [
+        "tampinhas plásticas",
+        "base de papelão ou madeira",
+        "cola quente",
+        "desenho guia",
+        "tinta"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Projetos coletivos"
+      ],
+      "possiveisFotosProcesso": [
+        "tampinhas separadas por cor",
+        "desenho preenchido aos poucos",
+        "quadro finalizado"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como juntar muitas tampinhas?",
+        "Qual base aguenta melhor?",
+        "Dá para fazer mosaico da escola?"
+      ],
+      "fontes": [
+        "PORTAL_SUSTENTABILIDADE",
+        "SEBRAE_EDUCACAO"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-065",
+      "nome": "Horta com pneus reutilizados",
+      "categoria": "Pneus e jardinagem",
+      "materiais": [
+        "pneus limpos",
+        "terra",
+        "mudas",
+        "tinta para área externa",
+        "luvas"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Escolas",
+        "Comunidade",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "pneus limpos e pintados",
+        "pneus posicionados no solo",
+        "horta plantada"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Pneu pode contaminar a terra?",
+        "Precisa furar para drenagem?",
+        "Qual tinta usar?"
+      ],
+      "fontes": [
+        "VIVA_PNEUS",
+        "PORTAL_HORTA"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "mudas crescendo no recipiente reaproveitado",
+        "projeto instalado em parede ou bancada da escola",
+        "resultado final com plantas identificadas"
+      ],
+      "possiveisComentariosNaturais": [
+        "Quanto tempo demorou para a muda pegar?",
+        "Precisa deixar furos embaixo mesmo ficando em local coberto?",
+        "Aqui em casa usamos barbante e funcionou bem."
+      ]
+    },
+    {
+      "id": "IDEIA-066",
+      "nome": "Puff de pneu",
+      "categoria": "Mobiliário reciclado",
+      "materiais": [
+        "pneu limpo",
+        "corda de sisal",
+        "tampo de madeira",
+        "cola",
+        "parafusos com adulto"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Ensino Médio",
+        "Adultos",
+        "Oficina comunitária"
+      ],
+      "possiveisFotosProcesso": [
+        "pneu higienizado",
+        "tampo fixado",
+        "puff revestido com corda"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como limpar o pneu?",
+        "Suporta quanto peso?",
+        "Pode ficar em área externa?"
+      ],
+      "fontes": [
+        "VIVA_PNEUS"
+      ],
+      "faixaEtaria": "jovens e adultos",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-067",
+      "nome": "Balanço de pneu",
+      "categoria": "Brinquedos com pneus",
+      "materiais": [
+        "pneu",
+        "corda resistente",
+        "gancho apropriado",
+        "furadeira com adulto",
+        "tinta"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Comunidade",
+        "Famílias",
+        "Ensino Fundamental I com adultos"
+      ],
+      "possiveisFotosProcesso": [
+        "pneu limpo e pintado",
+        "cordas fixadas",
+        "balanço instalado em local seguro"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Qual corda é segura?",
+        "Onde fixar?",
+        "Como drenar água da chuva?"
+      ],
+      "fontes": [
+        "VIVA_PNEUS"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-068",
+      "nome": "Mesa de centro com pneu",
+      "categoria": "Mobiliário reciclado",
+      "materiais": [
+        "pneu",
+        "tampo de vidro ou madeira",
+        "corda",
+        "cola",
+        "pés opcionais"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Adultos",
+        "Ensino Médio",
+        "Oficinas de design"
+      ],
+      "possiveisFotosProcesso": [
+        "pneu lavado",
+        "revestimento com corda",
+        "mesa com tampo instalado"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Vidro é seguro?",
+        "Como nivelar a mesa?",
+        "Qual acabamento dura mais?"
+      ],
+      "fontes": [
+        "VIVA_PNEUS"
+      ],
+      "faixaEtaria": "jovens e adultos",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-069",
+      "nome": "Banco de pneus",
+      "categoria": "Mobiliário reciclado",
+      "materiais": [
+        "dois pneus",
+        "madeira para assento",
+        "espuma",
+        "tecido",
+        "tinta",
+        "parafusos com adulto"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Ensino Médio",
+        "Comunidade"
+      ],
+      "possiveisFotosProcesso": [
+        "pneus empilhados",
+        "assento fixado",
+        "banco finalizado"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como prender um pneu no outro?",
+        "Qual espuma usar?",
+        "Pode ficar na área externa?"
+      ],
+      "fontes": [
+        "VIVA_PNEUS"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-070",
+      "nome": "Jardim vertical com pallet",
+      "categoria": "Madeira reaproveitada",
+      "materiais": [
+        "pallet reaproveitado",
+        "lixa",
+        "tinta ou verniz à base de água",
+        "vasos",
+        "mudas",
+        "parafusos"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Famílias",
+        "Comunidade",
+        "Ensino Médio"
+      ],
+      "possiveisFotosProcesso": [
+        "pallet lixado",
+        "vasos fixados",
+        "jardim vertical instalado"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como saber se o pallet é seguro?",
+        "Precisa impermeabilizar?",
+        "Como fixar na parede?"
+      ],
+      "fontes": [
+        "TUACASA_REUTILIZAR",
+        "PORTAL_HORTA"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "mudas crescendo no recipiente reaproveitado",
+        "projeto instalado em parede ou bancada da escola",
+        "resultado final com plantas identificadas"
+      ],
+      "possiveisComentariosNaturais": [
+        "Quanto tempo demorou para a muda pegar?",
+        "Precisa deixar furos embaixo mesmo ficando em local coberto?",
+        "Aqui em casa usamos barbante e funcionou bem."
+      ]
+    },
+    {
+      "id": "IDEIA-071",
+      "nome": "Composteira de caixas empilhadas",
+      "categoria": "Orgânicos e compostagem",
+      "materiais": [
+        "caixas plásticas ou baldes",
+        "furadeira com adulto",
+        "serragem",
+        "restos orgânicos",
+        "tampa"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Famílias",
+        "Escolas",
+        "Comunidade"
+      ],
+      "possiveisFotosProcesso": [
+        "caixas furadas",
+        "camadas de resíduos e matéria seca",
+        "composto em formação"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Dá mau cheiro?",
+        "Pode colocar comida cozida?",
+        "Precisa de minhoca?"
+      ],
+      "fontes": [
+        "YPE_CASA_SUSTENTAVEL",
+        "PORTAL_HORTA"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "composteira fechada em local ventilado",
+        "camadas de mat?ria seca e restos org?nicos",
+        "adubo pronto sendo usado em horta"
+      ],
+      "possiveisComentariosNaturais": [
+        "Pode colocar borra de caf? todos os dias?",
+        "Como voc?s evitaram cheiro forte?",
+        "Papel?o picado substitui folha seca?"
+      ]
+    },
+    {
+      "id": "IDEIA-072",
+      "nome": "Prateleira com caixote de feira",
+      "categoria": "Madeira reaproveitada",
+      "materiais": [
+        "caixote de feira",
+        "lixa",
+        "tinta",
+        "parafusos",
+        "suporte"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Famílias",
+        "Ensino Médio"
+      ],
+      "possiveisFotosProcesso": [
+        "caixote lixado",
+        "pintura ou verniz",
+        "prateleira com objetos"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como tratar farpas?",
+        "Suporta livros?",
+        "Precisa prender na parede?"
+      ],
+      "fontes": [
+        "TUACASA_REUTILIZAR"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-073",
+      "nome": "Canteiro com caixotes de feira",
+      "categoria": "Jardinagem reaproveitada",
+      "materiais": [
+        "caixotes",
+        "manta ou jornal",
+        "terra",
+        "mudas",
+        "lixa",
+        "verniz à base de água"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Horta escolar",
+        "Famílias",
+        "Comunidade"
+      ],
+      "possiveisFotosProcesso": [
+        "caixote preparado",
+        "forração interna",
+        "canteiro plantado"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "A madeira apodrece?",
+        "Precisa furar drenagem?",
+        "Qual planta combina?"
+      ],
+      "fontes": [
+        "TUACASA_REUTILIZAR",
+        "PORTAL_HORTA"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-074",
+      "nome": "Carrinho de papelão com tampinhas",
+      "categoria": "Brinquedos recicláveis",
+      "materiais": [
+        "papelão",
+        "tampinhas",
+        "palitos",
+        "canudos",
+        "cola",
+        "tesoura"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental I",
+        "Ensino Fundamental II"
+      ],
+      "possiveisFotosProcesso": [
+        "molde do carrinho no papelão",
+        "eixos com palitos e canudos",
+        "carrinho pronto para corrida"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como fazer roda girar?",
+        "Qual papelão usar?",
+        "Dá para medir distância percorrida?"
+      ],
+      "fontes": [
+        "PORTAL_PROINFANTIL",
+        "SEBRAE_EDUCACAO"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-075",
+      "nome": "Coletor de óleo usado com galão",
+      "categoria": "Descarte consciente",
+      "materiais": [
+        "galão limpo",
+        "funil",
+        "etiqueta",
+        "cartaz explicativo",
+        "tampa"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Escolas",
+        "Comunidade",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "galão identificado",
+        "cartaz de orientação",
+        "óleo sendo entregue para coleta"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Onde descartar depois?",
+        "Pode misturar com água?",
+        "Qual óleo pode ir no coletor?"
+      ],
+      "fontes": [
+        "VIVA_SABAO",
+        "SEBRAE_EDUCACAO"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-076",
+      "nome": "Ecoponto escolar para pilhas e baterias",
+      "categoria": "Descarte consciente",
+      "materiais": [
+        "caixa resistente",
+        "cartaz informativo",
+        "saco interno",
+        "etiquetas",
+        "lista de pontos de entrega"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Ensino Médio",
+        "Escolas"
+      ],
+      "possiveisFotosProcesso": [
+        "caixa sendo identificada",
+        "cartaz de riscos ambientais",
+        "entrega em ponto autorizado"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Pilhas vazadas podem entrar?",
+        "Onde levar depois?",
+        "Pode misturar bateria de celular?"
+      ],
+      "fontes": [
+        "PORTAL_PILHAS"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-077",
+      "nome": "Estação de coleta seletiva com caixas reaproveitadas",
+      "categoria": "Coleta seletiva",
+      "materiais": [
+        "caixas grandes",
+        "tinta nas cores da coleta",
+        "placas com exemplos",
+        "sacos",
+        "fita"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Escolas",
+        "Comunidade",
+        "Eventos"
+      ],
+      "possiveisFotosProcesso": [
+        "caixas separadas por cor",
+        "placas com resíduos reais",
+        "estação em funcionamento"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como separar embalagem suja?",
+        "Guardanapo usado é reciclável?",
+        "Como medir adesão da turma?"
+      ],
+      "fontes": [
+        "PORTAL_SUSTENTABILIDADE",
+        "SEBRAE_EDUCACAO",
+        "YPE_CASA_SUSTENTAVEL"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-078",
+      "nome": "Moeda social escolar por recicláveis",
+      "categoria": "Projeto comunitário",
+      "materiais": [
+        "cartões de controle",
+        "balança",
+        "sacos para recicláveis",
+        "cartazes",
+        "parceria local"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Escolas",
+        "Comunidade",
+        "Gestão escolar"
+      ],
+      "possiveisFotosProcesso": [
+        "alunos entregando recicláveis",
+        "registro da pontuação",
+        "troca por produtos ou mudas"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como evitar fraude?",
+        "Quem recebe o material?",
+        "Que recompensa faz sentido?"
+      ],
+      "fontes": [
+        "SEBRAE_RECICLA_VERDINHO"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-079",
+      "nome": "Feira de troca de recicláveis por mudas",
+      "categoria": "Projeto comunitário",
+      "materiais": [
+        "mudas",
+        "mesa de triagem",
+        "cartazes",
+        "balança",
+        "caixas de coleta"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Comunidade",
+        "Escolas",
+        "Associações"
+      ],
+      "possiveisFotosProcesso": [
+        "triagem dos materiais",
+        "mudas organizadas",
+        "troca com participantes"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Quais materiais aceitar?",
+        "Como conseguir mudas?",
+        "Como destinar recicláveis depois?"
+      ],
+      "fontes": [
+        "SEBRAE_RECICLA_VERDINHO",
+        "PAPEL_IDEIAS"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-080",
+      "nome": "Composteira doméstica de baldes",
+      "categoria": "Orgânicos e compostagem",
+      "materiais": [
+        "baldes com tampa",
+        "furadeira com adulto",
+        "serragem",
+        "restos de frutas e verduras",
+        "folhas secas"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Famílias",
+        "Ensino Fundamental II",
+        "Horta escolar"
+      ],
+      "possiveisFotosProcesso": [
+        "baldes furados",
+        "camadas de orgânicos e secos",
+        "composto escuro pronto"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Pode colocar casca de cítricos?",
+        "Como evitar moscas?",
+        "Quanto tempo demora?"
+      ],
+      "fontes": [
+        "YPE_CASA_SUSTENTAVEL",
+        "PORTAL_HORTA"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "composteira fechada em local ventilado",
+        "camadas de mat?ria seca e restos org?nicos",
+        "adubo pronto sendo usado em horta"
+      ],
+      "possiveisComentariosNaturais": [
+        "Pode colocar borra de caf? todos os dias?",
+        "Como voc?s evitaram cheiro forte?",
+        "Papel?o picado substitui folha seca?"
+      ]
+    },
+    {
+      "id": "IDEIA-081",
+      "nome": "Minhocário escolar",
+      "categoria": "Orgânicos e compostagem",
+      "materiais": [
+        "caixas plásticas",
+        "minhocas californianas",
+        "serragem",
+        "restos orgânicos",
+        "terra",
+        "tampa"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Ensino Médio",
+        "Horta escolar"
+      ],
+      "possiveisFotosProcesso": [
+        "caixas preparadas",
+        "minhocas no substrato",
+        "húmus coletado"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Quais alimentos as minhocas não aceitam?",
+        "Precisa ficar no escuro?",
+        "Como retirar chorume?"
+      ],
+      "fontes": [
+        "PORTAL_HORTA",
+        "YPE_CASA_SUSTENTAVEL"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-082",
+      "nome": "Horta escolar com compostagem da merenda",
+      "categoria": "Horta escolar",
+      "materiais": [
+        "canteiros",
+        "sementes",
+        "restos vegetais da merenda",
+        "composteira",
+        "regadores",
+        "placas"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Escolas",
+        "Ensino Fundamental I",
+        "Ensino Fundamental II"
+      ],
+      "possiveisFotosProcesso": [
+        "separação dos resíduos da merenda",
+        "preparo do canteiro",
+        "colheita da horta"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "O que pode sair da merenda para compostagem?",
+        "Quem cuida nas férias?",
+        "Como usar o composto?"
+      ],
+      "fontes": [
+        "PORTAL_HORTA"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "mudas crescendo no recipiente reaproveitado",
+        "projeto instalado em parede ou bancada da escola",
+        "resultado final com plantas identificadas"
+      ],
+      "possiveisComentariosNaturais": [
+        "Quanto tempo demorou para a muda pegar?",
+        "Precisa deixar furos embaixo mesmo ficando em local coberto?",
+        "Aqui em casa usamos barbante e funcionou bem."
+      ]
+    },
+    {
+      "id": "IDEIA-083",
+      "nome": "Canteiro com garrafas PET",
+      "categoria": "Horta escolar",
+      "materiais": [
+        "garrafas PET",
+        "terra",
+        "mudas",
+        "barbante",
+        "tesoura",
+        "placas de identificação"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Escolas",
+        "Ensino Fundamental I",
+        "Comunidade"
+      ],
+      "possiveisFotosProcesso": [
+        "garrafas cortadas para borda",
+        "canteiro delimitado",
+        "mudas identificadas"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "PET resiste ao sol?",
+        "Como drenar água?",
+        "Pode usar para hortaliças?"
+      ],
+      "fontes": [
+        "PORTAL_HORTA",
+        "YPE_PET"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-084",
+      "nome": "Irrigação por gotejamento com PET",
+      "categoria": "Economia de água",
+      "materiais": [
+        "garrafa PET",
+        "agulha ou prego",
+        "barbante",
+        "suporte",
+        "água"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Horta escolar",
+        "Famílias",
+        "Ensino Fundamental II"
+      ],
+      "possiveisFotosProcesso": [
+        "furo pequeno na tampa",
+        "garrafa invertida no vaso",
+        "gotejamento em funcionamento"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Quantos furos fazer?",
+        "A água acaba em quanto tempo?",
+        "Pode usar em horta vertical?"
+      ],
+      "fontes": [
+        "YPE_CASA_SUSTENTAVEL",
+        "YPE_PET"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-085",
+      "nome": "Captador de água de chuva didático",
+      "categoria": "Economia de água",
+      "materiais": [
+        "garrafa ou galão",
+        "funil",
+        "tela fina",
+        "etiqueta",
+        "medidor de volume"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Feira de Ciências"
+      ],
+      "possiveisFotosProcesso": [
+        "funil com tela instalado",
+        "volume coletado após chuva",
+        "uso para regar plantas"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Essa água pode beber?",
+        "Como evitar mosquito?",
+        "Como medir economia?"
+      ],
+      "fontes": [
+        "YPE_CASA_SUSTENTAVEL",
+        "SEBRAE_EDUCACAO"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-086",
+      "nome": "Filtro de água caseiro demonstrativo com PET",
+      "categoria": "Experimento ambiental",
+      "materiais": [
+        "garrafa PET",
+        "algodão",
+        "areia",
+        "cascalho",
+        "carvão ativado",
+        "água barrenta"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Feira de Ciências"
+      ],
+      "possiveisFotosProcesso": [
+        "camadas filtrantes dentro da garrafa",
+        "água antes da filtragem",
+        "água após passagem pelo filtro"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "A água fica potável?",
+        "Qual camada vem primeiro?",
+        "Por que usar carvão?"
+      ],
+      "fontes": [
+        "SEBRAE_EDUCACAO",
+        "PORTAL_SUSTENTABILIDADE"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-087",
+      "nome": "Forno solar com caixa de pizza",
+      "categoria": "Energia solar didática",
+      "materiais": [
+        "caixa de pizza",
+        "papel alumínio reaproveitado",
+        "plástico transparente",
+        "papel preto",
+        "fita",
+        "termômetro"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Feira de Ciências"
+      ],
+      "possiveisFotosProcesso": [
+        "caixa revestida",
+        "teste com termômetro ao sol",
+        "alimento simples aquecido"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Funciona em dia nublado?",
+        "Qual temperatura atinge?",
+        "Pode cozinhar alimentos crus?"
+      ],
+      "fontes": [
+        "SEBRAE_EDUCACAO"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-088",
+      "nome": "Aquecedor solar com PET e caixas longa vida",
+      "categoria": "Energia solar e reaproveitamento",
+      "materiais": [
+        "garrafas PET",
+        "caixas longa vida",
+        "tubos pintados de preto",
+        "suporte",
+        "água",
+        "orientação adulta"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Ensino Médio",
+        "Feira de Ciências",
+        "Oficina técnica"
+      ],
+      "possiveisFotosProcesso": [
+        "garrafas e caixas preparadas",
+        "módulo solar montado",
+        "medição de temperatura da água"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "É seguro usar em casa?",
+        "Qual inclinação usar?",
+        "Quanto a temperatura sobe?"
+      ],
+      "fontes": [
+        "SEBRAE_EDUCACAO",
+        "PORTAL_SUSTENTABILIDADE"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-089",
+      "nome": "Luminária solar em pote reaproveitado",
+      "categoria": "Energia e decoração",
+      "materiais": [
+        "pote de vidro",
+        "mini luminária solar de jardim",
+        "tampa adaptada",
+        "barbante",
+        "decorativos reaproveitados"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Famílias",
+        "Ensino Fundamental II"
+      ],
+      "possiveisFotosProcesso": [
+        "pote limpo e decorado",
+        "encaixe da luz solar",
+        "luminária acesa à noite"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Precisa de bateria?",
+        "Pode ficar na chuva?",
+        "Quanto tempo carrega?"
+      ],
+      "fontes": [
+        "TUACASA_REUTILIZAR",
+        "YPE_CASA_SUSTENTAVEL"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-090",
+      "nome": "Secador solar de alimentos demonstrativo",
+      "categoria": "Energia solar didática",
+      "materiais": [
+        "caixa de papelão",
+        "tela fina",
+        "plástico transparente",
+        "papel preto",
+        "frutas fatiadas",
+        "termômetro"
+      ],
+      "nivelDificuldade": "Avançado",
+      "publicoAlvo": [
+        "Ensino Médio",
+        "Feira de Ciências"
+      ],
+      "possiveisFotosProcesso": [
+        "caixa preparada com tela",
+        "frutas distribuídas",
+        "comparação antes e depois"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "É seguro consumir?",
+        "Quanto tempo demora?",
+        "Como evitar insetos?"
+      ],
+      "fontes": [
+        "SEBRAE_EDUCACAO"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-091",
+      "nome": "Separador doméstico de orgânicos, recicláveis e rejeitos",
+      "categoria": "Coleta seletiva",
+      "materiais": [
+        "três caixas ou baldes",
+        "etiquetas",
+        "cartazes com exemplos",
+        "sacos",
+        "tabela de acompanhamento"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Famílias",
+        "Escolas",
+        "Comunidade"
+      ],
+      "possiveisFotosProcesso": [
+        "recipientes identificados",
+        "exemplos de resíduos colados",
+        "pesagem semanal dos resíduos"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Guardanapo sujo vai onde?",
+        "Embalagem precisa lavar?",
+        "O que é rejeito?"
+      ],
+      "fontes": [
+        "YPE_CASA_SUSTENTAVEL",
+        "PORTAL_SUSTENTABILIDADE"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-092",
+      "nome": "Medidor visual de economia de água",
+      "categoria": "Economia de água",
+      "materiais": [
+        "garrafa graduada",
+        "marcador permanente",
+        "planilha impressa",
+        "balde",
+        "cronômetro"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Famílias"
+      ],
+      "possiveisFotosProcesso": [
+        "garrafa marcada por volume",
+        "coleta de água de torneira por tempo",
+        "gráfico de consumo"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como medir banho?",
+        "Como calcular litros por minuto?",
+        "Qual meta realista?"
+      ],
+      "fontes": [
+        "YPE_CASA_SUSTENTAVEL",
+        "SEBRAE_EDUCACAO"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-093",
+      "nome": "Painel de economia de energia da sala",
+      "categoria": "Economia de energia",
+      "materiais": [
+        "papelão",
+        "adesivos",
+        "cartões de hábitos",
+        "medidor de consumo opcional",
+        "canetinhas"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Escolas",
+        "Ensino Fundamental II"
+      ],
+      "possiveisFotosProcesso": [
+        "levantamento de aparelhos da sala",
+        "painel de metas",
+        "registro semanal de ações"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como medir economia sem conta de luz?",
+        "LED ajuda quanto?",
+        "Quem fica responsável por apagar luzes?"
+      ],
+      "fontes": [
+        "YPE_CASA_SUSTENTAVEL",
+        "SEBRAE_EDUCACAO"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-094",
+      "nome": "Compostagem de folhas secas da escola",
+      "categoria": "Orgânicos e compostagem",
+      "materiais": [
+        "folhas secas",
+        "caixa ou canteiro",
+        "restos vegetais",
+        "água",
+        "pá",
+        "placa de identificação"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Escolas",
+        "Ensino Fundamental I",
+        "Ensino Fundamental II"
+      ],
+      "possiveisFotosProcesso": [
+        "folhas recolhidas no pátio",
+        "pilha de compostagem montada",
+        "composto aplicado na horta"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Precisa molhar?",
+        "Quanto tempo demora?",
+        "Pode colocar galhos?"
+      ],
+      "fontes": [
+        "PORTAL_HORTA",
+        "YPE_CASA_SUSTENTAVEL"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-095",
+      "nome": "Reaproveitamento de água da máquina de lavar",
+      "categoria": "Economia de água",
+      "materiais": [
+        "baldes",
+        "mangueira direcionada por adulto",
+        "etiqueta de uso não potável",
+        "plano de uso"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Famílias",
+        "Ensino Médio",
+        "Comunidade"
+      ],
+      "possiveisFotosProcesso": [
+        "água sendo coletada em balde",
+        "etiqueta de água de reúso",
+        "uso na lavagem de quintal"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Pode regar plantas?",
+        "Serve para lavar calçada?",
+        "Como evitar armazenamento por muito tempo?"
+      ],
+      "fontes": [
+        "PORTAL_SUSTENTABILIDADE",
+        "YPE_CASA_SUSTENTAVEL"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-096",
+      "nome": "Papel semente artesanal",
+      "categoria": "Papel plantável",
+      "materiais": [
+        "papel reciclado picado",
+        "água",
+        "sementes pequenas",
+        "peneira",
+        "tecido",
+        "bacia"
+      ],
+      "nivelDificuldade": "Médio",
+      "publicoAlvo": [
+        "Ensino Fundamental II",
+        "Eventos escolares",
+        "Clubes ambientais"
+      ],
+      "possiveisFotosProcesso": [
+        "preparo da polpa de papel",
+        "adição das sementes",
+        "folhas secando"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Qual semente usar?",
+        "Pode bater semente no liquidificador?",
+        "Como plantar depois?"
+      ],
+      "fontes": [
+        "PAPEL_SUSTENTABILIDADE",
+        "PAPEL_IDEIAS"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-097",
+      "nome": "Cartão plantável para campanha ambiental",
+      "categoria": "Papel plantável",
+      "materiais": [
+        "papel semente",
+        "carimbo ou impressão simples",
+        "barbante",
+        "mensagem ambiental"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Escolas",
+        "Eventos",
+        "Comunidade"
+      ],
+      "possiveisFotosProcesso": [
+        "cartões cortados",
+        "mensagens aplicadas",
+        "cartão sendo plantado em vaso"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Como explicar que pode plantar?",
+        "Quanto tempo germina?",
+        "Pode imprimir colorido?"
+      ],
+      "fontes": [
+        "PAPEL_LEMBRANCINHAS",
+        "PAPEL_FLYERS"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-098",
+      "nome": "Marcador de página plantável",
+      "categoria": "Papel plantável",
+      "materiais": [
+        "tiras de papel semente",
+        "furador",
+        "barbante",
+        "carimbo",
+        "sementes"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Biblioteca escolar",
+        "Ensino Fundamental II",
+        "Eventos de leitura"
+      ],
+      "possiveisFotosProcesso": [
+        "tiras cortadas no tamanho do marcador",
+        "furo e barbante aplicados",
+        "marcador junto a livros"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Dá para plantar depois de muito tempo?",
+        "Qual mensagem colocar?",
+        "Como evitar rasgar?"
+      ],
+      "fontes": [
+        "PAPEL_LEMBRANCINHAS",
+        "PAPEL_SUSTENTABILIDADE"
+      ],
+      "faixaEtaria": "7 a 10 anos, com acompanhamento adulto",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-099",
+      "nome": "Tag plantável para feira de ciências",
+      "categoria": "Papel plantável",
+      "materiais": [
+        "papel semente",
+        "barbante",
+        "furador",
+        "caneta",
+        "etiquetas de identificação"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Feira de Ciências",
+        "Eventos escolares",
+        "Comunidade"
+      ],
+      "possiveisFotosProcesso": [
+        "tags cortadas",
+        "identificação do projeto",
+        "tag sendo entregue ao visitante"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Pode usar como crachá?",
+        "Como plantar a tag?",
+        "Que semente cresce mais rápido?"
+      ],
+      "fontes": [
+        "PAPEL_LEMBRANCINHAS",
+        "PAPEL_FLYERS"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "projeto finalizado em uso",
+        "resultado apresentado para a comunidade",
+        "antes e depois do material reaproveitado"
+      ],
+      "possiveisComentariosNaturais": [
+        "Algu?m j? testou com outro material?",
+        "Vou tentar adaptar para a oficina da escola.",
+        "Essa ideia ajuda muito quem quer come?ar com baixo custo."
+      ]
+    },
+    {
+      "id": "IDEIA-100",
+      "nome": "Porta-copo de papel semente",
+      "categoria": "Papel plantável",
+      "materiais": [
+        "papel semente grosso",
+        "molde circular",
+        "tesoura",
+        "mensagem impressa ou carimbada",
+        "sementes"
+      ],
+      "nivelDificuldade": "Fácil",
+      "publicoAlvo": [
+        "Eventos escolares",
+        "Palestras ambientais",
+        "Comunidade"
+      ],
+      "possiveisFotosProcesso": [
+        "círculos de papel cortados",
+        "mensagem ambiental aplicada",
+        "porta-copo sendo plantado após uso"
+      ],
+      "possiveisDuvidasUsuarios": [
+        "Molha e estraga rápido?",
+        "Dá para plantar depois do evento?",
+        "Qual tamanho ideal?"
+      ],
+      "fontes": [
+        "PAPEL_LEMBRANCINHAS",
+        "PAPEL_SUSTENTABILIDADE"
+      ],
+      "faixaEtaria": "estudantes, fam?lias e comunidade",
+      "possiveisFotosResultado": [
+        "objeto finalizado em uso na sala ou em casa",
+        "detalhe do acabamento com material reaproveitado",
+        "resultado apresentado em oficina comunit?ria"
+      ],
+      "possiveisComentariosNaturais": [
+        "Essa tinta resiste se ficar perto da janela?",
+        "Como voc?s protegeram as bordas para n?o cortar?",
+        "Vou tentar fazer com minha turma usando sobras de papel."
+      ]
+    }
+  ]
+}
